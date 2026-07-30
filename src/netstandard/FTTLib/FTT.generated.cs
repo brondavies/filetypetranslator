@@ -8,9 +8,11 @@ namespace FTTLib
         const string _1km = "1km";
         const string _210 = "210";
         const string _32x = "32x";
+        const string _386 = "386";
         const string _3dml = "3dml";
         const string _3ds = "3ds";
         const string _3dsx = "3dsx";
+        const string _3fr = "3fr";
         const string _3g2 = "3g2";
         const string _3ga = "3ga";
         const string _3gp = "3gp";
@@ -20,8 +22,10 @@ namespace FTTLib
         const string _3mf = "3mf";
         const string _602 = "602";
         const string _669 = "669";
+        const string _68k = "68k";
         const string _7z = "7z";
         const string _7z001 = "7z001";
+        const string _8o = "8o";
         const string _as = "as";
         const string _class = "class";
         const string _def = "def";
@@ -68,6 +72,7 @@ namespace FTTLib
         const string ait = "ait";
         const string al = "al";
         const string alz = "alz";
+        const string amf = "amf";
         const string ami = "ami";
         const string aml = "aml";
         const string amlx = "amlx";
@@ -80,6 +85,7 @@ namespace FTTLib
         const string apk = "apk";
         const string apng = "apng";
         const string appcache = "appcache";
+        const string appdataxml = "appdataxml";
         const string appimage = "appimage";
         const string appinstaller = "appinstaller";
         const string application = "application";
@@ -132,9 +138,9 @@ namespace FTTLib
         const string applicationgpx_xml = "application/gpx+xml";
         const string applicationgxf = "application/gxf";
         const string applicationgzip = "application/gzip";
+        const string applicationhar_json = "application/har+json";
         const string applicationhjson = "application/hjson";
         const string applicationhta = "application/hta";
-        const string applicationhyperstudio = "application/hyperstudio";
         const string applicationillustrator = "application/illustrator";
         const string applicationinkml_xml = "application/inkml+xml";
         const string applicationipfix = "application/ipfix";
@@ -146,6 +152,7 @@ namespace FTTLib
         const string applicationjson5 = "application/json5";
         const string applicationjsonml_json = "application/jsonml+json";
         const string applicationjsonpatch_json = "application/json-patch+json";
+        const string applicationkbl_xml = "application/kbl+xml";
         const string applicationld_json = "application/ld+json";
         const string applicationlgr_xml = "application/lgr+xml";
         const string applicationlost_xml = "application/lost+xml";
@@ -238,6 +245,7 @@ namespace FTTLib
         const string applicationsmil_xml = "application/smil+xml";
         const string applicationsparqlquery = "application/sparql-query";
         const string applicationsparqlresults_xml = "application/sparql-results+xml";
+        const string applicationspdx_json = "application/spdx+json";
         const string applicationsql = "application/sql";
         const string applicationsrgs = "application/srgs";
         const string applicationsrgs_xml = "application/srgs+xml";
@@ -246,6 +254,7 @@ namespace FTTLib
         const string applicationssml_xml = "application/ssml+xml";
         const string applicationswid_xml = "application/swid+xml";
         const string applicationtei_xml = "application/tei+xml";
+        const string applicationtexinfo = "application/texinfo";
         const string applicationthraud_xml = "application/thraud+xml";
         const string applicationtimestampeddata = "application/timestamped-data";
         const string applicationtoml = "application/toml";
@@ -255,6 +264,7 @@ namespace FTTLib
         const string applicationubjson = "application/ubjson";
         const string applicationurcressheet_xml = "application/urc-ressheet+xml";
         const string applicationurctargetdesc_xml = "application/urc-targetdesc+xml";
+        const string applicationvec_xml = "application/vec+xml";
         const string applicationvnd1000mindsdecisionmodel_xml = "application/vnd.1000minds.decision-model+xml";
         const string applicationvnd3gpp2tcap = "application/vnd.3gpp2.tcap";
         const string applicationvnd3gpppicbwlarge = "application/vnd.3gpp.pic-bw-large";
@@ -279,6 +289,7 @@ namespace FTTLib
         const string applicationvndamazonmobi8ebook = "application/vnd.amazon.mobi8-ebook";
         const string applicationvndamericandynamicsacc = "application/vnd.americandynamics.acc";
         const string applicationvndamigaami = "application/vnd.amiga.ami";
+        const string applicationvndandroidappbundle = "application/vnd.android.app-bundle";
         const string applicationvndandroidpackagearchive = "application/vnd.android.package-archive";
         const string applicationvndanserwebcertificateissueinitiation = "application/vnd.anser-web-certificate-issue-initiation";
         const string applicationvndanserwebfundstransferinitiation = "application/vnd.anser-web-funds-transfer-initiation";
@@ -297,6 +308,7 @@ namespace FTTLib
         const string applicationvndblueicemultipass = "application/vnd.blueice.multipass";
         const string applicationvndbmi = "application/vnd.bmi";
         const string applicationvndbusinessobjects = "application/vnd.businessobjects";
+        const string applicationvndbzip3 = "application/vnd.bzip3";
         const string applicationvndchemdraw_xml = "application/vnd.chemdraw+xml";
         const string applicationvndchesspgn = "application/vnd.chess-pgn";
         const string applicationvndchipnutskaraokemmd = "application/vnd.chipnuts.karaoke-mmd";
@@ -322,8 +334,9 @@ namespace FTTLib
         const string applicationvndcriticaltoolswbs_xml = "application/vnd.criticaltools.wbs+xml";
         const string applicationvndctcposml = "application/vnd.ctc-posml";
         const string applicationvndcupsppd = "application/vnd.cups-ppd";
-        const string applicationvndcurlcar = "application/vnd.curl.car";
         const string applicationvndcurlpcurl = "application/vnd.curl.pcurl";
+        const string applicationvndcyclonedx_json = "application/vnd.cyclonedx+json";
+        const string applicationvndcyclonedx_xml = "application/vnd.cyclonedx+xml";
         const string applicationvnddart = "application/vnd.dart";
         const string applicationvnddatavisionrdz = "application/vnd.data-vision.rdz";
         const string applicationvnddbf = "application/vnd.dbf";
@@ -350,7 +363,6 @@ namespace FTTLib
         const string applicationvndepsonesf = "application/vnd.epson.esf";
         const string applicationvndepsonmsf = "application/vnd.epson.msf";
         const string applicationvndepsonquickanime = "application/vnd.epson.quickanime";
-        const string applicationvndepsonsalt = "application/vnd.epson.salt";
         const string applicationvndepsonssf = "application/vnd.epson.ssf";
         const string applicationvndeszigno3_xml = "application/vnd.eszigno3+xml";
         const string applicationvndezpixalbum = "application/vnd.ezpix-album";
@@ -427,6 +439,7 @@ namespace FTTLib
         const string applicationvndintergeo = "application/vnd.intergeo";
         const string applicationvndintuqbo = "application/vnd.intu.qbo";
         const string applicationvndintuqfx = "application/vnd.intu.qfx";
+        const string applicationvndipldcar = "application/vnd.ipld.car";
         const string applicationvndipunpluggedrcprofile = "application/vnd.ipunplugged.rcprofile";
         const string applicationvndirepositorypackage_xml = "application/vnd.irepository.package+xml";
         const string applicationvndisacfcs = "application/vnd.isac.fcs";
@@ -510,6 +523,7 @@ namespace FTTLib
         const string applicationvndmynfc = "application/vnd.mynfc";
         const string applicationvndnatobindingdataobject_xml = "application/vnd.nato.bindingdataobject+xml";
         const string applicationvndneurolanguagenlu = "application/vnd.neurolanguage.nlu";
+        const string applicationvndnintendonitrorom = "application/vnd.nintendo.nitro.rom";
         const string applicationvndnintendosnesrom = "application/vnd.nintendo.snes.rom";
         const string applicationvndnitf = "application/vnd.nitf";
         const string applicationvndnoblenetdirectory = "application/vnd.noblenet-directory";
@@ -567,9 +581,10 @@ namespace FTTLib
         const string applicationvndpmiwidget = "application/vnd.pmi.widget";
         const string applicationvndpocketlearn = "application/vnd.pocketlearn";
         const string applicationvndpowerbuilder6 = "application/vnd.powerbuilder6";
+        const string applicationvndppsystemverify_xml = "application/vnd.pp.systemverify+xml";
         const string applicationvndpreviewsystemsbox = "application/vnd.previewsystems.box";
-        const string applicationvndprocratebrushset = "application/vnd.procrate.brushset";
         const string applicationvndprocreatebrush = "application/vnd.procreate.brush";
+        const string applicationvndprocreatebrushset = "application/vnd.procreate.brushset";
         const string applicationvndprocreatedream = "application/vnd.procreate.dream";
         const string applicationvndproteusmagazine = "application/vnd.proteus.magazine";
         const string applicationvndpublisharedeltatree = "application/vnd.publishare-delta-tree";
@@ -667,6 +682,7 @@ namespace FTTLib
         const string applicationxabiword = "application/x-abiword";
         const string applicationxace = "application/x-ace";
         const string applicationxalz = "application/x-alz";
+        const string applicationxamf = "application/x-amf";
         const string applicationxamigadiskformat = "application/x-amiga-disk-format";
         const string applicationxamipro = "application/x-amipro";
         const string applicationxaml_xml = "application/xaml+xml";
@@ -686,20 +702,20 @@ namespace FTTLib
         const string applicationxauthorwarebin = "application/x-authorware-bin";
         const string applicationxauthorwaremap = "application/x-authorware-map";
         const string applicationxauthorwareseg = "application/x-authorware-seg";
-        const string applicationxawk = "application/x-awk";
         const string applicationxbat = "application/x-bat";
         const string applicationxbcpio = "application/x-bcpio";
         const string applicationxbittorrent = "application/x-bittorrent";
         const string applicationxblender = "application/x-blender";
         const string applicationxblorb = "application/x-blorb";
         const string applicationxbpspatch = "application/x-bps-patch";
+        const string applicationxbrotli = "application/x-brotli";
+        const string applicationxbrotlicompressedtar = "application/x-brotli-compressed-tar";
         const string applicationxbsdiff = "application/x-bsdiff";
         const string applicationxbzdvi = "application/x-bzdvi";
         const string applicationxbzip1 = "application/x-bzip1";
         const string applicationxbzip1compressedtar = "application/x-bzip1-compressed-tar";
         const string applicationxbzip2 = "application/x-bzip2";
         const string applicationxbzip2compressedtar = "application/x-bzip2-compressed-tar";
-        const string applicationxbzip3 = "application/x-bzip3";
         const string applicationxbzip3compressedtar = "application/x-bzip3-compressed-tar";
         const string applicationxbzpdf = "application/x-bzpdf";
         const string applicationxbzpostscript = "application/x-bzpostscript";
@@ -716,15 +732,27 @@ namespace FTTLib
         const string applicationxcdrdaotoc = "application/x-cdrdao-toc";
         const string applicationxcfscompressed = "application/x-cfs-compressed";
         const string applicationxchat = "application/x-chat";
+        const string applicationxchip8octosource = "application/x-chip8-octo-source";
+        const string applicationxchip8program = "application/x-chip8-program";
         const string applicationxchromeextension = "application/x-chrome-extension";
         const string applicationxcocoa = "application/x-cocoa";
+        const string applicationxcoff = "application/x-coff";
+        const string applicationxcommodored64disk = "application/x-commodore-d64-disk";
+        const string applicationxcommodored71disk = "application/x-commodore-d71-disk";
+        const string applicationxcommodored80disk = "application/x-commodore-d80-disk";
+        const string applicationxcommodored81disk = "application/x-commodore-d81-disk";
+        const string applicationxcommodored82disk = "application/x-commodore-d82-disk";
+        const string applicationxcommodored90disk = "application/x-commodore-d90-disk";
+        const string applicationxcommodoreg64disk = "application/x-commodore-g64-disk";
+        const string applicationxcommodoreg71disk = "application/x-commodore-g71-disk";
+        const string applicationxcommodoretape = "application/x-commodore-tape";
+        const string applicationxcommodorex64disk = "application/x-commodore-x64-disk";
         const string applicationxcompress = "application/x-compress";
         const string applicationxcompressediso = "application/x-compressed-iso";
         const string applicationxcompressedtar = "application/x-compressed-tar";
         const string applicationxcore = "application/x-core";
         const string applicationxcpio = "application/x-cpio";
         const string applicationxcpiocompressed = "application/x-cpio-compressed";
-        const string applicationxcsh = "application/x-csh";
         const string applicationxcue = "application/x-cue";
         const string applicationxdar = "application/x-dar";
         const string applicationxdesigner = "application/x-designer";
@@ -756,6 +784,8 @@ namespace FTTLib
         const string applicationxfontttx = "application/x-font-ttx";
         const string applicationxfonttype1 = "application/x-font-type1";
         const string applicationxfreearc = "application/x-freearc";
+        const string applicationxfreedesktopappstreamcomponent = "application/x-freedesktop-appstream-component";
+        const string applicationxfreedesktopappstreamreleases = "application/x-freedesktop-appstream-releases";
         const string applicationxgameboycolorrom = "application/x-gameboy-color-rom";
         const string applicationxgameboyrom = "application/x-gameboy-rom";
         const string applicationxgamegearrom = "application/x-gamegear-rom";
@@ -767,6 +797,7 @@ namespace FTTLib
         const string applicationxgenesisrom = "application/x-genesis-rom";
         const string applicationxgerberjob = "application/x-gerber-job";
         const string applicationxgettexttranslation = "application/x-gettext-translation";
+        const string applicationxgitbundle = "application/x-git-bundle";
         const string applicationxglade = "application/x-glade";
         const string applicationxglulx = "application/x-glulx";
         const string applicationxgnucash = "application/x-gnucash";
@@ -787,6 +818,7 @@ namespace FTTLib
         const string applicationxhfefloppyimage = "application/x-hfe-floppy-image";
         const string applicationxhtml_xml = "application/xhtml+xml";
         const string applicationxhwp = "application/x-hwp";
+        const string applicationxhwpx = "application/x-hwpx";
         const string applicationxhwt = "application/x-hwt";
         const string applicationxica = "application/x-ica";
         const string applicationxipspatch = "application/x-ips-patch";
@@ -820,9 +852,11 @@ namespace FTTLib
         const string applicationxlhz = "application/x-lhz";
         const string applicationxliff_xml = "application/xliff+xml";
         const string applicationxlmdb = "application/x-lmdb";
+        const string applicationxlowresnxprogram = "application/x-lowresnx-program";
         const string applicationxlrzip = "application/x-lrzip";
         const string applicationxlrzipcompressedtar = "application/x-lrzip-compressed-tar";
         const string applicationxluabytecode = "application/x-lua-bytecode";
+        const string applicationxlxexecutable = "application/x-lx-executable";
         const string applicationxlyx = "application/x-lyx";
         const string applicationxlz4 = "application/x-lz4";
         const string applicationxlz4compressedtar = "application/x-lz4-compressed-tar";
@@ -873,8 +907,8 @@ namespace FTTLib
         const string applicationxnetshowchannel = "application/x-netshow-channel";
         const string applicationxnintendo3dsexecutable = "application/x-nintendo-3ds-executable";
         const string applicationxnintendo3dsrom = "application/x-nintendo-3ds-rom";
-        const string applicationxnintendodsrom = "application/x-nintendo-ds-rom";
         const string applicationxnintendoswitchxci = "application/x-nintendo-switch-xci";
+        const string applicationxnrg = "application/x-nrg";
         const string applicationxnsproxyautoconfig = "application/x-ns-proxy-autoconfig";
         const string applicationxnuscript = "application/x-nuscript";
         const string applicationxnzb = "application/x-nzb";
@@ -892,6 +926,7 @@ namespace FTTLib
         const string applicationxperfdata = "application/x-perf-data";
         const string applicationxperl = "application/x-perl";
         const string applicationxphp = "application/x-php";
+        const string applicationxpico8rom = "application/x-pico8-rom";
         const string applicationxpkcs7certificates = "application/x-pkcs7-certificates";
         const string applicationxpkcs7certreqresp = "application/x-pkcs7-certreqresp";
         const string applicationxplanperfect = "application/x-planperfect";
@@ -920,17 +955,33 @@ namespace FTTLib
         const string applicationxrzipcompressedtar = "application/x-rzip-compressed-tar";
         const string applicationxsami = "application/x-sami";
         const string applicationxsea = "application/x-sea";
+        const string applicationxsegapicorom = "application/x-sega-pico-rom";
+        const string applicationxsf3archive = "application/x.sf3-archive";
+        const string applicationxsf3log = "application/x.sf3-log";
+        const string applicationxsf3table = "application/x.sf3-table";
+        const string applicationxsf3text = "application/x.sf3-text";
         const string applicationxsg1000rom = "application/x-sg1000-rom";
         const string applicationxshar = "application/x-shar";
         const string applicationxsharedlib = "application/x-sharedlib";
         const string applicationxsharedlibraryla = "application/x-shared-library-la";
-        const string applicationxshellscript = "application/x-shellscript";
         const string applicationxshorten = "application/x-shorten";
         const string applicationxsiag = "application/x-siag";
         const string applicationxsilverlightapp = "application/x-silverlight-app";
         const string applicationxslt_xml = "application/xslt+xml";
         const string applicationxsmsrom = "application/x-sms-rom";
         const string applicationxsourcerpm = "application/x-source-rpm";
+        const string applicationxspectrumd80 = "application/x-spectrum-d80";
+        const string applicationxspectrumdsk = "application/x-spectrum-dsk";
+        const string applicationxspectrumhdf = "application/x-spectrum-hdf";
+        const string applicationxspectrummdr = "application/x-spectrum-mdr";
+        const string applicationxspectrummgt = "application/x-spectrum-mgt";
+        const string applicationxspectrumpzx = "application/x-spectrum-pzx";
+        const string applicationxspectrumrzx = "application/x-spectrum-rzx";
+        const string applicationxspectrumslt = "application/x-spectrum-slt";
+        const string applicationxspectrumsna = "application/x-spectrum-sna";
+        const string applicationxspectrumszx = "application/x-spectrum-szx";
+        const string applicationxspectrumtzx = "application/x-spectrum-tzx";
+        const string applicationxspectrumz80 = "application/x-spectrum-z80";
         const string applicationxspf_xml = "application/xspf+xml";
         const string applicationxspsspor = "application/x-spss-por";
         const string applicationxspsssav = "application/x-spss-sav";
@@ -957,11 +1008,11 @@ namespace FTTLib
         const string applicationxtexgf = "application/x-tex-gf";
         const string applicationxtexpk = "application/x-tex-pk";
         const string applicationxtextfm = "application/x-tex-tfm";
-        const string applicationxtgif = "application/x-tgif";
         const string applicationxtheme = "application/x-theme";
         const string applicationxthomsoncartridgememo7 = "application/x-thomson-cartridge-memo7";
         const string applicationxthomsoncassette = "application/x-thomson-cassette";
         const string applicationxthomsonsapimage = "application/x-thomson-sap-image";
+        const string applicationxtic80item = "application/x-tic80-item";
         const string applicationxtiledtmx = "application/x-tiled-tmx";
         const string applicationxtiledtsx = "application/x-tiled-tsx";
         const string applicationxtrash = "application/x-trash";
@@ -981,13 +1032,12 @@ namespace FTTLib
         const string applicationxvmdkdisk = "application/x-vmdk-disk";
         const string applicationxwaissource = "application/x-wais-source";
         const string applicationxwebappmanifest_json = "application/x-web-app-manifest+json";
+        const string applicationxwiirom = "application/x-wii-rom";
         const string applicationxwiiwad = "application/x-wii-wad";
         const string applicationxwindowsthemepack = "application/x-windows-themepack";
-        const string applicationxwonderswancolorrom = "application/x-wonderswan-color-rom";
         const string applicationxwonderswanrom = "application/x-wonderswan-rom";
         const string applicationxwpg = "application/x-wpg";
         const string applicationxwwf = "application/x-wwf";
-        const string applicationxx509cacert = "application/x-x509-ca-cert";
         const string applicationxxar = "application/x-xar";
         const string applicationxxbel = "application/x-xbel";
         const string applicationxxpinstall = "application/x-xpinstall";
@@ -1012,10 +1062,13 @@ namespace FTTLib
         const string ar = "ar";
         const string arc = "arc";
         const string arj = "arj";
+        const string arsf3 = "arsf3";
         const string arw = "arw";
         const string asar = "asar";
         const string asc = "asc";
         const string asd = "asd";
+        const string ase = "ase";
+        const string aseprite = "aseprite";
         const string asf = "asf";
         const string asm = "asm";
         const string aso = "aso";
@@ -1038,6 +1091,7 @@ namespace FTTLib
         const string audioannodex = "audio/annodex";
         const string audiobasic = "audio/basic";
         const string audioflac = "audio/flac";
+        const string audiomatroska = "audio/matroska";
         const string audiomidi = "audio/midi";
         const string audiomobilexmf = "audio/mobile-xmf";
         const string audiomp2 = "audio/mp2";
@@ -1063,6 +1117,7 @@ namespace FTTLib
         const string audiovndrnrealaudio = "audio/vnd.rn-realaudio";
         const string audiovndwave = "audio/vnd.wave";
         const string audiowebm = "audio/webm";
+        const string audiox669 = "audio/x-669";
         const string audioxaifc = "audio/x-aifc";
         const string audioxaiff = "audio/x-aiff";
         const string audioxamzxml = "audio/x-amzxml";
@@ -1070,33 +1125,38 @@ namespace FTTLib
         const string audioxcaf = "audio/x-caf";
         const string audioxdff = "audio/x-dff";
         const string audioxdsf = "audio/x-dsf";
+        const string audioxdsp = "audio/x-dsp";
         const string audioxgsm = "audio/x-gsm";
         const string audioxiriverpla = "audio/x-iriver-pla";
         const string audioxit = "audio/x-it";
         const string audioxm4b = "audio/x-m4b";
         const string audioxm4r = "audio/x-m4r";
-        const string audioxmatroska = "audio/x-matroska";
+        const string audioxmed = "audio/x-med";
         const string audioxminipsf = "audio/x-minipsf";
         const string audioxmo3 = "audio/x-mo3";
         const string audioxmod = "audio/x-mod";
         const string audioxmpegurl = "audio/x-mpegurl";
         const string audioxmsasx = "audio/x-ms-asx";
         const string audioxmswma = "audio/x-ms-wma";
+        const string audioxmtm = "audio/x-mtm";
         const string audioxmusepack = "audio/x-musepack";
         const string audioxpnaudibleaudio = "audio/x-pn-audibleaudio";
         const string audioxpnrealaudioplugin = "audio/x-pn-realaudio-plugin";
         const string audioxpsflib = "audio/x-psflib";
         const string audioxs3m = "audio/x-s3m";
         const string audioxscpls = "audio/x-scpls";
+        const string audioxsf3 = "audio/x.sf3";
         const string audioxstm = "audio/x-stm";
         const string audioxtak = "audio/x-tak";
         const string audioxtta = "audio/x-tta";
+        const string audioxult = "audio/x-ult";
         const string audioxvoc = "audio/x-voc";
         const string audioxwavpack = "audio/x-wavpack";
         const string audioxwavpackcorrection = "audio/x-wavpack-correction";
         const string audioxxi = "audio/x-xi";
         const string audioxxm = "audio/x-xm";
         const string audioxxmf = "audio/x-xmf";
+        const string ausf3 = "ausf3";
         const string authors = "authors";
         const string automount = "automount";
         const string avci = "avci";
@@ -1122,6 +1182,7 @@ namespace FTTLib
         const string bat = "bat";
         const string bcpio = "bcpio";
         const string bdf = "bdf";
+        const string bdl = "bdl";
         const string bdm = "bdm";
         const string bdmv = "bdmv";
         const string bdo = "bdo";
@@ -1145,6 +1206,7 @@ namespace FTTLib
         const string boz = "boz";
         const string bpk = "bpk";
         const string bps = "bps";
+        const string br = "br";
         const string brk = "brk";
         const string brush = "brush";
         const string brushset = "brushset";
@@ -1154,6 +1216,7 @@ namespace FTTLib
         const string btf = "btf";
         const string btif = "btif";
         const string buffer = "buffer";
+        const string bundle = "bundle";
         const string bz = "bz";
         const string bz2 = "bz2";
         const string bz3 = "bz3";
@@ -1196,7 +1259,9 @@ namespace FTTLib
         const string cdmiq = "cdmiq";
         const string cdr = "cdr";
         const string cdx = "cdx";
+        const string cdxjson = "cdxjson";
         const string cdxml = "cdxml";
+        const string cdxxml = "cdxxml";
         const string cdy = "cdy";
         const string cel = "cel";
         const string cer = "cer";
@@ -1204,6 +1269,7 @@ namespace FTTLib
         const string cfs = "cfs";
         const string cgb = "cgb";
         const string cgm = "cgm";
+        const string ch8 = "ch8";
         const string changelog = "changelog";
         const string chat = "chat";
         const string chd = "chd";
@@ -1222,6 +1288,7 @@ namespace FTTLib
         const string cjs = "cjs";
         const string cl = "cl";
         const string cla = "cla";
+        const string clcpp = "clcpp";
         const string cld = "cld";
         const string clkk = "clkk";
         const string clkp = "clkp";
@@ -1234,6 +1301,7 @@ namespace FTTLib
         const string cmake = "cmake";
         const string cmakeliststxt = "cmakeliststxt";
         const string cmc = "cmc";
+        const string cmd = "cmd";
         const string cmdf = "cmdf";
         const string cml = "cml";
         const string cmp = "cmp";
@@ -1268,6 +1336,7 @@ namespace FTTLib
         const string csml = "csml";
         const string cso = "cso";
         const string csp = "csp";
+        const string csr = "csr";
         const string css = "css";
         const string cst = "cst";
         const string csv = "csv";
@@ -1283,6 +1352,13 @@ namespace FTTLib
         const string cxt = "cxt";
         const string cxx = "cxx";
         const string d = "d";
+        const string d40 = "d40";
+        const string d64 = "d64";
+        const string d71 = "d71";
+        const string d80 = "d80";
+        const string d81 = "d81";
+        const string d82 = "d82";
+        const string d90 = "d90";
         const string dae = "dae";
         const string daf = "daf";
         const string dar = "dar";
@@ -1346,8 +1422,12 @@ namespace FTTLib
         const string drv = "drv";
         const string dsc = "dsc";
         const string dsf = "dsf";
+        const string dsk = "dsk";
         const string dsl = "dsl";
+        const string dsm = "dsm";
+        const string dsp = "dsp";
         const string dssc = "dssc";
+        const string dsw = "dsw";
         const string dtb = "dtb";
         const string dtd = "dtd";
         const string dts = "dts";
@@ -1402,6 +1482,7 @@ namespace FTTLib
         const string epsibz2 = "epsibz2";
         const string epsigz = "epsigz";
         const string epub = "epub";
+        const string erf = "erf";
         const string eris = "eris";
         const string erl = "erl";
         const string es = "es";
@@ -1431,6 +1512,7 @@ namespace FTTLib
         const string f77 = "f77";
         const string f90 = "f90";
         const string f95 = "f95";
+        const string facti = "facti";
         const string fasl = "fasl";
         const string fb2 = "fb2";
         const string fb2zip = "fb2zip";
@@ -1444,6 +1526,8 @@ namespace FTTLib
         const string fdt = "fdt";
         const string fe_launch = "fe_launch";
         const string feature = "feature";
+        const string ff = "ff";
+        const string fff = "fff";
         const string fg5 = "fg5";
         const string fgd = "fgd";
         const string fh = "fh";
@@ -1493,6 +1577,8 @@ namespace FTTLib
         const string g2w = "g2w";
         const string g3 = "g3";
         const string g3w = "g3w";
+        const string g64 = "g64";
+        const string g71 = "g71";
         const string gac = "gac";
         const string gam = "gam";
         const string gb = "gb";
@@ -1526,6 +1612,7 @@ namespace FTTLib
         const string gif = "gif";
         const string gih = "gih";
         const string gim = "gim";
+        const string gitbundle = "gitbundle";
         const string gjam = "gjam";
         const string glade = "glade";
         const string glb = "glb";
@@ -1551,6 +1638,7 @@ namespace FTTLib
         const string gqs = "gqs";
         const string gra = "gra";
         const string gradle = "gradle";
+        const string gradlekts = "gradlekts";
         const string gram = "gram";
         const string gramps = "gramps";
         const string gre = "gre";
@@ -1583,6 +1671,7 @@ namespace FTTLib
         const string h4 = "h4";
         const string h5 = "h5";
         const string hal = "hal";
+        const string har = "har";
         const string hbci = "hbci";
         const string hbs = "hbs";
         const string hdd = "hdd";
@@ -1618,6 +1707,7 @@ namespace FTTLib
         const string hvp = "hvp";
         const string hvs = "hvs";
         const string hwp = "hwp";
+        const string hwpx = "hwpx";
         const string hwt = "hwt";
         const string hxx = "hxx";
         const string i2g = "i2g";
@@ -1641,6 +1731,7 @@ namespace FTTLib
         const string igs = "igs";
         const string igx = "igx";
         const string iif = "iif";
+        const string iiq = "iiq";
         const string ilbm = "ilbm";
         const string imageapng = "image/apng";
         const string imageastc = "image/astc";
@@ -1692,22 +1783,22 @@ namespace FTTLib
         const string imagetifffx = "image/tiff-fx";
         const string imagevndadobephotoshop = "image/vnd.adobe.photoshop";
         const string imagevndairzipacceleratorazv = "image/vnd.airzip.accelerator.azv";
+        const string imagevndblockfactfacti = "image/vnd.blockfact.facti";
         const string imagevnddecegraphic = "image/vnd.dece.graphic";
         const string imagevnddjvu = "image/vnd.djvu";
         const string imagevnddwg = "image/vnd.dwg";
         const string imagevnddxf = "image/vnd.dxf";
         const string imagevndfastbidsheet = "image/vnd.fastbidsheet";
         const string imagevndfpx = "image/vnd.fpx";
-        const string imagevndfst = "image/vnd.fst";
         const string imagevndfujixeroxedmicsmmr = "image/vnd.fujixerox.edmics-mmr";
         const string imagevndfujixeroxedmicsrlc = "image/vnd.fujixerox.edmics-rlc";
         const string imagevndmicrosofticon = "image/vnd.microsoft.icon";
+        const string imagevndmsdds = "image/vnd.ms-dds";
         const string imagevndmsmodi = "image/vnd.ms-modi";
         const string imagevndnetfpx = "image/vnd.net-fpx";
         const string imagevndpcob16 = "image/vnd.pco.b16";
         const string imagevndradiance = "image/vnd.radiance";
         const string imagevndrnrealpix = "image/vnd.rn-realpix";
-        const string imagevndtencenttap = "image/vnd.tencent.tap";
         const string imagevndvalvesourcetexture = "image/vnd.valve.source.texture";
         const string imagevndwapwbmp = "image/vnd.wap.wbmp";
         const string imagevndxiff = "image/vnd.xiff";
@@ -1716,6 +1807,7 @@ namespace FTTLib
         const string imagewmf = "image/wmf";
         const string imagexadobedng = "image/x-adobe-dng";
         const string imagexapplixgraphics = "image/x-applix-graphics";
+        const string imagexaseprite = "image/x-aseprite";
         const string imagexbzeps = "image/x-bzeps";
         const string imagexcanoncr2 = "image/x-canon-cr2";
         const string imagexcanoncr3 = "image/x-canon-cr3";
@@ -1723,15 +1815,18 @@ namespace FTTLib
         const string imagexcmuraster = "image/x-cmu-raster";
         const string imagexcmx = "image/x-cmx";
         const string imagexcompressedxcf = "image/x-compressed-xcf";
-        const string imagexdds = "image/x-dds";
         const string imagexeps = "image/x-eps";
+        const string imagexepsonerf = "image/x-epson-erf";
         const string imagexexr = "image/x-exr";
+        const string imagexfarbfeld = "image/x-farbfeld";
         const string imagexfreehand = "image/x-freehand";
         const string imagexfujiraf = "image/x-fuji-raf";
         const string imagexgimpgbr = "image/x-gimp-gbr";
         const string imagexgimpgih = "image/x-gimp-gih";
         const string imagexgimppat = "image/x-gimp-pat";
         const string imagexgzeps = "image/x-gzeps";
+        const string imagexhasselblad3fr = "image/x-hasselblad-3fr";
+        const string imagexhasselbladfff = "image/x-hasselblad-fff";
         const string imagexicns = "image/x-icns";
         const string imagexilbm = "image/x-ilbm";
         const string imagexjng = "image/x-jng";
@@ -1740,9 +1835,12 @@ namespace FTTLib
         const string imagexkodakdcr = "image/x-kodak-dcr";
         const string imagexkodakk25 = "image/x-kodak-k25";
         const string imagexkodakkdc = "image/x-kodak-kdc";
+        const string imagexleafmos = "image/x-leaf-mos";
         const string imagexlwo = "image/x-lwo";
         const string imagexlws = "image/x-lws";
         const string imagexmacpaint = "image/x-macpaint";
+        const string imagexmamiyamef = "image/x-mamiya-mef";
+        const string imagexminoltamdc = "image/x-minolta-mdc";
         const string imagexminoltamrw = "image/x-minolta-mrw";
         const string imagexmsod = "image/x-msod";
         const string imagexnikonnef = "image/x-nikon-nef";
@@ -1752,17 +1850,21 @@ namespace FTTLib
         const string imagexpanasonicrw2 = "image/x-panasonic-rw2";
         const string imagexpentaxpef = "image/x-pentax-pef";
         const string imagexpfm = "image/x-pfm";
+        const string imagexphaseoneiiq = "image/x-phaseone-iiq";
         const string imagexphm = "image/x-phm";
         const string imagexphotocd = "image/x-photo-cd";
         const string imagexpict = "image/x-pict";
         const string imagexportableanymap = "image/x-portable-anymap";
+        const string imagexportablearbitrarymap = "image/x-portable-arbitrarymap";
         const string imagexportablebitmap = "image/x-portable-bitmap";
         const string imagexportablegraymap = "image/x-portable-graymap";
         const string imagexportablepixmap = "image/x-portable-pixmap";
         const string imagexpxr = "image/x-pxr";
         const string imagexquicktime = "image/x-quicktime";
         const string imagexrgb = "image/x-rgb";
-        const string imagexsct = "image/x-sct";
+        const string imagexsamsungsrw = "image/x-samsung-srw";
+        const string imagexsf3 = "image/x.sf3";
+        const string imagexsf3vector = "image/x.sf3-vector";
         const string imagexsgi = "image/x-sgi";
         const string imagexsigmax3f = "image/x-sigma-x3f";
         const string imagexskencil = "image/x-skencil";
@@ -1771,14 +1873,17 @@ namespace FTTLib
         const string imagexsonysrf = "image/x-sony-srf";
         const string imagexsunraster = "image/x-sun-raster";
         const string imagextga = "image/x-tga";
+        const string imagextim = "image/x-tim";
         const string imagexwinbitmap = "image/x-win-bitmap";
         const string imagexxbitmap = "image/x-xbitmap";
         const string imagexxcf = "image/x-xcf";
         const string imagexxfig = "image/x-xfig";
         const string imagexxpixmap = "image/x-xpixmap";
+        const string imagexxvthumbnail = "image/x-xv-thumbnail";
         const string imagexxwindowdump = "image/x-xwindowdump";
         const string ime = "ime";
         const string img = "img";
+        const string imgsf3 = "imgsf3";
         const string imgxz = "imgxz";
         const string imp = "imp";
         const string ims = "ims";
@@ -1861,6 +1966,7 @@ namespace FTTLib
         const string k7 = "k7";
         const string kar = "kar";
         const string karbon = "karbon";
+        const string kbl = "kbl";
         const string kcf = "kcf";
         const string kdbx = "kdbx";
         const string kdc = "kdc";
@@ -1921,8 +2027,10 @@ namespace FTTLib
         const string lnx = "lnx";
         const string loas = "loas";
         const string log = "log";
+        const string logsf3 = "logsf3";
         const string lostxml = "lostxml";
         const string lottie = "lottie";
+        const string lrc = "lrc";
         const string lrf = "lrf";
         const string lrm = "lrm";
         const string lrv = "lrv";
@@ -1989,12 +2097,16 @@ namespace FTTLib
         const string mcurl = "mcurl";
         const string md = "md";
         const string mdb = "mdb";
+        const string mdc = "mdc";
         const string mdi = "mdi";
+        const string mdr = "mdr";
         const string mdx = "mdx";
         const string me = "me";
         const string med = "med";
+        const string mef = "mef";
         const string mesh = "mesh";
         const string mesonbuild = "mesonbuild";
+        const string mesonoptions = "mesonoptions";
         const string mesonoptionstxt = "mesonoptionstxt";
         const string messagedispositionnotification = "message/disposition-notification";
         const string messageglobal = "message/global";
@@ -2004,11 +2116,13 @@ namespace FTTLib
         const string messagerfc822 = "message/rfc822";
         const string messagexgnurmail = "message/x-gnu-rmail";
         const string meta4 = "meta4";
+        const string metainfoxml = "metainfoxml";
         const string metalink = "metalink";
         const string mets = "mets";
         const string mfm = "mfm";
         const string mft = "mft";
         const string mgp = "mgp";
+        const string mgt = "mgt";
         const string mgz = "mgz";
         const string mht = "mht";
         const string mhtml = "mhtml";
@@ -2076,9 +2190,13 @@ namespace FTTLib
         const string modelx3d_binary = "model/x3d+binary";
         const string modelx3d_vrml = "model/x3d+vrml";
         const string modelx3d_xml = "model/x3d+xml";
+        const string modelxsf3 = "model/x.sf3";
+        const string modelxsf3physics = "model/x.sf3-physics";
         const string mods = "mods";
+        const string modsf3 = "modsf3";
         const string mof = "mof";
         const string moov = "moov";
+        const string mos = "mos";
         const string mount = "mount";
         const string mov = "mov";
         const string movie = "movie";
@@ -2175,15 +2293,20 @@ namespace FTTLib
         const string nnw = "nnw";
         const string npx = "npx";
         const string nq = "nq";
+        const string nrg = "nrg";
         const string nrw = "nrw";
         const string nsc = "nsc";
         const string nsf = "nsf";
+        const string nsh = "nsh";
+        const string nsi = "nsi";
+        const string nst = "nst";
         const string nsv = "nsv";
         const string nt = "nt";
         const string ntar = "ntar";
         const string ntf = "ntf";
         const string nu = "nu";
         const string numbers = "numbers";
+        const string nx = "nx";
         const string nzb = "nzb";
         const string o = "o";
         const string oa2 = "oa2";
@@ -2253,17 +2376,21 @@ namespace FTTLib
         const string p12 = "p12";
         const string p21 = "p21";
         const string p65 = "p65";
+        const string p7 = "p7";
         const string p7b = "p7b";
         const string p7c = "p7c";
         const string p7m = "p7m";
         const string p7r = "p7r";
         const string p7s = "p7s";
+        const string p7z = "p7z";
         const string p8 = "p8";
         const string p8e = "p8e";
+        const string p8rom = "p8rom";
         const string pac = "pac";
         const string pack = "pack";
         const string pages = "pages";
         const string pak = "pak";
+        const string pam = "pam";
         const string par2 = "par2";
         const string parquet = "parquet";
         const string part = "part";
@@ -2312,6 +2439,7 @@ namespace FTTLib
         const string php4 = "php4";
         const string php5 = "php5";
         const string phps = "phps";
+        const string physsf3 = "physsf3";
         const string pic = "pic";
         const string pict = "pict";
         const string pict1 = "pict1";
@@ -2376,6 +2504,7 @@ namespace FTTLib
         const string pti = "pti";
         const string ptid = "ptid";
         const string pub = "pub";
+        const string puml = "puml";
         const string pvb = "pvb";
         const string pw = "pw";
         const string pwn = "pwn";
@@ -2394,6 +2523,7 @@ namespace FTTLib
         const string pysu = "pysu";
         const string pyv = "pyv";
         const string pyx = "pyx";
+        const string pzx = "pzx";
         const string qam = "qam";
         const string qbo = "qbo";
         const string qbrew = "qbrew";
@@ -2443,6 +2573,7 @@ namespace FTTLib
         const string readme = "readme";
         const string reg = "reg";
         const string rej = "rej";
+        const string releasesxml = "releasesxml";
         const string relo = "relo";
         const string rep = "rep";
         const string res = "res";
@@ -2488,8 +2619,11 @@ namespace FTTLib
         const string rusd = "rusd";
         const string rv = "rv";
         const string rvx = "rvx";
+        const string rvz = "rvz";
         const string rw2 = "rw2";
+        const string rwl = "rwl";
         const string rz = "rz";
+        const string rzx = "rzx";
         const string s = "s";
         const string s3m = "s3m";
         const string saf = "saf";
@@ -2501,6 +2635,7 @@ namespace FTTLib
         const string sav = "sav";
         const string sbml = "sbml";
         const string sc = "sc";
+        const string sc8 = "sc8";
         const string scala = "scala";
         const string scap = "scap";
         const string scd = "scd";
@@ -2525,6 +2660,7 @@ namespace FTTLib
         const string sds = "sds";
         const string sdw = "sdw";
         const string sea = "sea";
+        const string sed = "sed";
         const string see = "see";
         const string seed = "seed";
         const string sema = "sema";
@@ -2537,6 +2673,7 @@ namespace FTTLib
         const string setpay = "setpay";
         const string setreg = "setreg";
         const string settingsxml = "settingsxml";
+        const string sf3 = "sf3";
         const string sfc = "sfc";
         const string sfdhdstx = "sfd-hdstx";
         const string sfs = "sfs";
@@ -2579,6 +2716,7 @@ namespace FTTLib
         const string sldx = "sldx";
         const string slice = "slice";
         const string slim = "slim";
+        const string slint = "slint";
         const string slk = "slk";
         const string slm = "slm";
         const string sls = "sls";
@@ -2595,6 +2733,7 @@ namespace FTTLib
         const string sms = "sms";
         const string smv = "smv";
         const string smzip = "smzip";
+        const string sna = "sna";
         const string snap = "snap";
         const string snd = "snd";
         const string snf = "snf";
@@ -2604,6 +2743,7 @@ namespace FTTLib
         const string spc = "spc";
         const string spd = "spd";
         const string spdx = "spdx";
+        const string spdxjson = "spdxjson";
         const string spec = "spec";
         const string spf = "spf";
         const string spl = "spl";
@@ -2614,6 +2754,7 @@ namespace FTTLib
         const string spx = "spx";
         const string sqfs = "sqfs";
         const string sql = "sql";
+        const string sqlite = "sqlite";
         const string sqlite2 = "sqlite2";
         const string sqlite3 = "sqlite3";
         const string sqsh = "sqsh";
@@ -2624,6 +2765,7 @@ namespace FTTLib
         const string srf = "srf";
         const string srt = "srt";
         const string sru = "sru";
+        const string srw = "srw";
         const string srx = "srx";
         const string ss = "ss";
         const string ssa = "ssa";
@@ -2677,15 +2819,20 @@ namespace FTTLib
         const string sxw = "sxw";
         const string sylk = "sylk";
         const string sys = "sys";
+        const string systemverify = "systemverify";
+        const string szx = "szx";
         const string t = "t";
         const string t2t = "t2t";
         const string t3 = "t3";
         const string t38 = "t38";
+        const string t64 = "t64";
+        const string tabsf3 = "tabsf3";
         const string taglet = "taglet";
         const string tak = "tak";
         const string tao = "tao";
         const string tap = "tap";
         const string tar = "tar";
+        const string tarbr = "tarbr";
         const string tarbz = "tarbz";
         const string tarbz2 = "tarbz2";
         const string tarbz3 = "tarbz3";
@@ -2702,6 +2849,7 @@ namespace FTTLib
         const string tarzst = "tarzst";
         const string taz = "taz";
         const string tb2 = "tb2";
+        const string tbr = "tbr";
         const string tbz = "tbz";
         const string tbz2 = "tbz2";
         const string tbz3 = "tbz3";
@@ -2735,9 +2883,11 @@ namespace FTTLib
         const string textprslinestag = "text/prs.lines.tag";
         const string textrichtext = "text/richtext";
         const string textrust = "text/rust";
+        const string textscriptlet = "text/scriptlet";
         const string textsgml = "text/sgml";
         const string textshex = "text/shex";
         const string textslim = "text/slim";
+        const string textslint = "text/slint";
         const string textspdx = "text/spdx";
         const string textstylus = "text/stylus";
         const string texttabseparatedvalues = "text/tab-separated-values";
@@ -2758,6 +2908,7 @@ namespace FTTLib
         const string textvndgraphviz = "text/vnd.graphviz";
         const string textvndin3d3dml = "text/vnd.in3d.3dml";
         const string textvndin3dspot = "text/vnd.in3d.spot";
+        const string textvndplantuml = "text/vnd.plantuml";
         const string textvndrnrealtext = "text/vnd.rn-realtext";
         const string textvndsenxwarpscript = "text/vnd.senx.warpscript";
         const string textvndsunj2meappdescriptor = "text/vnd.sun.j2me.app-descriptor";
@@ -2769,6 +2920,7 @@ namespace FTTLib
         const string textxadasrc = "text/x-adasrc";
         const string textxasm = "text/x-asm";
         const string textxauthors = "text/x-authors";
+        const string textxawk = "text/x-awk";
         const string textxbasic = "text/x-basic";
         const string textxbibtex = "text/x-bibtex";
         const string textxblueprint = "text/x-blueprint";
@@ -2783,6 +2935,7 @@ namespace FTTLib
         const string textxcopying = "text/x-copying";
         const string textxcredits = "text/x-credits";
         const string textxcrystal = "text/x-crystal";
+        const string textxcsh = "text/x-csh";
         const string textxcsharp = "text/x-csharp";
         const string textxcython = "text/x-cython";
         const string textxdbusservice = "text/x-dbus-service";
@@ -2805,6 +2958,7 @@ namespace FTTLib
         const string textxgo = "text/x-go";
         const string textxgooglevideopointer = "text/x-google-video-pointer";
         const string textxgradle = "text/x-gradle";
+        const string textxgradlekts = "text/x-gradle-kts";
         const string textxgroovy = "text/x-groovy";
         const string textxhandlebarstemplate = "text/x-handlebars-template";
         const string textxhaskell = "text/x-haskell";
@@ -2819,6 +2973,7 @@ namespace FTTLib
         const string textxlilypond = "text/x-lilypond";
         const string textxliteratehaskell = "text/x-literate-haskell";
         const string textxlog = "text/x-log";
+        const string textxlrc = "text/x-lrc";
         const string textxlua = "text/x-lua";
         const string textxmakefile = "text/x-makefile";
         const string textxmaven_xml = "text/x-maven+xml";
@@ -2829,17 +2984,20 @@ namespace FTTLib
         const string textxmpl2 = "text/x-mpl2";
         const string textxmrml = "text/x-mrml";
         const string textxmsregedit = "text/x-ms-regedit";
+        const string textxmsvisualstudioworkspace = "text/x-ms-visualstudio.workspace";
         const string textxmup = "text/x-mup";
         const string textxnfo = "text/x-nfo";
         const string textxnim = "text/x-nim";
         const string textxnimscript = "text/x-nimscript";
         const string textxnix = "text/x-nix";
+        const string textxnsis = "text/x-nsis";
         const string textxobjc__src = "text/x-objc++src";
         const string textxobjcsrc = "text/x-objcsrc";
         const string textxocaml = "text/x-ocaml";
         const string textxocl = "text/x-ocl";
         const string textxooc = "text/x-ooc";
-        const string textxopenclsrc = "text/x-opencl-src";
+        const string textxopenclc__src = "text/x-opencl-c++src";
+        const string textxopenclcsrc = "text/x-opencl-csrc";
         const string textxopml_xml = "text/x-opml+xml";
         const string textxpascal = "text/x-pascal";
         const string textxpatch = "text/x-patch";
@@ -2858,15 +3016,16 @@ namespace FTTLib
         const string textxscheme = "text/x-scheme";
         const string textxscons = "text/x-scons";
         const string textxscss = "text/x-scss";
+        const string textxsed = "text/x-sed";
         const string textxsetext = "text/x-setext";
         const string textxsfv = "text/x-sfv";
+        const string textxshellscript = "text/x-shellscript";
         const string textxssa = "text/x-ssa";
         const string textxsuseymp = "text/x-suse-ymp";
         const string textxsvhdr = "text/x-svhdr";
         const string textxsvsrc = "text/x-svsrc";
         const string textxsystemdunit = "text/x-systemd-unit";
         const string textxtex = "text/x-tex";
-        const string textxtexinfo = "text/x-texinfo";
         const string textxtodotxt = "text/x-todo-txt";
         const string textxtroffme = "text/x-troff-me";
         const string textxtroffms = "text/x-troff-ms";
@@ -2888,8 +3047,10 @@ namespace FTTLib
         const string themepack = "themepack";
         const string thmx = "thmx";
         const string thumbsdb = "thumbsdb";
+        const string tic = "tic";
         const string tif = "tif";
         const string tiff = "tiff";
+        const string tim = "tim";
         const string timer = "timer";
         const string tk = "tk";
         const string tlrz = "tlrz";
@@ -2929,10 +3090,12 @@ namespace FTTLib
         const string txd = "txd";
         const string txf = "txf";
         const string txt = "txt";
+        const string txtsf3 = "txtsf3";
         const string txz = "txz";
         const string typ = "typ";
         const string tzo = "tzo";
         const string tzst = "tzst";
+        const string tzx = "tzx";
         const string u32 = "u32";
         const string u3d = "u3d";
         const string u8dsn = "u8dsn";
@@ -3013,6 +3176,8 @@ namespace FTTLib
         const string vdi = "vdi";
         const string vds = "vds";
         const string vdx = "vdx";
+        const string vec = "vec";
+        const string vecsf3 = "vecsf3";
         const string vhd = "vhd";
         const string vhdl = "vhdl";
         const string vhdx = "vhdx";
@@ -3026,6 +3191,8 @@ namespace FTTLib
         const string videoh264 = "video/h264";
         const string videoisosegment = "video/iso.segment";
         const string videojpeg = "video/jpeg";
+        const string videomatroska = "video/matroska";
+        const string videomatroska3d = "video/matroska-3d";
         const string videomj2 = "video/mj2";
         const string videomp2t = "video/mp2t";
         const string videomp4 = "video/mp4";
@@ -3054,7 +3221,6 @@ namespace FTTLib
         const string videoxflv = "video/x-flv";
         const string videoxjavafx = "video/x-javafx";
         const string videoxmatroska = "video/x-matroska";
-        const string videoxmatroska3d = "video/x-matroska-3d";
         const string videoxmjpeg = "video/x-mjpeg";
         const string videoxmng = "video/x-mng";
         const string videoxmswm = "video/x-ms-wm";
@@ -3090,6 +3256,7 @@ namespace FTTLib
         const string vtt = "vtt";
         const string vtu = "vtu";
         const string vtx = "vtx";
+        const string vxd = "vxd";
         const string vxml = "vxml";
         const string w3d = "w3d";
         const string wad = "wad";
@@ -3115,6 +3282,7 @@ namespace FTTLib
         const string wg = "wg";
         const string wgsl = "wgsl";
         const string wgt = "wgt";
+        const string wia = "wia";
         const string wif = "wif";
         const string wim = "wim";
         const string winmaildat = "winmaildat";
@@ -3169,6 +3337,7 @@ namespace FTTLib
         const string x3dvz = "x3dvz";
         const string x3dz = "x3dz";
         const string x3f = "x3f";
+        const string x64 = "x64";
         const string xac = "xac";
         const string xaml = "xaml";
         const string xap = "xap";
@@ -3229,6 +3398,7 @@ namespace FTTLib
         const string xml = "xml";
         const string xns = "xns";
         const string xo = "xo";
+        const string xo8 = "xo8";
         const string xop = "xop";
         const string xpi = "xpi";
         const string xpl = "xpl";
@@ -3267,6 +3437,7 @@ namespace FTTLib
         const string z64 = "z64";
         const string z7 = "z7";
         const string z8 = "z8";
+        const string z80 = "z80";
         const string zabw = "zabw";
         const string zaz = "zaz";
         const string zim = "zim";
@@ -3279,6 +3450,7 @@ namespace FTTLib
         const string zpaq = "zpaq";
         const string zsav = "zsav";
         const string zst = "zst";
+        const string zxstate = "zxstate";
         const string zz = "zz";
 
         private static string GetMimeTypeInternal(string extension)
@@ -3297,6 +3469,10 @@ namespace FTTLib
                 case _32x:
                 case mdx:
                     return applicationxgenesis32xrom;
+                case _386:
+                case sys:
+                case vxd:
+                    return applicationxlxexecutable;
                 // iana
                 case _3dml:
                     return textvndin3d3dml;
@@ -3305,6 +3481,8 @@ namespace FTTLib
                     return applicationxnintendo3dsrom;
                 case _3dsx:
                     return applicationxnintendo3dsexecutable;
+                case _3fr:
+                    return imagexhasselblad3fr;
                 case _3g2:
                 case _3gp2:
                 case _3gpp2:
@@ -3317,9 +3495,14 @@ namespace FTTLib
                     return model3mf;
                 case _602:
                     return applicationxt602;
+                case _669:
+                case uni:
+                    return audiox669;
                 case _7z:
                 case _7z001:
                     return applicationx7zcompressed;
+                case _8o:
+                    return applicationxchip8octosource;
                 case a:
                 case ar:
                 case lib:
@@ -3330,12 +3513,8 @@ namespace FTTLib
                     return applicationxatari7800rom;
                 case aa:
                     return audioxpnaudibleaudio;
-                // apache
                 case aab:
-                case x32:
-                case u32:
-                case vox:
-                    return applicationxauthorwarebin;
+                    return applicationvndandroidappbundle;
                 case aac:
                 case adts:
                     return audioaac;
@@ -3409,6 +3588,8 @@ namespace FTTLib
                     return applicationvnddvbait;
                 case alz:
                     return applicationxalz;
+                case amf:
+                    return applicationxamf;
                 // iana
                 case ami:
                     return applicationvndamigaami;
@@ -3453,6 +3634,9 @@ namespace FTTLib
                     return applicationxfreearc;
                 case arj:
                     return applicationxarj;
+                case arsf3:
+                case sf3:
+                    return applicationxsf3archive;
                 case arw:
                     return imagexsonyarw;
                 case _as:
@@ -3464,6 +3648,9 @@ namespace FTTLib
                 case lisp:
                 case ros:
                     return textxcommonlisp;
+                case ase:
+                case aseprite:
+                    return imagexaseprite;
                 case asf:
                     return applicationvndmsasf;
                 case asm:
@@ -3502,6 +3689,8 @@ namespace FTTLib
                 case au:
                 case snd:
                     return audiobasic;
+                case ausf3:
+                    return audioxsf3;
                 case authors:
                     return textxauthors;
                 case automount:
@@ -3532,7 +3721,7 @@ namespace FTTLib
                 case awb:
                     return audioamrwb;
                 case awk:
-                    return applicationxawk;
+                    return textxawk;
                 case axa:
                     return audioannodex;
                 case axv:
@@ -3565,6 +3754,7 @@ namespace FTTLib
                 case bas:
                     return textxbasic;
                 case bat:
+                case cmd:
                     return applicationxbat;
                 case bcpio:
                     return applicationxbcpio;
@@ -3622,12 +3812,14 @@ namespace FTTLib
                     return applicationvndpreviewsystemsbox;
                 case bps:
                     return applicationxbpspatch;
+                case br:
+                    return applicationxbrotli;
                 case brk:
                     return chemicalxpdb;
                 case brush:
                     return applicationvndprocreatebrush;
                 case brushset:
-                    return applicationvndprocratebrushset;
+                    return applicationvndprocreatebrushset;
                 case bsdiff:
                     return applicationxbsdiff;
                 // iana
@@ -3639,13 +3831,17 @@ namespace FTTLib
                 case btif:
                 case btf:
                     return imageprsbtif;
+                case bundle:
+                case gitbundle:
+                case bdl:
+                    return applicationxgitbundle;
                 case bz:
                     return applicationxbzip1;
                 case bz2:
                 case boz:
                     return applicationxbzip2;
                 case bz3:
-                    return applicationxbzip3;
+                    return applicationvndbzip3;
                 // iana
                 case c11amc:
                     return applicationvndcluetrustcartomobileconfig;
@@ -3664,10 +3860,8 @@ namespace FTTLib
                 // apache
                 case caf:
                     return audioxcaf;
-                // apache
                 case car:
-                    return applicationvndcurlcar;
-                // apache
+                    return applicationvndipldcar;
                 case cat:
                     return applicationvndmspkiseccat;
                 case cb7:
@@ -3728,9 +3922,13 @@ namespace FTTLib
                 // apache
                 case cdx:
                     return chemicalxcdx;
+                case cdxjson:
+                    return applicationvndcyclonedx_json;
                 // iana
                 case cdxml:
                     return applicationvndchemdraw_xml;
+                case cdxxml:
+                    return applicationvndcyclonedx_xml;
                 // iana
                 case cdy:
                     return applicationvndcinderella;
@@ -3738,12 +3936,18 @@ namespace FTTLib
                 case kcf:
                     return imagexkisscel;
                 case cer:
+                case cert:
+                case crt:
                     return applicationpkixcert;
                 // apache
                 case cfs:
                     return applicationxcfscompressed;
                 case cgm:
                     return imagecgm;
+                case ch8:
+                case sc8:
+                case xo8:
+                    return applicationxchip8program;
                 case changelog:
                     return textxchangelog;
                 // apache
@@ -3770,12 +3974,14 @@ namespace FTTLib
                 case mjs:
                     return textjavascript;
                 case cl:
-                    return textxopenclsrc;
+                    return textxopenclcsrc;
                 // iana
                 case cla:
                     return applicationvndclaymore;
                 case _class:
                     return applicationxjava;
+                case clcpp:
+                    return textxopenclc__src;
                 // iana
                 case cld:
                     return modelvndcld;
@@ -3859,7 +4065,7 @@ namespace FTTLib
                 case cs:
                     return textxcsharp;
                 case csh:
-                    return applicationxcsh;
+                    return textxcsh;
                 // iana
                 case csl:
                     return applicationvndcitationstylesstyle_xml;
@@ -3871,6 +4077,9 @@ namespace FTTLib
                 // iana
                 case csp:
                     return applicationvndcommonspace;
+                case csr:
+                case p10:
+                    return applicationpkcs10;
                 case css:
                     return textcss;
                 case csv:
@@ -3902,6 +4111,20 @@ namespace FTTLib
                 case d:
                 case di:
                     return textxdsrc;
+                case d40:
+                    return applicationxspectrumd80;
+                case d64:
+                    return applicationxcommodored64disk;
+                case d71:
+                    return applicationxcommodored71disk;
+                case d80:
+                    return applicationxcommodored80disk;
+                case d81:
+                    return applicationxcommodored81disk;
+                case d82:
+                    return applicationxcommodored82disk;
+                case d90:
+                    return applicationxcommodored90disk;
                 // iana
                 case dae:
                     return modelvndcollada_xml;
@@ -3940,15 +4163,16 @@ namespace FTTLib
                 case ddf:
                     return applicationvndsyncmldmddf_xml;
                 case dds:
-                    return imagexdds;
+                    return imagevndmsdds;
                 case deb:
                 case udeb:
                     return applicationvnddebianbinarypackage;
                 case der:
-                case crt:
-                case cert:
+                case p7c:
+                case p7m:
+                case p7z:
                 case pem:
-                    return applicationxx509cacert;
+                    return applicationpkcs7mime;
                 case desktop:
                 case kdelnk:
                     return applicationxdesktop;
@@ -4035,11 +4259,18 @@ namespace FTTLib
                     return textprslinestag;
                 case dsf:
                     return audioxdsf;
+                case dsk:
+                    return applicationxspectrumdsk;
                 case dsl:
                     return textxdsl;
+                case dsm:
+                case dsp:
+                    return audioxdsp;
                 // iana
                 case dssc:
                     return applicationdssc_der;
+                case dsw:
+                    return textxmsvisualstudioworkspace;
                 case dtb:
                     return textxdevicetreebinary;
                 case dtd:
@@ -4094,7 +4325,6 @@ namespace FTTLib
                     return applicationvndnovadigmedx;
                 case efi:
                 case ocx:
-                case sys:
                     return applicationvndmicrosoftportableexecutable;
                 // iana
                 case efif:
@@ -4152,6 +4382,8 @@ namespace FTTLib
                     return imagexgzeps;
                 case epub:
                     return applicationepub_zip;
+                case erf:
+                    return imagexepsonerf;
                 case eris:
                     return applicationxerislink_cbor;
                 case erl:
@@ -4214,6 +4446,9 @@ namespace FTTLib
                 case _for:
                 case f77:
                     return textxfortran;
+                // iana
+                case facti:
+                    return imagevndblockfactfacti;
                 case fb2:
                     return applicationxfictionbook_xml;
                 case fb2zip:
@@ -4245,6 +4480,10 @@ namespace FTTLib
                     return applicationvnddenovofcselayoutlink;
                 case feature:
                     return textxgherkin;
+                case ff:
+                    return imagexfarbfeld;
+                case fff:
+                    return imagexhasselbladfff;
                 // iana
                 case fg5:
                     return applicationvndfujitsuoasysgp;
@@ -4315,9 +4554,6 @@ namespace FTTLib
                 case fsc:
                     return applicationvndfscweblaunch;
                 // iana
-                case fst:
-                    return imagevndfst;
-                // iana
                 case ftc:
                     return applicationvndfluxtimeclip;
                 // apache
@@ -4343,6 +4579,10 @@ namespace FTTLib
                 // iana
                 case g3w:
                     return applicationvndgeospace;
+                case g64:
+                    return applicationxcommodoreg64disk;
+                case g71:
+                    return applicationxcommodoreg71disk;
                 // iana
                 case gac:
                     return applicationvndgrooveaccount;
@@ -4384,7 +4624,7 @@ namespace FTTLib
                 case gedcom:
                     return textvndfamilysearchgedcom;
                 case gen:
-                case md:
+                case _68k:
                 case sgd:
                     return applicationxgenesisrom;
                 // iana
@@ -4468,6 +4708,8 @@ namespace FTTLib
                     return applicationxgraphite;
                 case gradle:
                     return textxgradle;
+                case gradlekts:
+                    return textxgradlekts;
                 // iana
                 case gram:
                     return applicationsrgs;
@@ -4529,6 +4771,8 @@ namespace FTTLib
                 // iana
                 case hal:
                     return applicationvndhal_xml;
+                case har:
+                    return applicationhar_json;
                 // iana
                 case hbci:
                     return applicationvndhbci;
@@ -4537,6 +4781,7 @@ namespace FTTLib
                 case hdd:
                     return applicationxvirtualboxhdd;
                 case hdf:
+                    return applicationxspectrumhdf;
                 case hdf4:
                 case h4:
                 case hdf5:
@@ -4604,6 +4849,8 @@ namespace FTTLib
                     return applicationvndyamahahvscript;
                 case hwp:
                     return applicationxhwp;
+                case hwpx:
+                    return applicationxhwpx;
                 case hwt:
                     return applicationxhwt;
                 // iana
@@ -4647,6 +4894,10 @@ namespace FTTLib
                 // iana
                 case iif:
                     return applicationvndshanainformedinterchange;
+                case iiq:
+                    return imagexphaseoneiiq;
+                case imgsf3:
+                    return imagexsf3;
                 // iana
                 case imp:
                     return applicationvndaccpacsimplyimp;
@@ -4827,6 +5078,9 @@ namespace FTTLib
                     return applicationxthomsoncassette;
                 case karbon:
                     return applicationxkarbon;
+                // iana
+                case kbl:
+                    return applicationkbl_xml;
                 case kdbx:
                     return applicationxkeepass2;
                 case kdc:
@@ -4926,11 +5180,15 @@ namespace FTTLib
                     return audiousac;
                 case log:
                     return textxlog;
+                case logsf3:
+                    return applicationxsf3log;
                 // iana
                 case lostxml:
                     return applicationlost_xml;
                 case lottie:
                     return applicationzip_dotlottie;
+                case lrc:
+                    return textxlrc;
                 // iana
                 case lrm:
                     return applicationvndmslrm;
@@ -4967,6 +5225,11 @@ namespace FTTLib
                     return applicationxlzop;
                 case m:
                     return textxobjcsrc;
+                case m15:
+                case stk:
+                case nst:
+                case fst:
+                    return audioxmod;
                 case m1u:
                 case m4u:
                 case mxu:
@@ -5041,18 +5304,32 @@ namespace FTTLib
                 // apache
                 case mcurl:
                     return textvndcurlmcurl;
+                case md:
+                    return applicationxsegapicorom;
                 case mdb:
                 case lmdb:
                     return applicationxlmdb;
+                case mdc:
+                    return imagexminoltamdc;
                 case mdi:
                     return imagevndmsmodi;
+                case mdr:
+                    return applicationxspectrummdr;
                 case me:
                     return textxtroffme;
+                case med:
+                    return audioxmed;
+                case mef:
+                    return imagexmamiyamef;
                 case mesonbuild:
+                case mesonoptions:
                 case mesonoptionstxt:
                     return textxmeson;
                 case meta4:
                     return applicationmetalink4_xml;
+                case metainfoxml:
+                case appdataxml:
+                    return applicationxfreedesktopappstreamcomponent;
                 case metalink:
                     return applicationmetalink_xml;
                 // iana
@@ -5066,6 +5343,8 @@ namespace FTTLib
                     return applicationrpkimanifest;
                 case mgp:
                     return applicationxmagicpoint;
+                case mgt:
+                    return applicationxspectrummgt;
                 // iana
                 case mgz:
                     return applicationvndproteusmagazine;
@@ -5091,15 +5370,17 @@ namespace FTTLib
                 case mjpg:
                     return videoxmjpeg;
                 case mk3d:
-                    return videoxmatroska3d;
+                    return videomatroska3d;
                 case mka:
-                    return audioxmatroska;
+                    return audiomatroska;
                 case mkd:
                 case markdown:
                     return textmarkdown;
-                case mkv:
+                // apache
                 case mks:
                     return videoxmatroska;
+                case mkv:
+                    return videomatroska;
                 case ml:
                 case mli:
                     return textxocaml;
@@ -5132,11 +5413,17 @@ namespace FTTLib
                     return applicationxmobipocketebook;
                 case moc:
                     return textxmoc;
+                case mod:
+                    return applicationxobject;
                 // iana
                 case mods:
                     return applicationmods_xml;
+                case modsf3:
+                    return modelxsf3;
                 case mof:
                     return textxmof;
+                case mos:
+                    return imagexleafmos;
                 case movie:
                     return videoxsgimovie;
                 case mp2:
@@ -5253,6 +5540,8 @@ namespace FTTLib
                     return applicationxmsxrom;
                 case mtl:
                     return modelmtl;
+                case mtm:
+                    return audioxmtm;
                 case mup:
                 case _not:
                     return textxmup;
@@ -5292,7 +5581,9 @@ namespace FTTLib
                 // iana
                 case mxs:
                     return applicationvndtriscapemxs;
-                // iana
+                // apache
+                case ngage:
+                    return applicationvndnokiangagesymbianinstall;
                 case n3:
                     return textn3;
                 case n64:
@@ -5310,7 +5601,7 @@ namespace FTTLib
                 case ncx:
                     return applicationxdtbncx_xml;
                 case nds:
-                    return applicationxnintendodsrom;
+                    return applicationvndnintendonitrorom;
                 case nef:
                     return imagexnikonnef;
                 case nes:
@@ -5320,9 +5611,6 @@ namespace FTTLib
                     return applicationxnesrom;
                 case nfo:
                     return textxnfo;
-                // apache
-                case ngage:
-                    return applicationvndnokiangagesymbianinstall;
                 case ngc:
                     return applicationxneogeopocketcolorrom;
                 // iana
@@ -5358,6 +5646,8 @@ namespace FTTLib
                 // iana
                 case nq:
                     return applicationnquads;
+                case nrg:
+                    return applicationxnrg;
                 case nrw:
                     return imagexnikonnrw;
                 case nsc:
@@ -5365,6 +5655,9 @@ namespace FTTLib
                 // iana
                 case nsf:
                     return applicationvndlotusnotes;
+                case nsi:
+                case nsh:
+                    return textxnsis;
                 case nsv:
                     return videoxnsv;
                 // iana
@@ -5378,11 +5671,13 @@ namespace FTTLib
                     return applicationxnuscript;
                 case numbers:
                     return applicationvndapplenumbers;
+                case nx:
+                    return applicationxlowresnxprogram;
                 case nzb:
                     return applicationxnzb;
                 case o:
-                case mod:
-                    return applicationxobject;
+                case obj:
+                    return applicationxcoff;
                 // iana
                 case oa2:
                     return applicationvndfujitsuoasys2;
@@ -5398,8 +5693,6 @@ namespace FTTLib
                 // iana
                 case obgx:
                     return applicationvndopenbloxgame_xml;
-                case obj:
-                    return applicationxtgif;
                 case ocl:
                     return textxocl;
                 case oda:
@@ -5506,8 +5799,6 @@ namespace FTTLib
                 case p:
                 case pas:
                     return textxpascal;
-                case p10:
-                    return applicationpkcs10;
                 case p12:
                 case pfx:
                     return applicationpkcs12;
@@ -5515,12 +5806,11 @@ namespace FTTLib
                 case pm6:
                 case pmd:
                     return applicationxpagemaker;
+                case p7:
+                    return imagexxvthumbnail;
                 case p7b:
                 case spc:
                     return applicationxpkcs7certificates;
-                case p7c:
-                case p7m:
-                    return applicationpkcs7mime;
                 // apache
                 case p7r:
                     return applicationxpkcs7certreqresp;
@@ -5530,6 +5820,8 @@ namespace FTTLib
                     return applicationpkcs8;
                 case p8e:
                     return applicationpkcs8encrypted;
+                case p8rom:
+                    return applicationxpico8rom;
                 case pac:
                     return applicationxnsproxyautoconfig;
                 case pack:
@@ -5538,6 +5830,8 @@ namespace FTTLib
                     return applicationvndapplepages;
                 case pak:
                     return applicationxpak;
+                case pam:
+                    return imagexportablearbitrarymap;
                 case par2:
                     return applicationxpar2;
                 case parquet:
@@ -5626,6 +5920,8 @@ namespace FTTLib
                 case php5:
                 case phps:
                     return applicationxphp;
+                case physsf3:
+                    return modelxsf3physics;
                 case pk:
                     return applicationxtexpk;
                 // iana
@@ -5747,6 +6043,8 @@ namespace FTTLib
                     return applicationvndpviptid1;
                 case pub:
                     return applicationvndmspublisher;
+                case puml:
+                    return textvndplantuml;
                 // iana
                 case pvb:
                     return applicationvnd3gpppicbwvar;
@@ -5783,6 +6081,8 @@ namespace FTTLib
                 // iana
                 case pyv:
                     return videovndmsplayreadymediapyv;
+                case pzx:
+                    return applicationxspectrumpzx;
                 // iana
                 case qam:
                     return applicationvndepsonquickanime;
@@ -5877,6 +6177,8 @@ namespace FTTLib
                     return textxmsregedit;
                 case rej:
                     return textxreject;
+                case releasesxml:
+                    return applicationxfreedesktopappstreamreleases;
                 // iana
                 case relo:
                     return applicationp2poverlay_xml;
@@ -5968,10 +6270,16 @@ namespace FTTLib
                 case rv:
                 case rvx:
                     return videovndrnrealvideo;
+                case rvz:
+                case wia:
+                    return applicationxwiirom;
                 case rw2:
+                case rwl:
                     return imagexpanasonicrw2;
                 case rz:
                     return applicationxrzip;
+                case rzx:
+                    return applicationxspectrumrzx;
                 case s3m:
                     return audioxs3m;
                 // iana
@@ -6018,7 +6326,8 @@ namespace FTTLib
                 case scss:
                     return textxscss;
                 case sct:
-                    return imagexsct;
+                case wsc:
+                    return textscriptlet;
                 // apache
                 case scurl:
                     return textvndcurlscurl;
@@ -6044,6 +6353,8 @@ namespace FTTLib
                 // nginx
                 case sea:
                     return applicationxsea;
+                case sed:
+                    return textxsed;
                 // iana
                 case see:
                     return applicationvndseemail;
@@ -6103,7 +6414,7 @@ namespace FTTLib
                 case sgm:
                     return textsgml;
                 case sh:
-                    return applicationxshellscript;
+                    return textxshellscript;
                 case shape:
                     return applicationxdiashape;
                 case shar:
@@ -6160,12 +6471,13 @@ namespace FTTLib
                 case slim:
                 case slm:
                     return textslim;
+                case slint:
+                    return textslint;
                 // iana
                 case sls:
                     return applicationroutestsid_xml;
-                // iana
                 case slt:
-                    return applicationvndepsonsalt;
+                    return applicationxspectrumslt;
                 // iana
                 case sm:
                     return applicationvndstepmaniastepchart;
@@ -6188,6 +6500,8 @@ namespace FTTLib
                 // iana
                 case smzip:
                     return applicationvndstepmaniapackage;
+                case sna:
+                    return applicationxspectrumsna;
                 case snap:
                     return applicationvndsnap;
                 // apache
@@ -6198,9 +6512,10 @@ namespace FTTLib
                     return applicationxsharedlib;
                 case spd:
                     return applicationxfontspeedo;
-                // iana
                 case spdx:
                     return textspdx;
+                case spdxjson:
+                    return applicationspdx_json;
                 case spec:
                     return textxrpmspec;
                 // iana
@@ -6222,6 +6537,7 @@ namespace FTTLib
                 case sqlite2:
                     return applicationxsqlite2;
                 case sqlite3:
+                case sqlite:
                     return applicationvndsqlite3;
                 case sr2:
                     return imagexsonysr2;
@@ -6237,6 +6553,8 @@ namespace FTTLib
                 // iana
                 case sru:
                     return applicationsru_xml;
+                case srw:
+                    return imagexsamsungsrw;
                 case srx:
                     return applicationsparqlresults_xml;
                 case ssa:
@@ -6272,9 +6590,6 @@ namespace FTTLib
                     return applicationvndwtstf;
                 case sti:
                     return applicationvndsunxmlimpresstemplate;
-                // iana
-                case stk:
-                    return applicationhyperstudio;
                 case stl:
                     return modelstl;
                 case stm:
@@ -6347,6 +6662,12 @@ namespace FTTLib
                 case sylk:
                 case slk:
                     return applicationxsylk;
+                // iana
+                case systemverify:
+                    return applicationvndppsystemverify_xml;
+                case szx:
+                case zxstate:
+                    return applicationxspectrumszx;
                 case t2t:
                     return textxtxt2tags;
                 // apache
@@ -6355,6 +6676,8 @@ namespace FTTLib
                 // iana
                 case t38:
                     return imaget38;
+                case tabsf3:
+                    return applicationxsf3table;
                 // iana
                 case taglet:
                     return applicationvndmynfc;
@@ -6363,13 +6686,16 @@ namespace FTTLib
                 // iana
                 case tao:
                     return applicationvndtaointentmodulearchive;
-                // iana
                 case tap:
-                    return imagevndtencenttap;
+                case t64:
+                    return applicationxcommodoretape;
                 case tar:
                 case gtar:
                 case gem:
                     return applicationxtar;
+                case tarbr:
+                case tbr:
+                    return applicationxbrotlicompressedtar;
                 case tarbz:
                 case tbz:
                     return applicationxbzip1compressedtar;
@@ -6434,7 +6760,7 @@ namespace FTTLib
                     return textxtex;
                 case texi:
                 case texinfo:
-                    return textxtexinfo;
+                    return applicationtexinfo;
                 // iana
                 case tfi:
                     return applicationthraud_xml;
@@ -6455,9 +6781,13 @@ namespace FTTLib
                     return applicationxwindowsthemepack;
                 case thmx:
                     return applicationvndmsofficetheme;
+                case tic:
+                    return applicationxtic80item;
                 case tif:
                 case tiff:
                     return imagetiff;
+                case tim:
+                    return imagextim;
                 // iana
                 case tmo:
                     return applicationvndtmobilelivetv;
@@ -6532,8 +6862,12 @@ namespace FTTLib
                 case _in:
                 case ini:
                     return textplain;
+                case txtsf3:
+                    return applicationxsf3text;
                 case typ:
                     return textvndtypst;
+                case tzx:
+                    return applicationxspectrumtzx;
                 // iana
                 case u3d:
                     return modelu3d;
@@ -6562,12 +6896,7 @@ namespace FTTLib
                 case uil:
                     return textxuil;
                 case ult:
-                case uni:
-                case m15:
-                case mtm:
-                case _669:
-                case med:
-                    return audioxmod;
+                    return audioxult;
                 // apache
                 case ulx:
                     return applicationxglulx;
@@ -6695,6 +7024,11 @@ namespace FTTLib
                     return modelvndsapvds;
                 case vdx:
                     return applicationvndmsvisioviewer;
+                // iana
+                case vec:
+                    return applicationvec_xml;
+                case vecsf3:
+                    return imagexsf3vector;
                 case vhd:
                 case vhdl:
                     return textxvhdl;
@@ -6853,8 +7187,6 @@ namespace FTTLib
                     return applicationxmswrite;
                 case ws:
                     return applicationxwonderswanrom;
-                case wsc:
-                    return applicationxwonderswancolorrom;
                 // iana
                 case wsdl:
                     return applicationwsdl_xml;
@@ -6873,12 +7205,11 @@ namespace FTTLib
                     return audioxwavpackcorrection;
                 case wwf:
                     return applicationxwwf;
-                // iana
-                case x_b:
-                    return modelvndparasolidtransmitbinary;
-                // iana
-                case x_t:
-                    return modelvndparasolidtransmittext;
+                // apache
+                case x32:
+                case u32:
+                case vox:
+                    return applicationxauthorwarebin;
                 // iana
                 case x3d:
                 case x3dz:
@@ -6893,6 +7224,14 @@ namespace FTTLib
                     return modelx3d_vrml;
                 case x3f:
                     return imagexsigmax3f;
+                case x64:
+                    return applicationxcommodorex64disk;
+                // iana
+                case x_b:
+                    return modelvndparasolidtransmitbinary;
+                // iana
+                case x_t:
+                    return modelvndparasolidtransmittext;
                 // apache
                 case xaml:
                     return applicationxaml_xml;
@@ -7079,6 +7418,8 @@ namespace FTTLib
                 case z7:
                 case z8:
                     return applicationxzmachine;
+                case z80:
+                    return applicationxspectrumz80;
                 // iana
                 case zaz:
                     return applicationvndzzazzdeck_xml;
@@ -7115,12 +7456,16 @@ namespace FTTLib
                     return new string[] { "1km" };
                 case applicationxgenesis32xrom:
                     return new string[] { "32x", "mdx" };
+                case applicationxlxexecutable:
+                    return new string[] { "386", "sys", "vxd" };
                 case textvndin3d3dml:
                     return new string[] { "3dml" };
                 case applicationxnintendo3dsrom:
                     return new string[] { "3ds", "cci" };
                 case applicationxnintendo3dsexecutable:
                     return new string[] { "3dsx" };
+                case imagexhasselblad3fr:
+                    return new string[] { "3fr" };
                 case video3gpp2:
                     return new string[] { "3g2", "3gp2", "3gpp2" };
                 case video3gpp:
@@ -7129,8 +7474,12 @@ namespace FTTLib
                     return new string[] { "3mf" };
                 case applicationxt602:
                     return new string[] { "602" };
+                case audiox669:
+                    return new string[] { "669", "uni" };
                 case applicationx7zcompressed:
                     return new string[] { "7z", "7z001" };
+                case applicationxchip8octosource:
+                    return new string[] { "8o" };
                 case applicationxarchive:
                     return new string[] { "a", "ar", "lib" };
                 case applicationxatari2600rom:
@@ -7139,8 +7488,8 @@ namespace FTTLib
                     return new string[] { "a78" };
                 case audioxpnaudibleaudio:
                     return new string[] { "aa" };
-                case applicationxauthorwarebin:
-                    return new string[] { "aab", "x32", "u32", "vox" };
+                case applicationvndandroidappbundle:
+                    return new string[] { "aab" };
                 case audioaac:
                     return new string[] { "aac", "adts" };
                 case applicationxauthorwaremap:
@@ -7193,6 +7542,8 @@ namespace FTTLib
                     return new string[] { "ait" };
                 case applicationxalz:
                     return new string[] { "alz" };
+                case applicationxamf:
+                    return new string[] { "amf" };
                 case applicationvndamigaami:
                     return new string[] { "ami" };
                 case applicationautomationmlaml_xml:
@@ -7231,6 +7582,8 @@ namespace FTTLib
                     return new string[] { "arc" };
                 case applicationxarj:
                     return new string[] { "arj" };
+                case applicationxsf3archive:
+                    return new string[] { "arsf3", "sf3" };
                 case imagexsonyarw:
                     return new string[] { "arw" };
                 case applicationxapplixspreadsheet:
@@ -7239,6 +7592,8 @@ namespace FTTLib
                     return new string[] { "asar" };
                 case textxcommonlisp:
                     return new string[] { "asd", "fasl", "lisp", "ros" };
+                case imagexaseprite:
+                    return new string[] { "ase", "aseprite" };
                 case applicationvndmsasf:
                     return new string[] { "asf" };
                 case textxasm:
@@ -7265,6 +7620,8 @@ namespace FTTLib
                     return new string[] { "atx" };
                 case audiobasic:
                     return new string[] { "au", "snd" };
+                case audioxsf3:
+                    return new string[] { "ausf3" };
                 case textxauthors:
                     return new string[] { "authors" };
                 case textxsystemdunit:
@@ -7281,7 +7638,7 @@ namespace FTTLib
                     return new string[] { "aw" };
                 case audioamrwb:
                     return new string[] { "awb" };
-                case applicationxawk:
+                case textxawk:
                     return new string[] { "awk" };
                 case audioannodex:
                     return new string[] { "axa" };
@@ -7306,7 +7663,7 @@ namespace FTTLib
                 case textxbasic:
                     return new string[] { "bas" };
                 case applicationxbat:
-                    return new string[] { "bat" };
+                    return new string[] { "bat", "cmd" };
                 case applicationxbcpio:
                     return new string[] { "bcpio" };
                 case applicationxfontbdf:
@@ -7341,11 +7698,13 @@ namespace FTTLib
                     return new string[] { "box" };
                 case applicationxbpspatch:
                     return new string[] { "bps" };
+                case applicationxbrotli:
+                    return new string[] { "br" };
                 case chemicalxpdb:
                     return new string[] { "brk" };
                 case applicationvndprocreatebrush:
                     return new string[] { "brush" };
-                case applicationvndprocratebrushset:
+                case applicationvndprocreatebrushset:
                     return new string[] { "brushset" };
                 case applicationxbsdiff:
                     return new string[] { "bsdiff" };
@@ -7355,11 +7714,13 @@ namespace FTTLib
                     return new string[] { "bst" };
                 case imageprsbtif:
                     return new string[] { "btif", "btf" };
+                case applicationxgitbundle:
+                    return new string[] { "bundle", "gitbundle", "bdl" };
                 case applicationxbzip1:
                     return new string[] { "bz" };
                 case applicationxbzip2:
                     return new string[] { "bz2", "boz" };
-                case applicationxbzip3:
+                case applicationvndbzip3:
                     return new string[] { "bz3" };
                 case applicationvndcluetrustcartomobileconfig:
                     return new string[] { "c11amc" };
@@ -7371,7 +7732,7 @@ namespace FTTLib
                     return new string[] { "cab" };
                 case audioxcaf:
                     return new string[] { "caf" };
-                case applicationvndcurlcar:
+                case applicationvndipldcar:
                     return new string[] { "car" };
                 case applicationvndmspkiseccat:
                     return new string[] { "cat" };
@@ -7419,18 +7780,24 @@ namespace FTTLib
                     return new string[] { "cdr" };
                 case chemicalxcdx:
                     return new string[] { "cdx" };
+                case applicationvndcyclonedx_json:
+                    return new string[] { "cdxjson" };
                 case applicationvndchemdraw_xml:
                     return new string[] { "cdxml" };
+                case applicationvndcyclonedx_xml:
+                    return new string[] { "cdxxml" };
                 case applicationvndcinderella:
                     return new string[] { "cdy" };
                 case imagexkisscel:
                     return new string[] { "cel", "kcf" };
                 case applicationpkixcert:
-                    return new string[] { "cer" };
+                    return new string[] { "cer", "cert", "crt" };
                 case applicationxcfscompressed:
                     return new string[] { "cfs" };
                 case imagecgm:
                     return new string[] { "cgm" };
+                case applicationxchip8program:
+                    return new string[] { "ch8", "sc8", "xo8" };
                 case textxchangelog:
                     return new string[] { "changelog" };
                 case applicationxchat:
@@ -7449,12 +7816,14 @@ namespace FTTLib
                     return new string[] { "cil" };
                 case textjavascript:
                     return new string[] { "cjs", "js", "jsm", "mjs" };
-                case textxopenclsrc:
+                case textxopenclcsrc:
                     return new string[] { "cl" };
                 case applicationvndclaymore:
                     return new string[] { "cla" };
                 case applicationxjava:
                     return new string[] { "class" };
+                case textxopenclc__src:
+                    return new string[] { "clcpp" };
                 case modelvndcld:
                     return new string[] { "cld" };
                 case applicationvndcrickclickerkeyboard:
@@ -7517,7 +7886,7 @@ namespace FTTLib
                     return new string[] { "cryptonote" };
                 case textxcsharp:
                     return new string[] { "cs" };
-                case applicationxcsh:
+                case textxcsh:
                     return new string[] { "csh" };
                 case applicationvndcitationstylesstyle_xml:
                     return new string[] { "csl" };
@@ -7527,6 +7896,8 @@ namespace FTTLib
                     return new string[] { "cso" };
                 case applicationvndcommonspace:
                     return new string[] { "csp" };
+                case applicationpkcs10:
+                    return new string[] { "csr", "p10" };
                 case textcss:
                     return new string[] { "css" };
                 case textcsv:
@@ -7551,6 +7922,20 @@ namespace FTTLib
                     return new string[] { "cww" };
                 case textxdsrc:
                     return new string[] { "d", "di" };
+                case applicationxspectrumd80:
+                    return new string[] { "d40" };
+                case applicationxcommodored64disk:
+                    return new string[] { "d64" };
+                case applicationxcommodored71disk:
+                    return new string[] { "d71" };
+                case applicationxcommodored80disk:
+                    return new string[] { "d80" };
+                case applicationxcommodored81disk:
+                    return new string[] { "d81" };
+                case applicationxcommodored82disk:
+                    return new string[] { "d82" };
+                case applicationxcommodored90disk:
+                    return new string[] { "d90" };
                 case modelvndcollada_xml:
                     return new string[] { "dae" };
                 case applicationvndmobiusdaf:
@@ -7579,12 +7964,12 @@ namespace FTTLib
                     return new string[] { "ddd" };
                 case applicationvndsyncmldmddf_xml:
                     return new string[] { "ddf" };
-                case imagexdds:
+                case imagevndmsdds:
                     return new string[] { "dds" };
                 case applicationvnddebianbinarypackage:
                     return new string[] { "deb", "udeb" };
-                case applicationxx509cacert:
-                    return new string[] { "der", "crt", "cert", "pem" };
+                case applicationpkcs7mime:
+                    return new string[] { "der", "p7c", "p7m", "p7z", "pem" };
                 case applicationxdesktop:
                     return new string[] { "desktop", "kdelnk" };
                 case applicationvnddreamfactory:
@@ -7647,10 +8032,16 @@ namespace FTTLib
                     return new string[] { "dsc" };
                 case audioxdsf:
                     return new string[] { "dsf" };
+                case applicationxspectrumdsk:
+                    return new string[] { "dsk" };
                 case textxdsl:
                     return new string[] { "dsl" };
+                case audioxdsp:
+                    return new string[] { "dsm", "dsp" };
                 case applicationdssc_der:
                     return new string[] { "dssc" };
+                case textxmsvisualstudioworkspace:
+                    return new string[] { "dsw" };
                 case textxdevicetreebinary:
                     return new string[] { "dtb" };
                 case applicationxmldtd:
@@ -7694,7 +8085,7 @@ namespace FTTLib
                 case applicationvndnovadigmedx:
                     return new string[] { "edx" };
                 case applicationvndmicrosoftportableexecutable:
-                    return new string[] { "efi", "ocx", "sys" };
+                    return new string[] { "efi", "ocx" };
                 case applicationvndpicsel:
                     return new string[] { "efif" };
                 case applicationxegon:
@@ -7731,6 +8122,8 @@ namespace FTTLib
                     return new string[] { "epsgz", "epsigz", "epsfgz" };
                 case applicationepub_zip:
                     return new string[] { "epub" };
+                case imagexepsonerf:
+                    return new string[] { "erf" };
                 case applicationxerislink_cbor:
                     return new string[] { "eris" };
                 case textxerlang:
@@ -7771,6 +8164,8 @@ namespace FTTLib
                     return new string[] { "ez3" };
                 case textxfortran:
                     return new string[] { "f", "f90", "f95", "for", "f77" };
+                case imagevndblockfactfacti:
+                    return new string[] { "facti" };
                 case applicationxfictionbook_xml:
                     return new string[] { "fb2" };
                 case applicationxzipcompressedfb2:
@@ -7795,6 +8190,10 @@ namespace FTTLib
                     return new string[] { "fe_launch" };
                 case textxgherkin:
                     return new string[] { "feature" };
+                case imagexfarbfeld:
+                    return new string[] { "ff" };
+                case imagexhasselbladfff:
+                    return new string[] { "fff" };
                 case applicationvndfujitsuoasysgp:
                     return new string[] { "fg5" };
                 case imagexfreehand:
@@ -7845,8 +8244,6 @@ namespace FTTLib
                     return new string[] { "fpx" };
                 case applicationvndfscweblaunch:
                     return new string[] { "fsc" };
-                case imagevndfst:
-                    return new string[] { "fst" };
                 case applicationvndfluxtimeclip:
                     return new string[] { "ftc" };
                 case applicationvndanserwebfundstransferinitiation:
@@ -7865,6 +8262,10 @@ namespace FTTLib
                     return new string[] { "g3" };
                 case applicationvndgeospace:
                     return new string[] { "g3w" };
+                case applicationxcommodoreg64disk:
+                    return new string[] { "g64" };
+                case applicationxcommodoreg71disk:
+                    return new string[] { "g71" };
                 case applicationvndgrooveaccount:
                     return new string[] { "gac" };
                 case applicationxtads:
@@ -7898,7 +8299,7 @@ namespace FTTLib
                 case textvndfamilysearchgedcom:
                     return new string[] { "ged", "gedcom" };
                 case applicationxgenesisrom:
-                    return new string[] { "gen", "md", "sgd" };
+                    return new string[] { "gen", "68k", "sgd" };
                 case applicationvnddynageo:
                     return new string[] { "geo" };
                 case applicationgeo_json:
@@ -7963,6 +8364,8 @@ namespace FTTLib
                     return new string[] { "gra" };
                 case textxgradle:
                     return new string[] { "gradle" };
+                case textxgradlekts:
+                    return new string[] { "gradlekts" };
                 case applicationsrgs:
                     return new string[] { "gram" };
                 case applicationxgrampsxml:
@@ -8009,14 +8412,18 @@ namespace FTTLib
                     return new string[] { "h264" };
                 case applicationvndhal_xml:
                     return new string[] { "hal" };
+                case applicationhar_json:
+                    return new string[] { "har" };
                 case applicationvndhbci:
                     return new string[] { "hbci" };
                 case textxhandlebarstemplate:
                     return new string[] { "hbs" };
                 case applicationxvirtualboxhdd:
                     return new string[] { "hdd" };
+                case applicationxspectrumhdf:
+                    return new string[] { "hdf" };
                 case applicationxhdf:
-                    return new string[] { "hdf", "hdf4", "h4", "hdf5", "h5" };
+                    return new string[] { "hdf4", "h4", "hdf5", "h5" };
                 case imagevndradiance:
                     return new string[] { "hdr", "pic", "rgbe", "xyze" };
                 case imageheif:
@@ -8061,6 +8468,8 @@ namespace FTTLib
                     return new string[] { "hvs" };
                 case applicationxhwp:
                     return new string[] { "hwp" };
+                case applicationxhwpx:
+                    return new string[] { "hwpx" };
                 case applicationxhwt:
                     return new string[] { "hwt" };
                 case applicationvndintergeo:
@@ -8093,6 +8502,10 @@ namespace FTTLib
                     return new string[] { "igx" };
                 case applicationvndshanainformedinterchange:
                     return new string[] { "iif" };
+                case imagexphaseoneiiq:
+                    return new string[] { "iiq" };
+                case imagexsf3:
+                    return new string[] { "imgsf3" };
                 case applicationvndaccpacsimplyimp:
                     return new string[] { "imp" };
                 case applicationvndmsims:
@@ -8225,6 +8638,8 @@ namespace FTTLib
                     return new string[] { "k7" };
                 case applicationxkarbon:
                     return new string[] { "karbon" };
+                case applicationkbl_xml:
+                    return new string[] { "kbl" };
                 case applicationxkeepass2:
                     return new string[] { "kdbx" };
                 case imagexkodakkdc:
@@ -8307,10 +8722,14 @@ namespace FTTLib
                     return new string[] { "loas", "xhe" };
                 case textxlog:
                     return new string[] { "log" };
+                case applicationxsf3log:
+                    return new string[] { "logsf3" };
                 case applicationlost_xml:
                     return new string[] { "lostxml" };
                 case applicationzip_dotlottie:
                     return new string[] { "lottie" };
+                case textxlrc:
+                    return new string[] { "lrc" };
                 case applicationvndmslrm:
                     return new string[] { "lrm" };
                 case applicationxlrzip:
@@ -8343,6 +8762,8 @@ namespace FTTLib
                     return new string[] { "lzo" };
                 case textxobjcsrc:
                     return new string[] { "m" };
+                case audioxmod:
+                    return new string[] { "m15", "stk", "nst", "fst" };
                 case videovndmpegurl:
                     return new string[] { "m1u", "m4u", "mxu" };
                 case applicationmp21:
@@ -8389,16 +8810,28 @@ namespace FTTLib
                     return new string[] { "mcd" };
                 case textvndcurlmcurl:
                     return new string[] { "mcurl" };
+                case applicationxsegapicorom:
+                    return new string[] { "md" };
                 case applicationxlmdb:
                     return new string[] { "mdb", "lmdb" };
+                case imagexminoltamdc:
+                    return new string[] { "mdc" };
                 case imagevndmsmodi:
                     return new string[] { "mdi" };
+                case applicationxspectrummdr:
+                    return new string[] { "mdr" };
                 case textxtroffme:
                     return new string[] { "me" };
+                case audioxmed:
+                    return new string[] { "med" };
+                case imagexmamiyamef:
+                    return new string[] { "mef" };
                 case textxmeson:
-                    return new string[] { "mesonbuild", "mesonoptionstxt" };
+                    return new string[] { "mesonbuild", "mesonoptions", "mesonoptionstxt" };
                 case applicationmetalink4_xml:
                     return new string[] { "meta4" };
+                case applicationxfreedesktopappstreamcomponent:
+                    return new string[] { "metainfoxml", "appdataxml" };
                 case applicationmetalink_xml:
                     return new string[] { "metalink" };
                 case applicationmets_xml:
@@ -8409,6 +8842,8 @@ namespace FTTLib
                     return new string[] { "mft" };
                 case applicationxmagicpoint:
                     return new string[] { "mgp" };
+                case applicationxspectrummgt:
+                    return new string[] { "mgt" };
                 case applicationvndproteusmagazine:
                     return new string[] { "mgz" };
                 case applicationxmimearchive:
@@ -8425,14 +8860,16 @@ namespace FTTLib
                     return new string[] { "mj2", "mjp2" };
                 case videoxmjpeg:
                     return new string[] { "mjpeg", "mjpg" };
-                case videoxmatroska3d:
+                case videomatroska3d:
                     return new string[] { "mk3d" };
-                case audioxmatroska:
+                case audiomatroska:
                     return new string[] { "mka" };
                 case textmarkdown:
                     return new string[] { "mkd", "markdown" };
                 case videoxmatroska:
-                    return new string[] { "mkv", "mks" };
+                    return new string[] { "mks" };
+                case videomatroska:
+                    return new string[] { "mkv" };
                 case textxocaml:
                     return new string[] { "ml", "mli" };
                 case applicationvnddolbymlp:
@@ -8457,10 +8894,16 @@ namespace FTTLib
                     return new string[] { "mobi", "prc" };
                 case textxmoc:
                     return new string[] { "moc" };
+                case applicationxobject:
+                    return new string[] { "mod" };
                 case applicationmods_xml:
                     return new string[] { "mods" };
+                case modelxsf3:
+                    return new string[] { "modsf3" };
                 case textxmof:
                     return new string[] { "mof" };
+                case imagexleafmos:
+                    return new string[] { "mos" };
                 case videoxsgimovie:
                     return new string[] { "movie" };
                 case audiomp2:
@@ -8537,6 +8980,8 @@ namespace FTTLib
                     return new string[] { "msx" };
                 case modelmtl:
                     return new string[] { "mtl" };
+                case audioxmtm:
+                    return new string[] { "mtm" };
                 case textxmup:
                     return new string[] { "mup", "not" };
                 case applicationvndmusician:
@@ -8561,6 +9006,8 @@ namespace FTTLib
                     return new string[] { "mxml", "xhvml", "xvml", "xvm" };
                 case applicationvndtriscapemxs:
                     return new string[] { "mxs" };
+                case applicationvndnokiangagesymbianinstall:
+                    return new string[] { "n-gage" };
                 case textn3:
                     return new string[] { "n3" };
                 case applicationxn64rom:
@@ -8571,7 +9018,7 @@ namespace FTTLib
                     return new string[] { "nbp" };
                 case applicationxdtbncx_xml:
                     return new string[] { "ncx" };
-                case applicationxnintendodsrom:
+                case applicationvndnintendonitrorom:
                     return new string[] { "nds" };
                 case imagexnikonnef:
                     return new string[] { "nef" };
@@ -8579,8 +9026,6 @@ namespace FTTLib
                     return new string[] { "nes", "nez", "unf", "unif" };
                 case textxnfo:
                     return new string[] { "nfo" };
-                case applicationvndnokiangagesymbianinstall:
-                    return new string[] { "n-gage" };
                 case applicationxneogeopocketcolorrom:
                     return new string[] { "ngc" };
                 case applicationvndnokiangagedata:
@@ -8607,12 +9052,16 @@ namespace FTTLib
                     return new string[] { "npx" };
                 case applicationnquads:
                     return new string[] { "nq" };
+                case applicationxnrg:
+                    return new string[] { "nrg" };
                 case imagexnikonnrw:
                     return new string[] { "nrw" };
                 case applicationxnetshowchannel:
                     return new string[] { "nsc" };
                 case applicationvndlotusnotes:
                     return new string[] { "nsf" };
+                case textxnsis:
+                    return new string[] { "nsi", "nsh" };
                 case videoxnsv:
                     return new string[] { "nsv" };
                 case applicationntriples:
@@ -8623,10 +9072,12 @@ namespace FTTLib
                     return new string[] { "nu" };
                 case applicationvndapplenumbers:
                     return new string[] { "numbers" };
+                case applicationxlowresnxprogram:
+                    return new string[] { "nx" };
                 case applicationxnzb:
                     return new string[] { "nzb" };
-                case applicationxobject:
-                    return new string[] { "o", "mod" };
+                case applicationxcoff:
+                    return new string[] { "o", "obj" };
                 case applicationvndfujitsuoasys2:
                     return new string[] { "oa2" };
                 case applicationvndfujitsuoasys3:
@@ -8637,8 +9088,6 @@ namespace FTTLib
                     return new string[] { "obd" };
                 case applicationvndopenbloxgame_xml:
                     return new string[] { "obgx" };
-                case applicationxtgif:
-                    return new string[] { "obj" };
                 case textxocl:
                     return new string[] { "ocl" };
                 case applicationoda:
@@ -8727,16 +9176,14 @@ namespace FTTLib
                     return new string[] { "oxt" };
                 case textxpascal:
                     return new string[] { "p", "pas" };
-                case applicationpkcs10:
-                    return new string[] { "p10" };
                 case applicationpkcs12:
                     return new string[] { "p12", "pfx" };
                 case applicationxpagemaker:
                     return new string[] { "p65", "pm6", "pmd" };
+                case imagexxvthumbnail:
+                    return new string[] { "p7" };
                 case applicationxpkcs7certificates:
                     return new string[] { "p7b", "spc" };
-                case applicationpkcs7mime:
-                    return new string[] { "p7c", "p7m" };
                 case applicationxpkcs7certreqresp:
                     return new string[] { "p7r" };
                 case applicationpkcs7signature:
@@ -8745,6 +9192,8 @@ namespace FTTLib
                     return new string[] { "p8" };
                 case applicationpkcs8encrypted:
                     return new string[] { "p8e" };
+                case applicationxpico8rom:
+                    return new string[] { "p8rom" };
                 case applicationxnsproxyautoconfig:
                     return new string[] { "pac" };
                 case applicationxjavapack200:
@@ -8753,6 +9202,8 @@ namespace FTTLib
                     return new string[] { "pages" };
                 case applicationxpak:
                     return new string[] { "pak" };
+                case imagexportablearbitrarymap:
+                    return new string[] { "pam" };
                 case applicationxpar2:
                     return new string[] { "par2" };
                 case applicationvndapacheparquet:
@@ -8819,6 +9270,8 @@ namespace FTTLib
                     return new string[] { "phm" };
                 case applicationxphp:
                     return new string[] { "php", "php3", "php4", "php5", "phps" };
+                case modelxsf3physics:
+                    return new string[] { "physsf3" };
                 case applicationxtexpk:
                     return new string[] { "pk" };
                 case applicationpkixcmp:
@@ -8917,6 +9370,8 @@ namespace FTTLib
                     return new string[] { "ptid" };
                 case applicationvndmspublisher:
                     return new string[] { "pub" };
+                case textvndplantuml:
+                    return new string[] { "puml" };
                 case applicationvnd3gpppicbwvar:
                     return new string[] { "pvb" };
                 case applicationxpw:
@@ -8943,6 +9398,8 @@ namespace FTTLib
                     return new string[] { "pysu" };
                 case videovndmsplayreadymediapyv:
                     return new string[] { "pyv" };
+                case applicationxspectrumpzx:
+                    return new string[] { "pzx" };
                 case applicationvndepsonquickanime:
                     return new string[] { "qam" };
                 case applicationvndintuqbo:
@@ -9011,6 +9468,8 @@ namespace FTTLib
                     return new string[] { "reg" };
                 case textxreject:
                     return new string[] { "rej" };
+                case applicationxfreedesktopappstreamreleases:
+                    return new string[] { "releasesxml" };
                 case applicationp2poverlay_xml:
                     return new string[] { "relo" };
                 case applicationvndbusinessobjects:
@@ -9077,10 +9536,14 @@ namespace FTTLib
                     return new string[] { "rusd" };
                 case videovndrnrealvideo:
                     return new string[] { "rv", "rvx" };
+                case applicationxwiirom:
+                    return new string[] { "rvz", "wia" };
                 case imagexpanasonicrw2:
-                    return new string[] { "rw2" };
+                    return new string[] { "rw2", "rwl" };
                 case applicationxrzip:
                     return new string[] { "rz" };
+                case applicationxspectrumrzx:
+                    return new string[] { "rzx" };
                 case audioxs3m:
                     return new string[] { "s3m" };
                 case applicationvndyamahasmafaudio:
@@ -9115,8 +9578,8 @@ namespace FTTLib
                     return new string[] { "scs" };
                 case textxscss:
                     return new string[] { "scss" };
-                case imagexsct:
-                    return new string[] { "sct" };
+                case textscriptlet:
+                    return new string[] { "sct", "wsc" };
                 case textvndcurlscurl:
                     return new string[] { "scurl" };
                 case applicationxstardraw:
@@ -9137,6 +9600,8 @@ namespace FTTLib
                     return new string[] { "sdw", "vor" };
                 case applicationxsea:
                     return new string[] { "sea" };
+                case textxsed:
+                    return new string[] { "sed" };
                 case applicationvndseemail:
                     return new string[] { "see" };
                 case applicationvndfdsnseed:
@@ -9177,7 +9642,7 @@ namespace FTTLib
                     return new string[] { "sgl" };
                 case textsgml:
                     return new string[] { "sgml", "sgm" };
-                case applicationxshellscript:
+                case textxshellscript:
                     return new string[] { "sh" };
                 case applicationxdiashape:
                     return new string[] { "shape" };
@@ -9221,9 +9686,11 @@ namespace FTTLib
                     return new string[] { "sldx" };
                 case textslim:
                     return new string[] { "slim", "slm" };
+                case textslint:
+                    return new string[] { "slint" };
                 case applicationroutestsid_xml:
                     return new string[] { "sls" };
-                case applicationvndepsonsalt:
+                case applicationxspectrumslt:
                     return new string[] { "slt" };
                 case applicationvndstepmaniastepchart:
                     return new string[] { "sm" };
@@ -9241,6 +9708,8 @@ namespace FTTLib
                     return new string[] { "smv" };
                 case applicationvndstepmaniapackage:
                     return new string[] { "smzip" };
+                case applicationxspectrumsna:
+                    return new string[] { "sna" };
                 case applicationvndsnap:
                     return new string[] { "snap" };
                 case applicationxfontsnf:
@@ -9251,6 +9720,8 @@ namespace FTTLib
                     return new string[] { "spd" };
                 case textspdx:
                     return new string[] { "spdx" };
+                case applicationspdx_json:
+                    return new string[] { "spdxjson" };
                 case textxrpmspec:
                     return new string[] { "spec" };
                 case applicationvndyamahasmafphrase:
@@ -9268,7 +9739,7 @@ namespace FTTLib
                 case applicationxsqlite2:
                     return new string[] { "sqlite2" };
                 case applicationvndsqlite3:
-                    return new string[] { "sqlite3" };
+                    return new string[] { "sqlite3", "sqlite" };
                 case imagexsonysr2:
                     return new string[] { "sr2" };
                 case applicationxwaissource:
@@ -9281,6 +9752,8 @@ namespace FTTLib
                     return new string[] { "srt" };
                 case applicationsru_xml:
                     return new string[] { "sru" };
+                case imagexsamsungsrw:
+                    return new string[] { "srw" };
                 case applicationsparqlresults_xml:
                     return new string[] { "srx" };
                 case textxssa:
@@ -9305,8 +9778,6 @@ namespace FTTLib
                     return new string[] { "stf" };
                 case applicationvndsunxmlimpresstemplate:
                     return new string[] { "sti" };
-                case applicationhyperstudio:
-                    return new string[] { "stk" };
                 case modelstl:
                     return new string[] { "stl" };
                 case audioxstm:
@@ -9365,22 +9836,30 @@ namespace FTTLib
                     return new string[] { "sxw" };
                 case applicationxsylk:
                     return new string[] { "sylk", "slk" };
+                case applicationvndppsystemverify_xml:
+                    return new string[] { "systemverify" };
+                case applicationxspectrumszx:
+                    return new string[] { "szx", "zxstate" };
                 case textxtxt2tags:
                     return new string[] { "t2t" };
                 case applicationxt3vmimage:
                     return new string[] { "t3" };
                 case imaget38:
                     return new string[] { "t38" };
+                case applicationxsf3table:
+                    return new string[] { "tabsf3" };
                 case applicationvndmynfc:
                     return new string[] { "taglet" };
                 case audioxtak:
                     return new string[] { "tak" };
                 case applicationvndtaointentmodulearchive:
                     return new string[] { "tao" };
-                case imagevndtencenttap:
-                    return new string[] { "tap" };
+                case applicationxcommodoretape:
+                    return new string[] { "tap", "t64" };
                 case applicationxtar:
                     return new string[] { "tar", "gtar", "gem" };
+                case applicationxbrotlicompressedtar:
+                    return new string[] { "tarbr", "tbr" };
                 case applicationxbzip1compressedtar:
                     return new string[] { "tarbz", "tbz" };
                 case applicationxbzip2compressedtar:
@@ -9419,7 +9898,7 @@ namespace FTTLib
                     return new string[] { "tei", "teicorpus" };
                 case textxtex:
                     return new string[] { "tex", "ltx", "sty", "cls", "dtx", "ins", "latex" };
-                case textxtexinfo:
+                case applicationtexinfo:
                     return new string[] { "texi", "texinfo" };
                 case applicationthraud_xml:
                     return new string[] { "tfi" };
@@ -9435,8 +9914,12 @@ namespace FTTLib
                     return new string[] { "themepack" };
                 case applicationvndmsofficetheme:
                     return new string[] { "thmx" };
+                case applicationxtic80item:
+                    return new string[] { "tic" };
                 case imagetiff:
                     return new string[] { "tif", "tiff" };
+                case imagextim:
+                    return new string[] { "tim" };
                 case applicationvndtmobilelivetv:
                     return new string[] { "tmo" };
                 case applicationxtiledtmx:
@@ -9491,8 +9974,12 @@ namespace FTTLib
                     return new string[] { "txf" };
                 case textplain:
                     return new string[] { "txt", "text", "conf", "def", "list", "in", "ini" };
+                case applicationxsf3text:
+                    return new string[] { "txtsf3" };
                 case textvndtypst:
                     return new string[] { "typ" };
+                case applicationxspectrumtzx:
+                    return new string[] { "tzx" };
                 case modelu3d:
                     return new string[] { "u3d" };
                 case messageglobaldeliverystatus:
@@ -9513,8 +10000,8 @@ namespace FTTLib
                     return new string[] { "ui" };
                 case textxuil:
                     return new string[] { "uil" };
-                case audioxmod:
-                    return new string[] { "ult", "uni", "m15", "mtm", "669", "med" };
+                case audioxult:
+                    return new string[] { "ult" };
                 case applicationxglulx:
                     return new string[] { "ulx" };
                 case applicationvndumajin:
@@ -9591,6 +10078,10 @@ namespace FTTLib
                     return new string[] { "vds" };
                 case applicationvndmsvisioviewer:
                     return new string[] { "vdx" };
+                case applicationvec_xml:
+                    return new string[] { "vec" };
+                case imagexsf3vector:
+                    return new string[] { "vecsf3" };
                 case textxvhdl:
                     return new string[] { "vhd", "vhdl" };
                 case applicationxvhdxdisk:
@@ -9707,8 +10198,6 @@ namespace FTTLib
                     return new string[] { "wri" };
                 case applicationxwonderswanrom:
                     return new string[] { "ws" };
-                case applicationxwonderswancolorrom:
-                    return new string[] { "wsc" };
                 case applicationwsdl_xml:
                     return new string[] { "wsdl" };
                 case textxpython:
@@ -9723,10 +10212,8 @@ namespace FTTLib
                     return new string[] { "wvc" };
                 case applicationxwwf:
                     return new string[] { "wwf" };
-                case modelvndparasolidtransmitbinary:
-                    return new string[] { "x_b" };
-                case modelvndparasolidtransmittext:
-                    return new string[] { "x_t" };
+                case applicationxauthorwarebin:
+                    return new string[] { "x32", "u32", "vox" };
                 case modelx3d_xml:
                     return new string[] { "x3d", "x3dz" };
                 case modelx3d_binary:
@@ -9735,6 +10222,12 @@ namespace FTTLib
                     return new string[] { "x3dv", "x3dvz" };
                 case imagexsigmax3f:
                     return new string[] { "x3f" };
+                case applicationxcommodorex64disk:
+                    return new string[] { "x64" };
+                case modelvndparasolidtransmitbinary:
+                    return new string[] { "x_b" };
+                case modelvndparasolidtransmittext:
+                    return new string[] { "x_t" };
                 case applicationxaml_xml:
                     return new string[] { "xaml" };
                 case applicationxsilverlightapp:
@@ -9863,6 +10356,8 @@ namespace FTTLib
                     return new string[] { "z" };
                 case applicationxzmachine:
                     return new string[] { "z1", "z2", "z3", "z4", "z5", "z6", "z7", "z8" };
+                case applicationxspectrumz80:
+                    return new string[] { "z80" };
                 case applicationvndzzazzdeck_xml:
                     return new string[] { "zaz" };
                 case applicationxopenzim:

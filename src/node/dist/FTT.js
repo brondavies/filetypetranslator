@@ -5,9 +5,11 @@ const _19 = '19';
 const _1km = '1km';
 const _210 = '210';
 const _32x = '32x';
+const _386 = '386';
 const _3dml = '3dml';
 const _3ds = '3ds';
 const _3dsx = '3dsx';
+const _3fr = '3fr';
 const _3g2 = '3g2';
 const _3ga = '3ga';
 const _3gp = '3gp';
@@ -17,8 +19,10 @@ const _3gpp2 = '3gpp2';
 const _3mf = '3mf';
 const _602 = '602';
 const _669 = '669';
+const _68k = '68k';
 const _7z = '7z';
 const _7z001 = '7z001';
+const _8o = '8o';
 const _as = 'as';
 const _class = 'class';
 const _def = 'def';
@@ -65,6 +69,7 @@ const air = 'air';
 const ait = 'ait';
 const al = 'al';
 const alz = 'alz';
+const amf = 'amf';
 const ami = 'ami';
 const aml = 'aml';
 const amlx = 'amlx';
@@ -77,6 +82,7 @@ const ape = 'ape';
 const apk = 'apk';
 const apng = 'apng';
 const appcache = 'appcache';
+const appdataxml = 'appdataxml';
 const appimage = 'appimage';
 const appinstaller = 'appinstaller';
 const application = 'application';
@@ -129,9 +135,9 @@ const applicationgnunetdirectory = 'application/gnunet-directory';
 const applicationgpx_xml = 'application/gpx+xml';
 const applicationgxf = 'application/gxf';
 const applicationgzip = 'application/gzip';
+const applicationhar_json = 'application/har+json';
 const applicationhjson = 'application/hjson';
 const applicationhta = 'application/hta';
-const applicationhyperstudio = 'application/hyperstudio';
 const applicationillustrator = 'application/illustrator';
 const applicationinkml_xml = 'application/inkml+xml';
 const applicationipfix = 'application/ipfix';
@@ -143,6 +149,7 @@ const applicationjson = 'application/json';
 const applicationjson5 = 'application/json5';
 const applicationjsonml_json = 'application/jsonml+json';
 const applicationjsonpatch_json = 'application/json-patch+json';
+const applicationkbl_xml = 'application/kbl+xml';
 const applicationld_json = 'application/ld+json';
 const applicationlgr_xml = 'application/lgr+xml';
 const applicationlost_xml = 'application/lost+xml';
@@ -235,6 +242,7 @@ const applicationsieve = 'application/sieve';
 const applicationsmil_xml = 'application/smil+xml';
 const applicationsparqlquery = 'application/sparql-query';
 const applicationsparqlresults_xml = 'application/sparql-results+xml';
+const applicationspdx_json = 'application/spdx+json';
 const applicationsql = 'application/sql';
 const applicationsrgs = 'application/srgs';
 const applicationsrgs_xml = 'application/srgs+xml';
@@ -243,6 +251,7 @@ const applicationssdl_xml = 'application/ssdl+xml';
 const applicationssml_xml = 'application/ssml+xml';
 const applicationswid_xml = 'application/swid+xml';
 const applicationtei_xml = 'application/tei+xml';
+const applicationtexinfo = 'application/texinfo';
 const applicationthraud_xml = 'application/thraud+xml';
 const applicationtimestampeddata = 'application/timestamped-data';
 const applicationtoml = 'application/toml';
@@ -252,6 +261,7 @@ const applicationtypescript = 'application/typescript';
 const applicationubjson = 'application/ubjson';
 const applicationurcressheet_xml = 'application/urc-ressheet+xml';
 const applicationurctargetdesc_xml = 'application/urc-targetdesc+xml';
+const applicationvec_xml = 'application/vec+xml';
 const applicationvnd1000mindsdecisionmodel_xml = 'application/vnd.1000minds.decision-model+xml';
 const applicationvnd3gpp2tcap = 'application/vnd.3gpp2.tcap';
 const applicationvnd3gpppicbwlarge = 'application/vnd.3gpp.pic-bw-large';
@@ -276,6 +286,7 @@ const applicationvndamazonebook = 'application/vnd.amazon.ebook';
 const applicationvndamazonmobi8ebook = 'application/vnd.amazon.mobi8-ebook';
 const applicationvndamericandynamicsacc = 'application/vnd.americandynamics.acc';
 const applicationvndamigaami = 'application/vnd.amiga.ami';
+const applicationvndandroidappbundle = 'application/vnd.android.app-bundle';
 const applicationvndandroidpackagearchive = 'application/vnd.android.package-archive';
 const applicationvndanserwebcertificateissueinitiation = 'application/vnd.anser-web-certificate-issue-initiation';
 const applicationvndanserwebfundstransferinitiation = 'application/vnd.anser-web-funds-transfer-initiation';
@@ -294,6 +305,7 @@ const applicationvndbalsamiqbmml_xml = 'application/vnd.balsamiq.bmml+xml';
 const applicationvndblueicemultipass = 'application/vnd.blueice.multipass';
 const applicationvndbmi = 'application/vnd.bmi';
 const applicationvndbusinessobjects = 'application/vnd.businessobjects';
+const applicationvndbzip3 = 'application/vnd.bzip3';
 const applicationvndchemdraw_xml = 'application/vnd.chemdraw+xml';
 const applicationvndchesspgn = 'application/vnd.chess-pgn';
 const applicationvndchipnutskaraokemmd = 'application/vnd.chipnuts.karaoke-mmd';
@@ -319,8 +331,9 @@ const applicationvndcrickclickerwordbank = 'application/vnd.crick.clicker.wordba
 const applicationvndcriticaltoolswbs_xml = 'application/vnd.criticaltools.wbs+xml';
 const applicationvndctcposml = 'application/vnd.ctc-posml';
 const applicationvndcupsppd = 'application/vnd.cups-ppd';
-const applicationvndcurlcar = 'application/vnd.curl.car';
 const applicationvndcurlpcurl = 'application/vnd.curl.pcurl';
+const applicationvndcyclonedx_json = 'application/vnd.cyclonedx+json';
+const applicationvndcyclonedx_xml = 'application/vnd.cyclonedx+xml';
 const applicationvnddart = 'application/vnd.dart';
 const applicationvnddatavisionrdz = 'application/vnd.data-vision.rdz';
 const applicationvnddbf = 'application/vnd.dbf';
@@ -347,7 +360,6 @@ const applicationvndenliven = 'application/vnd.enliven';
 const applicationvndepsonesf = 'application/vnd.epson.esf';
 const applicationvndepsonmsf = 'application/vnd.epson.msf';
 const applicationvndepsonquickanime = 'application/vnd.epson.quickanime';
-const applicationvndepsonsalt = 'application/vnd.epson.salt';
 const applicationvndepsonssf = 'application/vnd.epson.ssf';
 const applicationvndeszigno3_xml = 'application/vnd.eszigno3+xml';
 const applicationvndezpixalbum = 'application/vnd.ezpix-album';
@@ -424,6 +436,7 @@ const applicationvndinterconformnet = 'application/vnd.intercon.formnet';
 const applicationvndintergeo = 'application/vnd.intergeo';
 const applicationvndintuqbo = 'application/vnd.intu.qbo';
 const applicationvndintuqfx = 'application/vnd.intu.qfx';
+const applicationvndipldcar = 'application/vnd.ipld.car';
 const applicationvndipunpluggedrcprofile = 'application/vnd.ipunplugged.rcprofile';
 const applicationvndirepositorypackage_xml = 'application/vnd.irepository.package+xml';
 const applicationvndisacfcs = 'application/vnd.isac.fcs';
@@ -507,6 +520,7 @@ const applicationvndmuveestyle = 'application/vnd.muvee.style';
 const applicationvndmynfc = 'application/vnd.mynfc';
 const applicationvndnatobindingdataobject_xml = 'application/vnd.nato.bindingdataobject+xml';
 const applicationvndneurolanguagenlu = 'application/vnd.neurolanguage.nlu';
+const applicationvndnintendonitrorom = 'application/vnd.nintendo.nitro.rom';
 const applicationvndnintendosnesrom = 'application/vnd.nintendo.snes.rom';
 const applicationvndnitf = 'application/vnd.nitf';
 const applicationvndnoblenetdirectory = 'application/vnd.noblenet-directory';
@@ -564,9 +578,10 @@ const applicationvndpicsel = 'application/vnd.picsel';
 const applicationvndpmiwidget = 'application/vnd.pmi.widget';
 const applicationvndpocketlearn = 'application/vnd.pocketlearn';
 const applicationvndpowerbuilder6 = 'application/vnd.powerbuilder6';
+const applicationvndppsystemverify_xml = 'application/vnd.pp.systemverify+xml';
 const applicationvndpreviewsystemsbox = 'application/vnd.previewsystems.box';
-const applicationvndprocratebrushset = 'application/vnd.procrate.brushset';
 const applicationvndprocreatebrush = 'application/vnd.procreate.brush';
+const applicationvndprocreatebrushset = 'application/vnd.procreate.brushset';
 const applicationvndprocreatedream = 'application/vnd.procreate.dream';
 const applicationvndproteusmagazine = 'application/vnd.proteus.magazine';
 const applicationvndpublisharedeltatree = 'application/vnd.publishare-delta-tree';
@@ -664,6 +679,7 @@ const applicationx7zcompressed = 'application/x-7z-compressed';
 const applicationxabiword = 'application/x-abiword';
 const applicationxace = 'application/x-ace';
 const applicationxalz = 'application/x-alz';
+const applicationxamf = 'application/x-amf';
 const applicationxamigadiskformat = 'application/x-amiga-disk-format';
 const applicationxamipro = 'application/x-amipro';
 const applicationxaml_xml = 'application/xaml+xml';
@@ -683,20 +699,20 @@ const applicationxatarilynxrom = 'application/x-atari-lynx-rom';
 const applicationxauthorwarebin = 'application/x-authorware-bin';
 const applicationxauthorwaremap = 'application/x-authorware-map';
 const applicationxauthorwareseg = 'application/x-authorware-seg';
-const applicationxawk = 'application/x-awk';
 const applicationxbat = 'application/x-bat';
 const applicationxbcpio = 'application/x-bcpio';
 const applicationxbittorrent = 'application/x-bittorrent';
 const applicationxblender = 'application/x-blender';
 const applicationxblorb = 'application/x-blorb';
 const applicationxbpspatch = 'application/x-bps-patch';
+const applicationxbrotli = 'application/x-brotli';
+const applicationxbrotlicompressedtar = 'application/x-brotli-compressed-tar';
 const applicationxbsdiff = 'application/x-bsdiff';
 const applicationxbzdvi = 'application/x-bzdvi';
 const applicationxbzip1 = 'application/x-bzip1';
 const applicationxbzip1compressedtar = 'application/x-bzip1-compressed-tar';
 const applicationxbzip2 = 'application/x-bzip2';
 const applicationxbzip2compressedtar = 'application/x-bzip2-compressed-tar';
-const applicationxbzip3 = 'application/x-bzip3';
 const applicationxbzip3compressedtar = 'application/x-bzip3-compressed-tar';
 const applicationxbzpdf = 'application/x-bzpdf';
 const applicationxbzpostscript = 'application/x-bzpostscript';
@@ -713,15 +729,27 @@ const applicationxcdlink = 'application/x-cdlink';
 const applicationxcdrdaotoc = 'application/x-cdrdao-toc';
 const applicationxcfscompressed = 'application/x-cfs-compressed';
 const applicationxchat = 'application/x-chat';
+const applicationxchip8octosource = 'application/x-chip8-octo-source';
+const applicationxchip8program = 'application/x-chip8-program';
 const applicationxchromeextension = 'application/x-chrome-extension';
 const applicationxcocoa = 'application/x-cocoa';
+const applicationxcoff = 'application/x-coff';
+const applicationxcommodored64disk = 'application/x-commodore-d64-disk';
+const applicationxcommodored71disk = 'application/x-commodore-d71-disk';
+const applicationxcommodored80disk = 'application/x-commodore-d80-disk';
+const applicationxcommodored81disk = 'application/x-commodore-d81-disk';
+const applicationxcommodored82disk = 'application/x-commodore-d82-disk';
+const applicationxcommodored90disk = 'application/x-commodore-d90-disk';
+const applicationxcommodoreg64disk = 'application/x-commodore-g64-disk';
+const applicationxcommodoreg71disk = 'application/x-commodore-g71-disk';
+const applicationxcommodoretape = 'application/x-commodore-tape';
+const applicationxcommodorex64disk = 'application/x-commodore-x64-disk';
 const applicationxcompress = 'application/x-compress';
 const applicationxcompressediso = 'application/x-compressed-iso';
 const applicationxcompressedtar = 'application/x-compressed-tar';
 const applicationxcore = 'application/x-core';
 const applicationxcpio = 'application/x-cpio';
 const applicationxcpiocompressed = 'application/x-cpio-compressed';
-const applicationxcsh = 'application/x-csh';
 const applicationxcue = 'application/x-cue';
 const applicationxdar = 'application/x-dar';
 const applicationxdesigner = 'application/x-designer';
@@ -753,6 +781,8 @@ const applicationxfontspeedo = 'application/x-font-speedo';
 const applicationxfontttx = 'application/x-font-ttx';
 const applicationxfonttype1 = 'application/x-font-type1';
 const applicationxfreearc = 'application/x-freearc';
+const applicationxfreedesktopappstreamcomponent = 'application/x-freedesktop-appstream-component';
+const applicationxfreedesktopappstreamreleases = 'application/x-freedesktop-appstream-releases';
 const applicationxgameboycolorrom = 'application/x-gameboy-color-rom';
 const applicationxgameboyrom = 'application/x-gameboy-rom';
 const applicationxgamegearrom = 'application/x-gamegear-rom';
@@ -764,6 +794,7 @@ const applicationxgenesis32xrom = 'application/x-genesis-32x-rom';
 const applicationxgenesisrom = 'application/x-genesis-rom';
 const applicationxgerberjob = 'application/x-gerber-job';
 const applicationxgettexttranslation = 'application/x-gettext-translation';
+const applicationxgitbundle = 'application/x-git-bundle';
 const applicationxglade = 'application/x-glade';
 const applicationxglulx = 'application/x-glulx';
 const applicationxgnucash = 'application/x-gnucash';
@@ -784,6 +815,7 @@ const applicationxhdf = 'application/x-hdf';
 const applicationxhfefloppyimage = 'application/x-hfe-floppy-image';
 const applicationxhtml_xml = 'application/xhtml+xml';
 const applicationxhwp = 'application/x-hwp';
+const applicationxhwpx = 'application/x-hwpx';
 const applicationxhwt = 'application/x-hwt';
 const applicationxica = 'application/x-ica';
 const applicationxipspatch = 'application/x-ips-patch';
@@ -817,9 +849,11 @@ const applicationxlha = 'application/x-lha';
 const applicationxlhz = 'application/x-lhz';
 const applicationxliff_xml = 'application/xliff+xml';
 const applicationxlmdb = 'application/x-lmdb';
+const applicationxlowresnxprogram = 'application/x-lowresnx-program';
 const applicationxlrzip = 'application/x-lrzip';
 const applicationxlrzipcompressedtar = 'application/x-lrzip-compressed-tar';
 const applicationxluabytecode = 'application/x-lua-bytecode';
+const applicationxlxexecutable = 'application/x-lx-executable';
 const applicationxlyx = 'application/x-lyx';
 const applicationxlz4 = 'application/x-lz4';
 const applicationxlz4compressedtar = 'application/x-lz4-compressed-tar';
@@ -870,8 +904,8 @@ const applicationxnetcdf = 'application/x-netcdf';
 const applicationxnetshowchannel = 'application/x-netshow-channel';
 const applicationxnintendo3dsexecutable = 'application/x-nintendo-3ds-executable';
 const applicationxnintendo3dsrom = 'application/x-nintendo-3ds-rom';
-const applicationxnintendodsrom = 'application/x-nintendo-ds-rom';
 const applicationxnintendoswitchxci = 'application/x-nintendo-switch-xci';
+const applicationxnrg = 'application/x-nrg';
 const applicationxnsproxyautoconfig = 'application/x-ns-proxy-autoconfig';
 const applicationxnuscript = 'application/x-nuscript';
 const applicationxnzb = 'application/x-nzb';
@@ -889,6 +923,7 @@ const applicationxpcenginerom = 'application/x-pc-engine-rom';
 const applicationxperfdata = 'application/x-perf-data';
 const applicationxperl = 'application/x-perl';
 const applicationxphp = 'application/x-php';
+const applicationxpico8rom = 'application/x-pico8-rom';
 const applicationxpkcs7certificates = 'application/x-pkcs7-certificates';
 const applicationxpkcs7certreqresp = 'application/x-pkcs7-certreqresp';
 const applicationxplanperfect = 'application/x-planperfect';
@@ -917,17 +952,33 @@ const applicationxrzip = 'application/x-rzip';
 const applicationxrzipcompressedtar = 'application/x-rzip-compressed-tar';
 const applicationxsami = 'application/x-sami';
 const applicationxsea = 'application/x-sea';
+const applicationxsegapicorom = 'application/x-sega-pico-rom';
+const applicationxsf3archive = 'application/x.sf3-archive';
+const applicationxsf3log = 'application/x.sf3-log';
+const applicationxsf3table = 'application/x.sf3-table';
+const applicationxsf3text = 'application/x.sf3-text';
 const applicationxsg1000rom = 'application/x-sg1000-rom';
 const applicationxshar = 'application/x-shar';
 const applicationxsharedlib = 'application/x-sharedlib';
 const applicationxsharedlibraryla = 'application/x-shared-library-la';
-const applicationxshellscript = 'application/x-shellscript';
 const applicationxshorten = 'application/x-shorten';
 const applicationxsiag = 'application/x-siag';
 const applicationxsilverlightapp = 'application/x-silverlight-app';
 const applicationxslt_xml = 'application/xslt+xml';
 const applicationxsmsrom = 'application/x-sms-rom';
 const applicationxsourcerpm = 'application/x-source-rpm';
+const applicationxspectrumd80 = 'application/x-spectrum-d80';
+const applicationxspectrumdsk = 'application/x-spectrum-dsk';
+const applicationxspectrumhdf = 'application/x-spectrum-hdf';
+const applicationxspectrummdr = 'application/x-spectrum-mdr';
+const applicationxspectrummgt = 'application/x-spectrum-mgt';
+const applicationxspectrumpzx = 'application/x-spectrum-pzx';
+const applicationxspectrumrzx = 'application/x-spectrum-rzx';
+const applicationxspectrumslt = 'application/x-spectrum-slt';
+const applicationxspectrumsna = 'application/x-spectrum-sna';
+const applicationxspectrumszx = 'application/x-spectrum-szx';
+const applicationxspectrumtzx = 'application/x-spectrum-tzx';
+const applicationxspectrumz80 = 'application/x-spectrum-z80';
 const applicationxspf_xml = 'application/xspf+xml';
 const applicationxspsspor = 'application/x-spss-por';
 const applicationxspsssav = 'application/x-spss-sav';
@@ -954,11 +1005,11 @@ const applicationxtarz = 'application/x-tarz';
 const applicationxtexgf = 'application/x-tex-gf';
 const applicationxtexpk = 'application/x-tex-pk';
 const applicationxtextfm = 'application/x-tex-tfm';
-const applicationxtgif = 'application/x-tgif';
 const applicationxtheme = 'application/x-theme';
 const applicationxthomsoncartridgememo7 = 'application/x-thomson-cartridge-memo7';
 const applicationxthomsoncassette = 'application/x-thomson-cassette';
 const applicationxthomsonsapimage = 'application/x-thomson-sap-image';
+const applicationxtic80item = 'application/x-tic80-item';
 const applicationxtiledtmx = 'application/x-tiled-tmx';
 const applicationxtiledtsx = 'application/x-tiled-tsx';
 const applicationxtrash = 'application/x-trash';
@@ -978,13 +1029,12 @@ const applicationxvirtualboyrom = 'application/x-virtual-boy-rom';
 const applicationxvmdkdisk = 'application/x-vmdk-disk';
 const applicationxwaissource = 'application/x-wais-source';
 const applicationxwebappmanifest_json = 'application/x-web-app-manifest+json';
+const applicationxwiirom = 'application/x-wii-rom';
 const applicationxwiiwad = 'application/x-wii-wad';
 const applicationxwindowsthemepack = 'application/x-windows-themepack';
-const applicationxwonderswancolorrom = 'application/x-wonderswan-color-rom';
 const applicationxwonderswanrom = 'application/x-wonderswan-rom';
 const applicationxwpg = 'application/x-wpg';
 const applicationxwwf = 'application/x-wwf';
-const applicationxx509cacert = 'application/x-x509-ca-cert';
 const applicationxxar = 'application/x-xar';
 const applicationxxbel = 'application/x-xbel';
 const applicationxxpinstall = 'application/x-xpinstall';
@@ -1009,10 +1059,13 @@ const apr = 'apr';
 const ar = 'ar';
 const arc = 'arc';
 const arj = 'arj';
+const arsf3 = 'arsf3';
 const arw = 'arw';
 const asar = 'asar';
 const asc = 'asc';
 const asd = 'asd';
+const ase = 'ase';
+const aseprite = 'aseprite';
 const asf = 'asf';
 const asm = 'asm';
 const aso = 'aso';
@@ -1035,6 +1088,7 @@ const audioamrwb = 'audio/amr-wb';
 const audioannodex = 'audio/annodex';
 const audiobasic = 'audio/basic';
 const audioflac = 'audio/flac';
+const audiomatroska = 'audio/matroska';
 const audiomidi = 'audio/midi';
 const audiomobilexmf = 'audio/mobile-xmf';
 const audiomp2 = 'audio/mp2';
@@ -1060,6 +1114,7 @@ const audiovndrip = 'audio/vnd.rip';
 const audiovndrnrealaudio = 'audio/vnd.rn-realaudio';
 const audiovndwave = 'audio/vnd.wave';
 const audiowebm = 'audio/webm';
+const audiox669 = 'audio/x-669';
 const audioxaifc = 'audio/x-aifc';
 const audioxaiff = 'audio/x-aiff';
 const audioxamzxml = 'audio/x-amzxml';
@@ -1067,33 +1122,38 @@ const audioxape = 'audio/x-ape';
 const audioxcaf = 'audio/x-caf';
 const audioxdff = 'audio/x-dff';
 const audioxdsf = 'audio/x-dsf';
+const audioxdsp = 'audio/x-dsp';
 const audioxgsm = 'audio/x-gsm';
 const audioxiriverpla = 'audio/x-iriver-pla';
 const audioxit = 'audio/x-it';
 const audioxm4b = 'audio/x-m4b';
 const audioxm4r = 'audio/x-m4r';
-const audioxmatroska = 'audio/x-matroska';
+const audioxmed = 'audio/x-med';
 const audioxminipsf = 'audio/x-minipsf';
 const audioxmo3 = 'audio/x-mo3';
 const audioxmod = 'audio/x-mod';
 const audioxmpegurl = 'audio/x-mpegurl';
 const audioxmsasx = 'audio/x-ms-asx';
 const audioxmswma = 'audio/x-ms-wma';
+const audioxmtm = 'audio/x-mtm';
 const audioxmusepack = 'audio/x-musepack';
 const audioxpnaudibleaudio = 'audio/x-pn-audibleaudio';
 const audioxpnrealaudioplugin = 'audio/x-pn-realaudio-plugin';
 const audioxpsflib = 'audio/x-psflib';
 const audioxs3m = 'audio/x-s3m';
 const audioxscpls = 'audio/x-scpls';
+const audioxsf3 = 'audio/x.sf3';
 const audioxstm = 'audio/x-stm';
 const audioxtak = 'audio/x-tak';
 const audioxtta = 'audio/x-tta';
+const audioxult = 'audio/x-ult';
 const audioxvoc = 'audio/x-voc';
 const audioxwavpack = 'audio/x-wavpack';
 const audioxwavpackcorrection = 'audio/x-wavpack-correction';
 const audioxxi = 'audio/x-xi';
 const audioxxm = 'audio/x-xm';
 const audioxxmf = 'audio/x-xmf';
+const ausf3 = 'ausf3';
 const authors = 'authors';
 const automount = 'automount';
 const avci = 'avci';
@@ -1119,6 +1179,7 @@ const bas = 'bas';
 const bat = 'bat';
 const bcpio = 'bcpio';
 const bdf = 'bdf';
+const bdl = 'bdl';
 const bdm = 'bdm';
 const bdmv = 'bdmv';
 const bdo = 'bdo';
@@ -1142,6 +1203,7 @@ const box = 'box';
 const boz = 'boz';
 const bpk = 'bpk';
 const bps = 'bps';
+const br = 'br';
 const brk = 'brk';
 const brush = 'brush';
 const brushset = 'brushset';
@@ -1151,6 +1213,7 @@ const bst = 'bst';
 const btf = 'btf';
 const btif = 'btif';
 const buffer = 'buffer';
+const bundle = 'bundle';
 const bz = 'bz';
 const bz2 = 'bz2';
 const bz3 = 'bz3';
@@ -1193,7 +1256,9 @@ const cdmio = 'cdmio';
 const cdmiq = 'cdmiq';
 const cdr = 'cdr';
 const cdx = 'cdx';
+const cdxjson = 'cdxjson';
 const cdxml = 'cdxml';
+const cdxxml = 'cdxxml';
 const cdy = 'cdy';
 const cel = 'cel';
 const cer = 'cer';
@@ -1201,6 +1266,7 @@ const cert = 'cert';
 const cfs = 'cfs';
 const cgb = 'cgb';
 const cgm = 'cgm';
+const ch8 = 'ch8';
 const changelog = 'changelog';
 const chat = 'chat';
 const chd = 'chd';
@@ -1219,6 +1285,7 @@ const cil = 'cil';
 const cjs = 'cjs';
 const cl = 'cl';
 const cla = 'cla';
+const clcpp = 'clcpp';
 const cld = 'cld';
 const clkk = 'clkk';
 const clkp = 'clkp';
@@ -1231,6 +1298,7 @@ const cls = 'cls';
 const cmake = 'cmake';
 const cmakeliststxt = 'cmakeliststxt';
 const cmc = 'cmc';
+const cmd = 'cmd';
 const cmdf = 'cmdf';
 const cml = 'cml';
 const cmp = 'cmp';
@@ -1265,6 +1333,7 @@ const csl = 'csl';
 const csml = 'csml';
 const cso = 'cso';
 const csp = 'csp';
+const csr = 'csr';
 const css = 'css';
 const cst = 'cst';
 const csv = 'csv';
@@ -1280,6 +1349,13 @@ const cww = 'cww';
 const cxt = 'cxt';
 const cxx = 'cxx';
 const d = 'd';
+const d40 = 'd40';
+const d64 = 'd64';
+const d71 = 'd71';
+const d80 = 'd80';
+const d81 = 'd81';
+const d82 = 'd82';
+const d90 = 'd90';
 const dae = 'dae';
 const daf = 'daf';
 const dar = 'dar';
@@ -1343,8 +1419,12 @@ const drm = 'drm';
 const drv = 'drv';
 const dsc = 'dsc';
 const dsf = 'dsf';
+const dsk = 'dsk';
 const dsl = 'dsl';
+const dsm = 'dsm';
+const dsp = 'dsp';
 const dssc = 'dssc';
+const dsw = 'dsw';
 const dtb = 'dtb';
 const dtd = 'dtd';
 const dts = 'dts';
@@ -1399,6 +1479,7 @@ const epsi = 'epsi';
 const epsibz2 = 'epsibz2';
 const epsigz = 'epsigz';
 const epub = 'epub';
+const erf = 'erf';
 const eris = 'eris';
 const erl = 'erl';
 const es = 'es';
@@ -1428,6 +1509,7 @@ const f4v = 'f4v';
 const f77 = 'f77';
 const f90 = 'f90';
 const f95 = 'f95';
+const facti = 'facti';
 const fasl = 'fasl';
 const fb2 = 'fb2';
 const fb2zip = 'fb2zip';
@@ -1441,6 +1523,8 @@ const fds = 'fds';
 const fdt = 'fdt';
 const fe_launch = 'fe_launch';
 const feature = 'feature';
+const ff = 'ff';
+const fff = 'fff';
 const fg5 = 'fg5';
 const fgd = 'fgd';
 const fh = 'fh';
@@ -1490,6 +1574,8 @@ const fzs = 'fzs';
 const g2w = 'g2w';
 const g3 = 'g3';
 const g3w = 'g3w';
+const g64 = 'g64';
+const g71 = 'g71';
 const gac = 'gac';
 const gam = 'gam';
 const gb = 'gb';
@@ -1523,6 +1609,7 @@ const ghf = 'ghf';
 const gif = 'gif';
 const gih = 'gih';
 const gim = 'gim';
+const gitbundle = 'gitbundle';
 const gjam = 'gjam';
 const glade = 'glade';
 const glb = 'glb';
@@ -1548,6 +1635,7 @@ const gqf = 'gqf';
 const gqs = 'gqs';
 const gra = 'gra';
 const gradle = 'gradle';
+const gradlekts = 'gradlekts';
 const gram = 'gram';
 const gramps = 'gramps';
 const gre = 'gre';
@@ -1580,6 +1668,7 @@ const h264 = 'h264';
 const h4 = 'h4';
 const h5 = 'h5';
 const hal = 'hal';
+const har = 'har';
 const hbci = 'hbci';
 const hbs = 'hbs';
 const hdd = 'hdd';
@@ -1615,6 +1704,7 @@ const hvd = 'hvd';
 const hvp = 'hvp';
 const hvs = 'hvs';
 const hwp = 'hwp';
+const hwpx = 'hwpx';
 const hwt = 'hwt';
 const hxx = 'hxx';
 const i2g = 'i2g';
@@ -1638,6 +1728,7 @@ const igm = 'igm';
 const igs = 'igs';
 const igx = 'igx';
 const iif = 'iif';
+const iiq = 'iiq';
 const ilbm = 'ilbm';
 const imageapng = 'image/apng';
 const imageastc = 'image/astc';
@@ -1689,22 +1780,22 @@ const imagetiff = 'image/tiff';
 const imagetifffx = 'image/tiff-fx';
 const imagevndadobephotoshop = 'image/vnd.adobe.photoshop';
 const imagevndairzipacceleratorazv = 'image/vnd.airzip.accelerator.azv';
+const imagevndblockfactfacti = 'image/vnd.blockfact.facti';
 const imagevnddecegraphic = 'image/vnd.dece.graphic';
 const imagevnddjvu = 'image/vnd.djvu';
 const imagevnddwg = 'image/vnd.dwg';
 const imagevnddxf = 'image/vnd.dxf';
 const imagevndfastbidsheet = 'image/vnd.fastbidsheet';
 const imagevndfpx = 'image/vnd.fpx';
-const imagevndfst = 'image/vnd.fst';
 const imagevndfujixeroxedmicsmmr = 'image/vnd.fujixerox.edmics-mmr';
 const imagevndfujixeroxedmicsrlc = 'image/vnd.fujixerox.edmics-rlc';
 const imagevndmicrosofticon = 'image/vnd.microsoft.icon';
+const imagevndmsdds = 'image/vnd.ms-dds';
 const imagevndmsmodi = 'image/vnd.ms-modi';
 const imagevndnetfpx = 'image/vnd.net-fpx';
 const imagevndpcob16 = 'image/vnd.pco.b16';
 const imagevndradiance = 'image/vnd.radiance';
 const imagevndrnrealpix = 'image/vnd.rn-realpix';
-const imagevndtencenttap = 'image/vnd.tencent.tap';
 const imagevndvalvesourcetexture = 'image/vnd.valve.source.texture';
 const imagevndwapwbmp = 'image/vnd.wap.wbmp';
 const imagevndxiff = 'image/vnd.xiff';
@@ -1713,6 +1804,7 @@ const imagewebp = 'image/webp';
 const imagewmf = 'image/wmf';
 const imagexadobedng = 'image/x-adobe-dng';
 const imagexapplixgraphics = 'image/x-applix-graphics';
+const imagexaseprite = 'image/x-aseprite';
 const imagexbzeps = 'image/x-bzeps';
 const imagexcanoncr2 = 'image/x-canon-cr2';
 const imagexcanoncr3 = 'image/x-canon-cr3';
@@ -1720,15 +1812,18 @@ const imagexcanoncrw = 'image/x-canon-crw';
 const imagexcmuraster = 'image/x-cmu-raster';
 const imagexcmx = 'image/x-cmx';
 const imagexcompressedxcf = 'image/x-compressed-xcf';
-const imagexdds = 'image/x-dds';
 const imagexeps = 'image/x-eps';
+const imagexepsonerf = 'image/x-epson-erf';
 const imagexexr = 'image/x-exr';
+const imagexfarbfeld = 'image/x-farbfeld';
 const imagexfreehand = 'image/x-freehand';
 const imagexfujiraf = 'image/x-fuji-raf';
 const imagexgimpgbr = 'image/x-gimp-gbr';
 const imagexgimpgih = 'image/x-gimp-gih';
 const imagexgimppat = 'image/x-gimp-pat';
 const imagexgzeps = 'image/x-gzeps';
+const imagexhasselblad3fr = 'image/x-hasselblad-3fr';
+const imagexhasselbladfff = 'image/x-hasselblad-fff';
 const imagexicns = 'image/x-icns';
 const imagexilbm = 'image/x-ilbm';
 const imagexjng = 'image/x-jng';
@@ -1737,9 +1832,12 @@ const imagexkisscel = 'image/x-kiss-cel';
 const imagexkodakdcr = 'image/x-kodak-dcr';
 const imagexkodakk25 = 'image/x-kodak-k25';
 const imagexkodakkdc = 'image/x-kodak-kdc';
+const imagexleafmos = 'image/x-leaf-mos';
 const imagexlwo = 'image/x-lwo';
 const imagexlws = 'image/x-lws';
 const imagexmacpaint = 'image/x-macpaint';
+const imagexmamiyamef = 'image/x-mamiya-mef';
+const imagexminoltamdc = 'image/x-minolta-mdc';
 const imagexminoltamrw = 'image/x-minolta-mrw';
 const imagexmsod = 'image/x-msod';
 const imagexnikonnef = 'image/x-nikon-nef';
@@ -1749,17 +1847,21 @@ const imagexpanasonicrw = 'image/x-panasonic-rw';
 const imagexpanasonicrw2 = 'image/x-panasonic-rw2';
 const imagexpentaxpef = 'image/x-pentax-pef';
 const imagexpfm = 'image/x-pfm';
+const imagexphaseoneiiq = 'image/x-phaseone-iiq';
 const imagexphm = 'image/x-phm';
 const imagexphotocd = 'image/x-photo-cd';
 const imagexpict = 'image/x-pict';
 const imagexportableanymap = 'image/x-portable-anymap';
+const imagexportablearbitrarymap = 'image/x-portable-arbitrarymap';
 const imagexportablebitmap = 'image/x-portable-bitmap';
 const imagexportablegraymap = 'image/x-portable-graymap';
 const imagexportablepixmap = 'image/x-portable-pixmap';
 const imagexpxr = 'image/x-pxr';
 const imagexquicktime = 'image/x-quicktime';
 const imagexrgb = 'image/x-rgb';
-const imagexsct = 'image/x-sct';
+const imagexsamsungsrw = 'image/x-samsung-srw';
+const imagexsf3 = 'image/x.sf3';
+const imagexsf3vector = 'image/x.sf3-vector';
 const imagexsgi = 'image/x-sgi';
 const imagexsigmax3f = 'image/x-sigma-x3f';
 const imagexskencil = 'image/x-skencil';
@@ -1768,14 +1870,17 @@ const imagexsonysr2 = 'image/x-sony-sr2';
 const imagexsonysrf = 'image/x-sony-srf';
 const imagexsunraster = 'image/x-sun-raster';
 const imagextga = 'image/x-tga';
+const imagextim = 'image/x-tim';
 const imagexwinbitmap = 'image/x-win-bitmap';
 const imagexxbitmap = 'image/x-xbitmap';
 const imagexxcf = 'image/x-xcf';
 const imagexxfig = 'image/x-xfig';
 const imagexxpixmap = 'image/x-xpixmap';
+const imagexxvthumbnail = 'image/x-xv-thumbnail';
 const imagexxwindowdump = 'image/x-xwindowdump';
 const ime = 'ime';
 const img = 'img';
+const imgsf3 = 'imgsf3';
 const imgxz = 'imgxz';
 const imp = 'imp';
 const ims = 'ims';
@@ -1858,6 +1963,7 @@ const k25 = 'k25';
 const k7 = 'k7';
 const kar = 'kar';
 const karbon = 'karbon';
+const kbl = 'kbl';
 const kcf = 'kcf';
 const kdbx = 'kdbx';
 const kdc = 'kdc';
@@ -1918,8 +2024,10 @@ const lnk = 'lnk';
 const lnx = 'lnx';
 const loas = 'loas';
 const log = 'log';
+const logsf3 = 'logsf3';
 const lostxml = 'lostxml';
 const lottie = 'lottie';
+const lrc = 'lrc';
 const lrf = 'lrf';
 const lrm = 'lrm';
 const lrv = 'lrv';
@@ -1986,12 +2094,16 @@ const mcd = 'mcd';
 const mcurl = 'mcurl';
 const md = 'md';
 const mdb = 'mdb';
+const mdc = 'mdc';
 const mdi = 'mdi';
+const mdr = 'mdr';
 const mdx = 'mdx';
 const me = 'me';
 const med = 'med';
+const mef = 'mef';
 const mesh = 'mesh';
 const mesonbuild = 'mesonbuild';
+const mesonoptions = 'mesonoptions';
 const mesonoptionstxt = 'mesonoptionstxt';
 const messagedispositionnotification = 'message/disposition-notification';
 const messageglobal = 'message/global';
@@ -2001,11 +2113,13 @@ const messageglobalheaders = 'message/global-headers';
 const messagerfc822 = 'message/rfc822';
 const messagexgnurmail = 'message/x-gnu-rmail';
 const meta4 = 'meta4';
+const metainfoxml = 'metainfoxml';
 const metalink = 'metalink';
 const mets = 'mets';
 const mfm = 'mfm';
 const mft = 'mft';
 const mgp = 'mgp';
+const mgt = 'mgt';
 const mgz = 'mgz';
 const mht = 'mht';
 const mhtml = 'mhtml';
@@ -2073,9 +2187,13 @@ const modelvrml = 'model/vrml';
 const modelx3d_binary = 'model/x3d+binary';
 const modelx3d_vrml = 'model/x3d+vrml';
 const modelx3d_xml = 'model/x3d+xml';
+const modelxsf3 = 'model/x.sf3';
+const modelxsf3physics = 'model/x.sf3-physics';
 const mods = 'mods';
+const modsf3 = 'modsf3';
 const mof = 'mof';
 const moov = 'moov';
+const mos = 'mos';
 const mount = 'mount';
 const mov = 'mov';
 const movie = 'movie';
@@ -2172,15 +2290,20 @@ const nns = 'nns';
 const nnw = 'nnw';
 const npx = 'npx';
 const nq = 'nq';
+const nrg = 'nrg';
 const nrw = 'nrw';
 const nsc = 'nsc';
 const nsf = 'nsf';
+const nsh = 'nsh';
+const nsi = 'nsi';
+const nst = 'nst';
 const nsv = 'nsv';
 const nt = 'nt';
 const ntar = 'ntar';
 const ntf = 'ntf';
 const nu = 'nu';
 const numbers = 'numbers';
+const nx = 'nx';
 const nzb = 'nzb';
 const o = 'o';
 const oa2 = 'oa2';
@@ -2250,17 +2373,21 @@ const p10 = 'p10';
 const p12 = 'p12';
 const p21 = 'p21';
 const p65 = 'p65';
+const p7 = 'p7';
 const p7b = 'p7b';
 const p7c = 'p7c';
 const p7m = 'p7m';
 const p7r = 'p7r';
 const p7s = 'p7s';
+const p7z = 'p7z';
 const p8 = 'p8';
 const p8e = 'p8e';
+const p8rom = 'p8rom';
 const pac = 'pac';
 const pack = 'pack';
 const pages = 'pages';
 const pak = 'pak';
+const pam = 'pam';
 const par2 = 'par2';
 const parquet = 'parquet';
 const part = 'part';
@@ -2309,6 +2436,7 @@ const php3 = 'php3';
 const php4 = 'php4';
 const php5 = 'php5';
 const phps = 'phps';
+const physsf3 = 'physsf3';
 const pic = 'pic';
 const pict = 'pict';
 const pict1 = 'pict1';
@@ -2373,6 +2501,7 @@ const psw = 'psw';
 const pti = 'pti';
 const ptid = 'ptid';
 const pub = 'pub';
+const puml = 'puml';
 const pvb = 'pvb';
 const pw = 'pw';
 const pwn = 'pwn';
@@ -2391,6 +2520,7 @@ const pys = 'pys';
 const pysu = 'pysu';
 const pyv = 'pyv';
 const pyx = 'pyx';
+const pzx = 'pzx';
 const qam = 'qam';
 const qbo = 'qbo';
 const qbrew = 'qbrew';
@@ -2440,6 +2570,7 @@ const rdz = 'rdz';
 const readme = 'readme';
 const reg = 'reg';
 const rej = 'rej';
+const releasesxml = 'releasesxml';
 const relo = 'relo';
 const rep = 'rep';
 const res = 'res';
@@ -2485,8 +2616,11 @@ const run = 'run';
 const rusd = 'rusd';
 const rv = 'rv';
 const rvx = 'rvx';
+const rvz = 'rvz';
 const rw2 = 'rw2';
+const rwl = 'rwl';
 const rz = 'rz';
+const rzx = 'rzx';
 const s = 's';
 const s3m = 's3m';
 const saf = 'saf';
@@ -2498,6 +2632,7 @@ const sass = 'sass';
 const sav = 'sav';
 const sbml = 'sbml';
 const sc = 'sc';
+const sc8 = 'sc8';
 const scala = 'scala';
 const scap = 'scap';
 const scd = 'scd';
@@ -2522,6 +2657,7 @@ const sdp = 'sdp';
 const sds = 'sds';
 const sdw = 'sdw';
 const sea = 'sea';
+const sed = 'sed';
 const see = 'see';
 const seed = 'seed';
 const sema = 'sema';
@@ -2534,6 +2670,7 @@ const service = 'service';
 const setpay = 'setpay';
 const setreg = 'setreg';
 const settingsxml = 'settingsxml';
+const sf3 = 'sf3';
 const sfc = 'sfc';
 const sfdhdstx = 'sfd-hdstx';
 const sfs = 'sfs';
@@ -2576,6 +2713,7 @@ const sldm = 'sldm';
 const sldx = 'sldx';
 const slice = 'slice';
 const slim = 'slim';
+const slint = 'slint';
 const slk = 'slk';
 const slm = 'slm';
 const sls = 'sls';
@@ -2592,6 +2730,7 @@ const sml = 'sml';
 const sms = 'sms';
 const smv = 'smv';
 const smzip = 'smzip';
+const sna = 'sna';
 const snap = 'snap';
 const snd = 'snd';
 const snf = 'snf';
@@ -2601,6 +2740,7 @@ const socket = 'socket';
 const spc = 'spc';
 const spd = 'spd';
 const spdx = 'spdx';
+const spdxjson = 'spdxjson';
 const spec = 'spec';
 const spf = 'spf';
 const spl = 'spl';
@@ -2611,6 +2751,7 @@ const spq = 'spq';
 const spx = 'spx';
 const sqfs = 'sqfs';
 const sql = 'sql';
+const sqlite = 'sqlite';
 const sqlite2 = 'sqlite2';
 const sqlite3 = 'sqlite3';
 const sqsh = 'sqsh';
@@ -2621,6 +2762,7 @@ const srcrpm = 'srcrpm';
 const srf = 'srf';
 const srt = 'srt';
 const sru = 'sru';
+const srw = 'srw';
 const srx = 'srx';
 const ss = 'ss';
 const ssa = 'ssa';
@@ -2674,15 +2816,20 @@ const sxm = 'sxm';
 const sxw = 'sxw';
 const sylk = 'sylk';
 const sys = 'sys';
+const systemverify = 'systemverify';
+const szx = 'szx';
 const t = 't';
 const t2t = 't2t';
 const t3 = 't3';
 const t38 = 't38';
+const t64 = 't64';
+const tabsf3 = 'tabsf3';
 const taglet = 'taglet';
 const tak = 'tak';
 const tao = 'tao';
 const tap = 'tap';
 const tar = 'tar';
+const tarbr = 'tarbr';
 const tarbz = 'tarbz';
 const tarbz2 = 'tarbz2';
 const tarbz3 = 'tarbz3';
@@ -2699,6 +2846,7 @@ const tarz = 'tarz';
 const tarzst = 'tarzst';
 const taz = 'taz';
 const tb2 = 'tb2';
+const tbr = 'tbr';
 const tbz = 'tbz';
 const tbz2 = 'tbz2';
 const tbz3 = 'tbz3';
@@ -2732,9 +2880,11 @@ const textplain = 'text/plain';
 const textprslinestag = 'text/prs.lines.tag';
 const textrichtext = 'text/richtext';
 const textrust = 'text/rust';
+const textscriptlet = 'text/scriptlet';
 const textsgml = 'text/sgml';
 const textshex = 'text/shex';
 const textslim = 'text/slim';
+const textslint = 'text/slint';
 const textspdx = 'text/spdx';
 const textstylus = 'text/stylus';
 const texttabseparatedvalues = 'text/tab-separated-values';
@@ -2755,6 +2905,7 @@ const textvndfmiflexstor = 'text/vnd.fmi.flexstor';
 const textvndgraphviz = 'text/vnd.graphviz';
 const textvndin3d3dml = 'text/vnd.in3d.3dml';
 const textvndin3dspot = 'text/vnd.in3d.spot';
+const textvndplantuml = 'text/vnd.plantuml';
 const textvndrnrealtext = 'text/vnd.rn-realtext';
 const textvndsenxwarpscript = 'text/vnd.senx.warpscript';
 const textvndsunj2meappdescriptor = 'text/vnd.sun.j2me.app-descriptor';
@@ -2766,6 +2917,7 @@ const textwgsl = 'text/wgsl';
 const textxadasrc = 'text/x-adasrc';
 const textxasm = 'text/x-asm';
 const textxauthors = 'text/x-authors';
+const textxawk = 'text/x-awk';
 const textxbasic = 'text/x-basic';
 const textxbibtex = 'text/x-bibtex';
 const textxblueprint = 'text/x-blueprint';
@@ -2780,6 +2932,7 @@ const textxcomponent = 'text/x-component';
 const textxcopying = 'text/x-copying';
 const textxcredits = 'text/x-credits';
 const textxcrystal = 'text/x-crystal';
+const textxcsh = 'text/x-csh';
 const textxcsharp = 'text/x-csharp';
 const textxcython = 'text/x-cython';
 const textxdbusservice = 'text/x-dbus-service';
@@ -2802,6 +2955,7 @@ const textxgherkin = 'text/x-gherkin';
 const textxgo = 'text/x-go';
 const textxgooglevideopointer = 'text/x-google-video-pointer';
 const textxgradle = 'text/x-gradle';
+const textxgradlekts = 'text/x-gradle-kts';
 const textxgroovy = 'text/x-groovy';
 const textxhandlebarstemplate = 'text/x-handlebars-template';
 const textxhaskell = 'text/x-haskell';
@@ -2816,6 +2970,7 @@ const textxldif = 'text/x-ldif';
 const textxlilypond = 'text/x-lilypond';
 const textxliteratehaskell = 'text/x-literate-haskell';
 const textxlog = 'text/x-log';
+const textxlrc = 'text/x-lrc';
 const textxlua = 'text/x-lua';
 const textxmakefile = 'text/x-makefile';
 const textxmaven_xml = 'text/x-maven+xml';
@@ -2826,17 +2981,20 @@ const textxmof = 'text/x-mof';
 const textxmpl2 = 'text/x-mpl2';
 const textxmrml = 'text/x-mrml';
 const textxmsregedit = 'text/x-ms-regedit';
+const textxmsvisualstudioworkspace = 'text/x-ms-visualstudio.workspace';
 const textxmup = 'text/x-mup';
 const textxnfo = 'text/x-nfo';
 const textxnim = 'text/x-nim';
 const textxnimscript = 'text/x-nimscript';
 const textxnix = 'text/x-nix';
+const textxnsis = 'text/x-nsis';
 const textxobjc__src = 'text/x-objc++src';
 const textxobjcsrc = 'text/x-objcsrc';
 const textxocaml = 'text/x-ocaml';
 const textxocl = 'text/x-ocl';
 const textxooc = 'text/x-ooc';
-const textxopenclsrc = 'text/x-opencl-src';
+const textxopenclc__src = 'text/x-opencl-c++src';
+const textxopenclcsrc = 'text/x-opencl-csrc';
 const textxopml_xml = 'text/x-opml+xml';
 const textxpascal = 'text/x-pascal';
 const textxpatch = 'text/x-patch';
@@ -2855,15 +3013,16 @@ const textxscala = 'text/x-scala';
 const textxscheme = 'text/x-scheme';
 const textxscons = 'text/x-scons';
 const textxscss = 'text/x-scss';
+const textxsed = 'text/x-sed';
 const textxsetext = 'text/x-setext';
 const textxsfv = 'text/x-sfv';
+const textxshellscript = 'text/x-shellscript';
 const textxssa = 'text/x-ssa';
 const textxsuseymp = 'text/x-suse-ymp';
 const textxsvhdr = 'text/x-svhdr';
 const textxsvsrc = 'text/x-svsrc';
 const textxsystemdunit = 'text/x-systemd-unit';
 const textxtex = 'text/x-tex';
-const textxtexinfo = 'text/x-texinfo';
 const textxtodotxt = 'text/x-todo-txt';
 const textxtroffme = 'text/x-troff-me';
 const textxtroffms = 'text/x-troff-ms';
@@ -2885,8 +3044,10 @@ const theme = 'theme';
 const themepack = 'themepack';
 const thmx = 'thmx';
 const thumbsdb = 'thumbsdb';
+const tic = 'tic';
 const tif = 'tif';
 const tiff = 'tiff';
+const tim = 'tim';
 const timer = 'timer';
 const tk = 'tk';
 const tlrz = 'tlrz';
@@ -2926,10 +3087,12 @@ const twig = 'twig';
 const txd = 'txd';
 const txf = 'txf';
 const txt = 'txt';
+const txtsf3 = 'txtsf3';
 const txz = 'txz';
 const typ = 'typ';
 const tzo = 'tzo';
 const tzst = 'tzst';
+const tzx = 'tzx';
 const u32 = 'u32';
 const u3d = 'u3d';
 const u8dsn = 'u8dsn';
@@ -3010,6 +3173,8 @@ const vda = 'vda';
 const vdi = 'vdi';
 const vds = 'vds';
 const vdx = 'vdx';
+const vec = 'vec';
+const vecsf3 = 'vecsf3';
 const vhd = 'vhd';
 const vhdl = 'vhdl';
 const vhdx = 'vhdx';
@@ -3023,6 +3188,8 @@ const videoh263 = 'video/h263';
 const videoh264 = 'video/h264';
 const videoisosegment = 'video/iso.segment';
 const videojpeg = 'video/jpeg';
+const videomatroska = 'video/matroska';
+const videomatroska3d = 'video/matroska-3d';
 const videomj2 = 'video/mj2';
 const videomp2t = 'video/mp2t';
 const videomp4 = 'video/mp4';
@@ -3051,7 +3218,6 @@ const videoxflic = 'video/x-flic';
 const videoxflv = 'video/x-flv';
 const videoxjavafx = 'video/x-javafx';
 const videoxmatroska = 'video/x-matroska';
-const videoxmatroska3d = 'video/x-matroska-3d';
 const videoxmjpeg = 'video/x-mjpeg';
 const videoxmng = 'video/x-mng';
 const videoxmswm = 'video/x-ms-wm';
@@ -3087,6 +3253,7 @@ const vtf = 'vtf';
 const vtt = 'vtt';
 const vtu = 'vtu';
 const vtx = 'vtx';
+const vxd = 'vxd';
 const vxml = 'vxml';
 const w3d = 'w3d';
 const wad = 'wad';
@@ -3112,6 +3279,7 @@ const webp = 'webp';
 const wg = 'wg';
 const wgsl = 'wgsl';
 const wgt = 'wgt';
+const wia = 'wia';
 const wif = 'wif';
 const wim = 'wim';
 const winmaildat = 'winmaildat';
@@ -3166,6 +3334,7 @@ const x3dv = 'x3dv';
 const x3dvz = 'x3dvz';
 const x3dz = 'x3dz';
 const x3f = 'x3f';
+const x64 = 'x64';
 const xac = 'xac';
 const xaml = 'xaml';
 const xap = 'xap';
@@ -3226,6 +3395,7 @@ const xmi = 'xmi';
 const xml = 'xml';
 const xns = 'xns';
 const xo = 'xo';
+const xo8 = 'xo8';
 const xop = 'xop';
 const xpi = 'xpi';
 const xpl = 'xpl';
@@ -3264,6 +3434,7 @@ const z6 = 'z6';
 const z64 = 'z64';
 const z7 = 'z7';
 const z8 = 'z8';
+const z80 = 'z80';
 const zabw = 'zabw';
 const zaz = 'zaz';
 const zim = 'zim';
@@ -3276,6 +3447,7 @@ const zoo = 'zoo';
 const zpaq = 'zpaq';
 const zsav = 'zsav';
 const zst = 'zst';
+const zxstate = 'zxstate';
 const zz = 'zz';
 
 
@@ -3325,6 +3497,9 @@ function getMimeType(fileName) {
     // iana
     case zaz:
     return applicationvndzzazzdeck_xml;
+
+    case z80:
+    return applicationxspectrumz80;
 
     // apache
     case z1:
@@ -3576,6 +3751,17 @@ function getMimeType(fileName) {
     case xaml:
     return applicationxaml_xml;
 
+    // iana
+    case x_t:
+    return modelvndparasolidtransmittext;
+
+    // iana
+    case x_b:
+    return modelvndparasolidtransmitbinary;
+
+    case x64:
+    return applicationxcommodorex64disk;
+
     case x3f:
     return imagexsigmax3f;
 
@@ -3594,13 +3780,11 @@ function getMimeType(fileName) {
     case x3dz:
     return modelx3d_xml;
 
-    // iana
-    case x_t:
-    return modelvndparasolidtransmittext;
-
-    // iana
-    case x_b:
-    return modelvndparasolidtransmitbinary;
+    // apache
+    case x32:
+    case u32:
+    case vox:
+    return applicationxauthorwarebin;
 
     case wwf:
     return applicationxwwf;
@@ -3626,9 +3810,6 @@ function getMimeType(fileName) {
     // iana
     case wsdl:
     return applicationwsdl_xml;
-
-    case wsc:
-    return applicationxwonderswancolorrom;
 
     case ws:
     return applicationxwonderswanrom;
@@ -3846,6 +4027,13 @@ function getMimeType(fileName) {
     case vhdl:
     return textxvhdl;
 
+    case vecsf3:
+    return imagexsf3vector;
+
+    // iana
+    case vec:
+    return applicationvec_xml;
+
     case vdx:
     return applicationvndmsvisioviewer;
 
@@ -4012,12 +4200,7 @@ function getMimeType(fileName) {
     return applicationxglulx;
 
     case ult:
-    case uni:
-    case m15:
-    case mtm:
-    case _669:
-    case med:
-    return audioxmod;
+    return audioxult;
 
     case uil:
     return textxuil;
@@ -4056,8 +4239,14 @@ function getMimeType(fileName) {
     case u3d:
     return modelu3d;
 
+    case tzx:
+    return applicationxspectrumtzx;
+
     case typ:
     return textvndtypst;
+
+    case txtsf3:
+    return applicationxsf3text;
 
     case txt:
     case text:
@@ -4160,9 +4349,15 @@ function getMimeType(fileName) {
     case tmo:
     return applicationvndtmobilelivetv;
 
+    case tim:
+    return imagextim;
+
     case tif:
     case tiff:
     return imagetiff;
+
+    case tic:
+    return applicationxtic80item;
 
     case thmx:
     return applicationvndmsofficetheme;
@@ -4193,7 +4388,7 @@ function getMimeType(fileName) {
 
     case texi:
     case texinfo:
-    return textxtexinfo;
+    return applicationtexinfo;
 
     case tex:
     case ltx:
@@ -4276,14 +4471,18 @@ function getMimeType(fileName) {
     case tbz:
     return applicationxbzip1compressedtar;
 
+    case tarbr:
+    case tbr:
+    return applicationxbrotlicompressedtar;
+
     case tar:
     case gtar:
     case gem:
     return applicationxtar;
 
-    // iana
     case tap:
-    return imagevndtencenttap;
+    case t64:
+    return applicationxcommodoretape;
 
     // iana
     case tao:
@@ -4296,6 +4495,9 @@ function getMimeType(fileName) {
     case taglet:
     return applicationvndmynfc;
 
+    case tabsf3:
+    return applicationxsf3table;
+
     // iana
     case t38:
     return imaget38;
@@ -4306,6 +4508,14 @@ function getMimeType(fileName) {
 
     case t2t:
     return textxtxt2tags;
+
+    case szx:
+    case zxstate:
+    return applicationxspectrumszx;
+
+    // iana
+    case systemverify:
+    return applicationvndppsystemverify_xml;
 
     case sylk:
     case slk:
@@ -4408,10 +4618,6 @@ function getMimeType(fileName) {
     case stl:
     return modelstl;
 
-    // iana
-    case stk:
-    return applicationhyperstudio;
-
     case sti:
     return applicationvndsunxmlimpresstemplate;
 
@@ -4459,6 +4665,9 @@ function getMimeType(fileName) {
     case srx:
     return applicationsparqlresults_xml;
 
+    case srw:
+    return imagexsamsungsrw;
+
     // iana
     case sru:
     return applicationsru_xml;
@@ -4480,6 +4689,7 @@ function getMimeType(fileName) {
     return imagexsonysr2;
 
     case sqlite3:
+    case sqlite:
     return applicationvndsqlite3;
 
     case sqlite2:
@@ -4510,7 +4720,9 @@ function getMimeType(fileName) {
     case spec:
     return textxrpmspec;
 
-    // iana
+    case spdxjson:
+    return applicationspdx_json;
+
     case spdx:
     return textspdx;
 
@@ -4527,6 +4739,9 @@ function getMimeType(fileName) {
 
     case snap:
     return applicationvndsnap;
+
+    case sna:
+    return applicationxspectrumsna;
 
     // iana
     case smzip:
@@ -4558,13 +4773,15 @@ function getMimeType(fileName) {
     case sm:
     return applicationvndstepmaniastepchart;
 
-    // iana
     case slt:
-    return applicationvndepsonsalt;
+    return applicationxspectrumslt;
 
     // iana
     case sls:
     return applicationroutestsid_xml;
+
+    case slint:
+    return textslint;
 
     case slim:
     case slm:
@@ -4644,7 +4861,7 @@ function getMimeType(fileName) {
     return applicationxdiashape;
 
     case sh:
-    return applicationxshellscript;
+    return textxshellscript;
 
     case sgml:
     case sgm:
@@ -4724,6 +4941,9 @@ function getMimeType(fileName) {
     case see:
     return applicationvndseemail;
 
+    case sed:
+    return textxsed;
+
     // nginx
     case sea:
     return applicationxsea;
@@ -4760,7 +4980,8 @@ function getMimeType(fileName) {
     return textvndcurlscurl;
 
     case sct:
-    return imagexsct;
+    case wsc:
+    return textscriptlet;
 
     case scss:
     return textxscss;
@@ -4824,11 +5045,19 @@ function getMimeType(fileName) {
     case s3m:
     return audioxs3m;
 
+    case rzx:
+    return applicationxspectrumrzx;
+
     case rz:
     return applicationxrzip;
 
     case rw2:
+    case rwl:
     return imagexpanasonicrw2;
+
+    case rvz:
+    case wia:
+    return applicationxwiirom;
 
     case rv:
     case rvx:
@@ -4953,6 +5182,9 @@ function getMimeType(fileName) {
     // iana
     case relo:
     return applicationp2poverlay_xml;
+
+    case releasesxml:
+    return applicationxfreedesktopappstreamreleases;
 
     case rej:
     return textxreject;
@@ -5082,6 +5314,9 @@ function getMimeType(fileName) {
     case qam:
     return applicationvndepsonquickanime;
 
+    case pzx:
+    return applicationxspectrumpzx;
+
     // iana
     case pyv:
     return videovndmsplayreadymediapyv;
@@ -5130,6 +5365,9 @@ function getMimeType(fileName) {
     // iana
     case pvb:
     return applicationvnd3gpppicbwvar;
+
+    case puml:
+    return textvndplantuml;
 
     case pub:
     return applicationvndmspublisher;
@@ -5301,6 +5539,9 @@ function getMimeType(fileName) {
     case pk:
     return applicationxtexpk;
 
+    case physsf3:
+    return modelxsf3physics;
+
     case php:
     case php3:
     case php4:
@@ -5422,6 +5663,9 @@ function getMimeType(fileName) {
     case par2:
     return applicationxpar2;
 
+    case pam:
+    return imagexportablearbitrarymap;
+
     case pak:
     return applicationxpak;
 
@@ -5433,6 +5677,9 @@ function getMimeType(fileName) {
 
     case pac:
     return applicationxnsproxyautoconfig;
+
+    case p8rom:
+    return applicationxpico8rom;
 
     case p8e:
     return applicationpkcs8encrypted;
@@ -5447,13 +5694,12 @@ function getMimeType(fileName) {
     case p7r:
     return applicationxpkcs7certreqresp;
 
-    case p7c:
-    case p7m:
-    return applicationpkcs7mime;
-
     case p7b:
     case spc:
     return applicationxpkcs7certificates;
+
+    case p7:
+    return imagexxvthumbnail;
 
     case p65:
     case pm6:
@@ -5463,9 +5709,6 @@ function getMimeType(fileName) {
     case p12:
     case pfx:
     return applicationpkcs12;
-
-    case p10:
-    return applicationpkcs10;
 
     case p:
     case pas:
@@ -5617,9 +5860,6 @@ function getMimeType(fileName) {
     case ocl:
     return textxocl;
 
-    case obj:
-    return applicationxtgif;
-
     // iana
     case obgx:
     return applicationvndopenbloxgame_xml;
@@ -5641,11 +5881,14 @@ function getMimeType(fileName) {
     return applicationvndfujitsuoasys2;
 
     case o:
-    case mod:
-    return applicationxobject;
+    case obj:
+    return applicationxcoff;
 
     case nzb:
     return applicationxnzb;
+
+    case nx:
+    return applicationxlowresnxprogram;
 
     case numbers:
     return applicationvndapplenumbers;
@@ -5665,6 +5908,10 @@ function getMimeType(fileName) {
     case nsv:
     return videoxnsv;
 
+    case nsi:
+    case nsh:
+    return textxnsis;
+
     // iana
     case nsf:
     return applicationvndlotusnotes;
@@ -5674,6 +5921,9 @@ function getMimeType(fileName) {
 
     case nrw:
     return imagexnikonnrw;
+
+    case nrg:
+    return applicationxnrg;
 
     // iana
     case nq:
@@ -5723,10 +5973,6 @@ function getMimeType(fileName) {
     case ngc:
     return applicationxneogeopocketcolorrom;
 
-    // apache
-    case ngage:
-    return applicationvndnokiangagesymbianinstall;
-
     case nfo:
     return textxnfo;
 
@@ -5740,7 +5986,7 @@ function getMimeType(fileName) {
     return imagexnikonnef;
 
     case nds:
-    return applicationxnintendodsrom;
+    return applicationvndnintendonitrorom;
 
     // apache
     case ncx:
@@ -5760,9 +6006,12 @@ function getMimeType(fileName) {
     case v64:
     return applicationxn64rom;
 
-    // iana
     case n3:
     return textn3;
+
+    // apache
+    case ngage:
+    return applicationvndnokiangagesymbianinstall;
 
     // iana
     case mxs:
@@ -5814,6 +6063,9 @@ function getMimeType(fileName) {
     case mup:
     case _not:
     return textxmup;
+
+    case mtm:
+    return audioxmtm;
 
     case mtl:
     return modelmtl;
@@ -5969,12 +6221,21 @@ function getMimeType(fileName) {
     case movie:
     return videoxsgimovie;
 
+    case mos:
+    return imagexleafmos;
+
     case mof:
     return textxmof;
+
+    case modsf3:
+    return modelxsf3;
 
     // iana
     case mods:
     return applicationmods_xml;
+
+    case mod:
+    return applicationxobject;
 
     case moc:
     return textxmoc;
@@ -6021,6 +6282,9 @@ function getMimeType(fileName) {
     return textxocaml;
 
     case mkv:
+    return videomatroska;
+
+    // apache
     case mks:
     return videoxmatroska;
 
@@ -6029,10 +6293,10 @@ function getMimeType(fileName) {
     return textmarkdown;
 
     case mka:
-    return audioxmatroska;
+    return audiomatroska;
 
     case mk3d:
-    return videoxmatroska3d;
+    return videomatroska3d;
 
     case mjpeg:
     case mjpg:
@@ -6066,6 +6330,9 @@ function getMimeType(fileName) {
     case mgz:
     return applicationvndproteusmagazine;
 
+    case mgt:
+    return applicationxspectrummgt;
+
     case mgp:
     return applicationxmagicpoint;
 
@@ -6084,22 +6351,42 @@ function getMimeType(fileName) {
     case metalink:
     return applicationmetalink_xml;
 
+    case metainfoxml:
+    case appdataxml:
+    return applicationxfreedesktopappstreamcomponent;
+
     case meta4:
     return applicationmetalink4_xml;
 
     case mesonbuild:
+    case mesonoptions:
     case mesonoptionstxt:
     return textxmeson;
+
+    case mef:
+    return imagexmamiyamef;
+
+    case med:
+    return audioxmed;
 
     case me:
     return textxtroffme;
 
+    case mdr:
+    return applicationxspectrummdr;
+
     case mdi:
     return imagevndmsmodi;
+
+    case mdc:
+    return imagexminoltamdc;
 
     case mdb:
     case lmdb:
     return applicationxlmdb;
+
+    case md:
+    return applicationxsegapicorom;
 
     // apache
     case mcurl:
@@ -6198,6 +6485,12 @@ function getMimeType(fileName) {
     case mxu:
     return videovndmpegurl;
 
+    case m15:
+    case stk:
+    case nst:
+    case fst:
+    return audioxmod;
+
     case m:
     return textxobjcsrc;
 
@@ -6250,12 +6543,18 @@ function getMimeType(fileName) {
     case lrm:
     return applicationvndmslrm;
 
+    case lrc:
+    return textxlrc;
+
     case lottie:
     return applicationzip_dotlottie;
 
     // iana
     case lostxml:
     return applicationlost_xml;
+
+    case logsf3:
+    return applicationxsf3log;
 
     case log:
     return textxlog;
@@ -6396,6 +6695,10 @@ function getMimeType(fileName) {
 
     case kdbx:
     return applicationxkeepass2;
+
+    // iana
+    case kbl:
+    return applicationkbl_xml;
 
     case karbon:
     return applicationxkarbon;
@@ -6643,6 +6946,12 @@ function getMimeType(fileName) {
     case imp:
     return applicationvndaccpacsimplyimp;
 
+    case imgsf3:
+    return imagexsf3;
+
+    case iiq:
+    return imagexphaseoneiiq;
+
     // iana
     case iif:
     return applicationvndshanainformedinterchange;
@@ -6701,6 +7010,9 @@ function getMimeType(fileName) {
 
     case hwt:
     return applicationxhwt;
+
+    case hwpx:
+    return applicationxhwpx;
 
     case hwp:
     return applicationxhwp;
@@ -6786,12 +7098,14 @@ function getMimeType(fileName) {
     case xyze:
     return imagevndradiance;
 
-    case hdf:
     case hdf4:
     case h4:
     case hdf5:
     case h5:
     return applicationxhdf;
+
+    case hdf:
+    return applicationxspectrumhdf;
 
     case hdd:
     return applicationxvirtualboxhdd;
@@ -6802,6 +7116,9 @@ function getMimeType(fileName) {
     // iana
     case hbci:
     return applicationvndhbci;
+
+    case har:
+    return applicationhar_json;
 
     // iana
     case hal:
@@ -6886,6 +7203,9 @@ function getMimeType(fileName) {
     // iana
     case gram:
     return applicationsrgs;
+
+    case gradlekts:
+    return textxgradlekts;
 
     case gradle:
     return textxgradle;
@@ -7001,7 +7321,7 @@ function getMimeType(fileName) {
     return applicationvnddynageo;
 
     case gen:
-    case md:
+    case _68k:
     case sgd:
     return applicationxgenesisrom;
 
@@ -7061,6 +7381,12 @@ function getMimeType(fileName) {
     case gac:
     return applicationvndgrooveaccount;
 
+    case g71:
+    return applicationxcommodoreg71disk;
+
+    case g64:
+    return applicationxcommodoreg64disk;
+
     // iana
     case g3w:
     return applicationvndgeospace;
@@ -7095,10 +7421,6 @@ function getMimeType(fileName) {
     // iana
     case ftc:
     return applicationvndfluxtimeclip;
-
-    // iana
-    case fst:
-    return imagevndfst;
 
     // iana
     case fsc:
@@ -7194,6 +7516,12 @@ function getMimeType(fileName) {
     case fg5:
     return applicationvndfujitsuoasysgp;
 
+    case fff:
+    return imagexhasselbladfff;
+
+    case ff:
+    return imagexfarbfeld;
+
     case feature:
     return textxgherkin;
 
@@ -7236,6 +7564,10 @@ function getMimeType(fileName) {
 
     case fb2:
     return applicationxfictionbook_xml;
+
+    // iana
+    case facti:
+    return imagevndblockfactfacti;
 
     case f:
     case f90:
@@ -7319,6 +7651,9 @@ function getMimeType(fileName) {
     case eris:
     return applicationxerislink_cbor;
 
+    case erf:
+    return imagexepsonerf;
+
     case epub:
     return applicationepub_zip;
 
@@ -7395,7 +7730,6 @@ function getMimeType(fileName) {
 
     case efi:
     case ocx:
-    case sys:
     return applicationvndmicrosoftportableexecutable;
 
     // iana
@@ -7471,12 +7805,22 @@ function getMimeType(fileName) {
     case dtb:
     return textxdevicetreebinary;
 
+    case dsw:
+    return textxmsvisualstudioworkspace;
+
     // iana
     case dssc:
     return applicationdssc_der;
 
+    case dsm:
+    case dsp:
+    return audioxdsp;
+
     case dsl:
     return textxdsl;
+
+    case dsk:
+    return applicationxspectrumdsk;
 
     case dsf:
     return audioxdsf;
@@ -7596,17 +7940,18 @@ function getMimeType(fileName) {
     return applicationxdesktop;
 
     case der:
-    case crt:
-    case cert:
+    case p7c:
+    case p7m:
+    case p7z:
     case pem:
-    return applicationxx509cacert;
+    return applicationpkcs7mime;
 
     case deb:
     case udeb:
     return applicationvnddebianbinarypackage;
 
     case dds:
-    return imagexdds;
+    return imagevndmsdds;
 
     // iana
     case ddf:
@@ -7659,6 +8004,27 @@ function getMimeType(fileName) {
     case dae:
     return modelvndcollada_xml;
 
+    case d90:
+    return applicationxcommodored90disk;
+
+    case d82:
+    return applicationxcommodored82disk;
+
+    case d81:
+    return applicationxcommodored81disk;
+
+    case d80:
+    return applicationxcommodored80disk;
+
+    case d71:
+    return applicationxcommodored71disk;
+
+    case d64:
+    return applicationxcommodored64disk;
+
+    case d40:
+    return applicationxspectrumd80;
+
     case d:
     case di:
     return textxdsrc;
@@ -7702,6 +8068,10 @@ function getMimeType(fileName) {
     case css:
     return textcss;
 
+    case csr:
+    case p10:
+    return applicationpkcs10;
+
     // iana
     case csp:
     return applicationvndcommonspace;
@@ -7718,7 +8088,7 @@ function getMimeType(fileName) {
     return applicationvndcitationstylesstyle_xml;
 
     case csh:
-    return applicationxcsh;
+    return textxcsh;
 
     case cs:
     return textxcsharp;
@@ -7833,6 +8203,9 @@ function getMimeType(fileName) {
     case cld:
     return modelvndcld;
 
+    case clcpp:
+    return textxopenclc__src;
+
     case _class:
     return applicationxjava;
 
@@ -7841,7 +8214,7 @@ function getMimeType(fileName) {
     return applicationvndclaymore;
 
     case cl:
-    return textxopenclsrc;
+    return textxopenclcsrc;
 
     case cjs:
     case js:
@@ -7877,6 +8250,11 @@ function getMimeType(fileName) {
     case changelog:
     return textxchangelog;
 
+    case ch8:
+    case sc8:
+    case xo8:
+    return applicationxchip8program;
+
     case cgm:
     return imagecgm;
 
@@ -7885,6 +8263,8 @@ function getMimeType(fileName) {
     return applicationxcfscompressed;
 
     case cer:
+    case cert:
+    case crt:
     return applicationpkixcert;
 
     case cel:
@@ -7895,9 +8275,15 @@ function getMimeType(fileName) {
     case cdy:
     return applicationvndcinderella;
 
+    case cdxxml:
+    return applicationvndcyclonedx_xml;
+
     // iana
     case cdxml:
     return applicationvndchemdraw_xml;
+
+    case cdxjson:
+    return applicationvndcyclonedx_json;
 
     // apache
     case cdx:
@@ -7979,13 +8365,11 @@ function getMimeType(fileName) {
     case cb7:
     return applicationxcb7;
 
-    // apache
     case cat:
     return applicationvndmspkiseccat;
 
-    // apache
     case car:
-    return applicationvndcurlcar;
+    return applicationvndipldcar;
 
     // apache
     case caf:
@@ -8011,7 +8395,7 @@ function getMimeType(fileName) {
     return applicationvndcluetrustcartomobileconfig;
 
     case bz3:
-    return applicationxbzip3;
+    return applicationvndbzip3;
 
     case bz2:
     case boz:
@@ -8019,6 +8403,11 @@ function getMimeType(fileName) {
 
     case bz:
     return applicationxbzip1;
+
+    case bundle:
+    case gitbundle:
+    case bdl:
+    return applicationxgitbundle;
 
     // iana
     case btif:
@@ -8036,13 +8425,16 @@ function getMimeType(fileName) {
     return applicationxbsdiff;
 
     case brushset:
-    return applicationvndprocratebrushset;
+    return applicationvndprocreatebrushset;
 
     case brush:
     return applicationvndprocreatebrush;
 
     case brk:
     return chemicalxpdb;
+
+    case br:
+    return applicationxbrotli;
 
     case bps:
     return applicationxbpspatch;
@@ -8118,6 +8510,7 @@ function getMimeType(fileName) {
     return applicationxbcpio;
 
     case bat:
+    case cmd:
     return applicationxbat;
 
     case bas:
@@ -8163,7 +8556,7 @@ function getMimeType(fileName) {
     return audioannodex;
 
     case awk:
-    return applicationxawk;
+    return textxawk;
 
     case awb:
     return audioamrwb;
@@ -8201,6 +8594,9 @@ function getMimeType(fileName) {
 
     case authors:
     return textxauthors;
+
+    case ausf3:
+    return audioxsf3;
 
     case au:
     case snd:
@@ -8253,6 +8649,10 @@ function getMimeType(fileName) {
     case asf:
     return applicationvndmsasf;
 
+    case ase:
+    case aseprite:
+    return imagexaseprite;
+
     case asd:
     case fasl:
     case lisp:
@@ -8267,6 +8667,10 @@ function getMimeType(fileName) {
 
     case arw:
     return imagexsonyarw;
+
+    case arsf3:
+    case sf3:
+    return applicationxsf3archive;
 
     case arj:
     return applicationxarj;
@@ -8330,6 +8734,9 @@ function getMimeType(fileName) {
     // iana
     case ami:
     return applicationvndamigaami;
+
+    case amf:
+    return applicationxamf;
 
     case alz:
     return applicationxalz;
@@ -8430,12 +8837,8 @@ function getMimeType(fileName) {
     case adts:
     return audioaac;
 
-    // apache
     case aab:
-    case x32:
-    case u32:
-    case vox:
-    return applicationxauthorwarebin;
+    return applicationvndandroidappbundle;
 
     case aa:
     return audioxpnaudibleaudio;
@@ -8451,9 +8854,16 @@ function getMimeType(fileName) {
     case lib:
     return applicationxarchive;
 
+    case _8o:
+    return applicationxchip8octosource;
+
     case _7z:
     case _7z001:
     return applicationx7zcompressed;
+
+    case _669:
+    case uni:
+    return audiox669;
 
     case _602:
     return applicationxt602;
@@ -8471,6 +8881,9 @@ function getMimeType(fileName) {
     case _3gpp2:
     return video3gpp2;
 
+    case _3fr:
+    return imagexhasselblad3fr;
+
     case _3dsx:
     return applicationxnintendo3dsexecutable;
 
@@ -8481,6 +8894,11 @@ function getMimeType(fileName) {
     // iana
     case _3dml:
     return textvndin3d3dml;
+
+    case _386:
+    case sys:
+    case vxd:
+    return applicationxlxexecutable;
 
     case _32x:
     case mdx:
@@ -8533,6 +8951,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvndzzazzdeck_xml:
     return [ zaz ];
+
+    case applicationxspectrumz80:
+    return [ z80 ];
 
     case applicationxzmachine:
     return [ z1, z2, z3, z4, z5, z6, z7, z8 ];
@@ -8726,6 +9147,15 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxaml_xml:
     return [ xaml ];
 
+    case modelvndparasolidtransmittext:
+    return [ x_t ];
+
+    case modelvndparasolidtransmitbinary:
+    return [ x_b ];
+
+    case applicationxcommodorex64disk:
+    return [ x64 ];
+
     case imagexsigmax3f:
     return [ x3f ];
 
@@ -8738,11 +9168,8 @@ function getMimeTypeFileExtensions(mimeType) {
     case modelx3d_xml:
     return [ x3d, x3dz ];
 
-    case modelvndparasolidtransmittext:
-    return [ x_t ];
-
-    case modelvndparasolidtransmitbinary:
-    return [ x_b ];
+    case applicationxauthorwarebin:
+    return [ x32, u32, vox ];
 
     case applicationxwwf:
     return [ wwf ];
@@ -8764,9 +9191,6 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationwsdl_xml:
     return [ wsdl ];
-
-    case applicationxwonderswancolorrom:
-    return [ wsc ];
 
     case applicationxwonderswanrom:
     return [ ws ];
@@ -8942,6 +9366,12 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxvhdl:
     return [ vhd, vhdl ];
 
+    case imagexsf3vector:
+    return [ vecsf3 ];
+
+    case applicationvec_xml:
+    return [ vec ];
+
     case applicationvndmsvisioviewer:
     return [ vdx ];
 
@@ -9056,8 +9486,8 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxglulx:
     return [ ulx ];
 
-    case audioxmod:
-    return [ ult, uni, m15, mtm, _669, med ];
+    case audioxult:
+    return [ ult ];
 
     case textxuil:
     return [ uil ];
@@ -9089,8 +9519,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case modelu3d:
     return [ u3d ];
 
+    case applicationxspectrumtzx:
+    return [ tzx ];
+
     case textvndtypst:
     return [ typ ];
+
+    case applicationxsf3text:
+    return [ txtsf3 ];
 
     case textplain:
     return [ txt, text, conf, _def, list, _in, ini ];
@@ -9173,8 +9609,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndtmobilelivetv:
     return [ tmo ];
 
+    case imagextim:
+    return [ tim ];
+
     case imagetiff:
     return [ tif, tiff ];
+
+    case applicationxtic80item:
+    return [ tic ];
 
     case applicationvndmsofficetheme:
     return [ thmx ];
@@ -9197,7 +9639,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationthraud_xml:
     return [ tfi ];
 
-    case textxtexinfo:
+    case applicationtexinfo:
     return [ texi, texinfo ];
 
     case textxtex:
@@ -9257,11 +9699,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxbzip1compressedtar:
     return [ tarbz, tbz ];
 
+    case applicationxbrotlicompressedtar:
+    return [ tarbr, tbr ];
+
     case applicationxtar:
     return [ tar, gtar, gem ];
 
-    case imagevndtencenttap:
-    return [ tap ];
+    case applicationxcommodoretape:
+    return [ tap, t64 ];
 
     case applicationvndtaointentmodulearchive:
     return [ tao ];
@@ -9272,6 +9717,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndmynfc:
     return [ taglet ];
 
+    case applicationxsf3table:
+    return [ tabsf3 ];
+
     case imaget38:
     return [ t38 ];
 
@@ -9280,6 +9728,12 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case textxtxt2tags:
     return [ t2t ];
+
+    case applicationxspectrumszx:
+    return [ szx, zxstate ];
+
+    case applicationvndppsystemverify_xml:
+    return [ systemverify ];
 
     case applicationxsylk:
     return [ sylk, slk ];
@@ -9368,9 +9822,6 @@ function getMimeTypeFileExtensions(mimeType) {
     case modelstl:
     return [ stl ];
 
-    case applicationhyperstudio:
-    return [ stk ];
-
     case applicationvndsunxmlimpresstemplate:
     return [ sti ];
 
@@ -9407,6 +9858,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationsparqlresults_xml:
     return [ srx ];
 
+    case imagexsamsungsrw:
+    return [ srw ];
+
     case applicationsru_xml:
     return [ sru ];
 
@@ -9426,7 +9880,7 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ sr2 ];
 
     case applicationvndsqlite3:
-    return [ sqlite3 ];
+    return [ sqlite3, sqlite ];
 
     case applicationxsqlite2:
     return [ sqlite2 ];
@@ -9452,6 +9906,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxrpmspec:
     return [ spec ];
 
+    case applicationspdx_json:
+    return [ spdxjson ];
+
     case textspdx:
     return [ spdx ];
 
@@ -9466,6 +9923,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvndsnap:
     return [ snap ];
+
+    case applicationxspectrumsna:
+    return [ sna ];
 
     case applicationvndstepmaniapackage:
     return [ smzip ];
@@ -9491,11 +9951,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndstepmaniastepchart:
     return [ sm ];
 
-    case applicationvndepsonsalt:
+    case applicationxspectrumslt:
     return [ slt ];
 
     case applicationroutestsid_xml:
     return [ sls ];
+
+    case textslint:
+    return [ slint ];
 
     case textslim:
     return [ slim, slm ];
@@ -9560,7 +10023,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxdiashape:
     return [ shape ];
 
-    case applicationxshellscript:
+    case textxshellscript:
     return [ sh ];
 
     case textsgml:
@@ -9623,6 +10086,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndseemail:
     return [ see ];
 
+    case textxsed:
+    return [ sed ];
+
     case applicationxsea:
     return [ sea ];
 
@@ -9653,8 +10119,8 @@ function getMimeTypeFileExtensions(mimeType) {
     case textvndcurlscurl:
     return [ scurl ];
 
-    case imagexsct:
-    return [ sct ];
+    case textscriptlet:
+    return [ sct, wsc ];
 
     case textxscss:
     return [ scss ];
@@ -9707,11 +10173,17 @@ function getMimeTypeFileExtensions(mimeType) {
     case audioxs3m:
     return [ s3m ];
 
+    case applicationxspectrumrzx:
+    return [ rzx ];
+
     case applicationxrzip:
     return [ rz ];
 
     case imagexpanasonicrw2:
-    return [ rw2 ];
+    return [ rw2, rwl ];
+
+    case applicationxwiirom:
+    return [ rvz, wia ];
 
     case videovndrnrealvideo:
     return [ rv, rvx ];
@@ -9811,6 +10283,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationp2poverlay_xml:
     return [ relo ];
+
+    case applicationxfreedesktopappstreamreleases:
+    return [ releasesxml ];
 
     case textxreject:
     return [ rej ];
@@ -9914,6 +10389,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndepsonquickanime:
     return [ qam ];
 
+    case applicationxspectrumpzx:
+    return [ pzx ];
+
     case videovndmsplayreadymediapyv:
     return [ pyv ];
 
@@ -9952,6 +10430,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvnd3gpppicbwvar:
     return [ pvb ];
+
+    case textvndplantuml:
+    return [ puml ];
 
     case applicationvndmspublisher:
     return [ pub ];
@@ -10100,6 +10581,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxtexpk:
     return [ pk ];
 
+    case modelxsf3physics:
+    return [ physsf3 ];
+
     case applicationxphp:
     return [ php, php3, php4, php5, phps ];
 
@@ -10199,6 +10683,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxpar2:
     return [ par2 ];
 
+    case imagexportablearbitrarymap:
+    return [ pam ];
+
     case applicationxpak:
     return [ pak ];
 
@@ -10210,6 +10697,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationxnsproxyautoconfig:
     return [ pac ];
+
+    case applicationxpico8rom:
+    return [ p8rom ];
 
     case applicationpkcs8encrypted:
     return [ p8e ];
@@ -10223,20 +10713,17 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxpkcs7certreqresp:
     return [ p7r ];
 
-    case applicationpkcs7mime:
-    return [ p7c, p7m ];
-
     case applicationxpkcs7certificates:
     return [ p7b, spc ];
+
+    case imagexxvthumbnail:
+    return [ p7 ];
 
     case applicationxpagemaker:
     return [ p65, pm6, pmd ];
 
     case applicationpkcs12:
     return [ p12, pfx ];
-
-    case applicationpkcs10:
-    return [ p10 ];
 
     case textxpascal:
     return [ p, pas ];
@@ -10370,9 +10857,6 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxocl:
     return [ ocl ];
 
-    case applicationxtgif:
-    return [ obj ];
-
     case applicationvndopenbloxgame_xml:
     return [ obgx ];
 
@@ -10388,11 +10872,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndfujitsuoasys2:
     return [ oa2 ];
 
-    case applicationxobject:
-    return [ o, mod ];
+    case applicationxcoff:
+    return [ o, obj ];
 
     case applicationxnzb:
     return [ nzb ];
+
+    case applicationxlowresnxprogram:
+    return [ nx ];
 
     case applicationvndapplenumbers:
     return [ numbers ];
@@ -10409,6 +10896,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case videoxnsv:
     return [ nsv ];
 
+    case textxnsis:
+    return [ nsi, nsh ];
+
     case applicationvndlotusnotes:
     return [ nsf ];
 
@@ -10417,6 +10907,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case imagexnikonnrw:
     return [ nrw ];
+
+    case applicationxnrg:
+    return [ nrg ];
 
     case applicationnquads:
     return [ nq ];
@@ -10457,9 +10950,6 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxneogeopocketcolorrom:
     return [ ngc ];
 
-    case applicationvndnokiangagesymbianinstall:
-    return [ ngage ];
-
     case textxnfo:
     return [ nfo ];
 
@@ -10469,7 +10959,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case imagexnikonnef:
     return [ nef ];
 
-    case applicationxnintendodsrom:
+    case applicationvndnintendonitrorom:
     return [ nds ];
 
     case applicationxdtbncx_xml:
@@ -10486,6 +10976,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case textn3:
     return [ n3 ];
+
+    case applicationvndnokiangagesymbianinstall:
+    return [ ngage ];
 
     case applicationvndtriscapemxs:
     return [ mxs ];
@@ -10522,6 +11015,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case textxmup:
     return [ mup, _not ];
+
+    case audioxmtm:
+    return [ mtm ];
 
     case modelmtl:
     return [ mtl ];
@@ -10637,11 +11133,20 @@ function getMimeTypeFileExtensions(mimeType) {
     case videoxsgimovie:
     return [ movie ];
 
+    case imagexleafmos:
+    return [ mos ];
+
     case textxmof:
     return [ mof ];
 
+    case modelxsf3:
+    return [ modsf3 ];
+
     case applicationmods_xml:
     return [ mods ];
+
+    case applicationxobject:
+    return [ mod ];
 
     case textxmoc:
     return [ moc ];
@@ -10679,16 +11184,19 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxocaml:
     return [ ml, mli ];
 
+    case videomatroska:
+    return [ mkv ];
+
     case videoxmatroska:
-    return [ mkv, mks ];
+    return [ mks ];
 
     case textmarkdown:
     return [ mkd, markdown ];
 
-    case audioxmatroska:
+    case audiomatroska:
     return [ mka ];
 
-    case videoxmatroska3d:
+    case videomatroska3d:
     return [ mk3d ];
 
     case videoxmjpeg:
@@ -10715,6 +11223,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndproteusmagazine:
     return [ mgz ];
 
+    case applicationxspectrummgt:
+    return [ mgt ];
+
     case applicationxmagicpoint:
     return [ mgp ];
 
@@ -10730,20 +11241,38 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationmetalink_xml:
     return [ metalink ];
 
+    case applicationxfreedesktopappstreamcomponent:
+    return [ metainfoxml, appdataxml ];
+
     case applicationmetalink4_xml:
     return [ meta4 ];
 
     case textxmeson:
-    return [ mesonbuild, mesonoptionstxt ];
+    return [ mesonbuild, mesonoptions, mesonoptionstxt ];
+
+    case imagexmamiyamef:
+    return [ mef ];
+
+    case audioxmed:
+    return [ med ];
 
     case textxtroffme:
     return [ me ];
 
+    case applicationxspectrummdr:
+    return [ mdr ];
+
     case imagevndmsmodi:
     return [ mdi ];
 
+    case imagexminoltamdc:
+    return [ mdc ];
+
     case applicationxlmdb:
     return [ mdb, lmdb ];
+
+    case applicationxsegapicorom:
+    return [ md ];
 
     case textvndcurlmcurl:
     return [ mcurl ];
@@ -10814,6 +11343,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case videovndmpegurl:
     return [ m1u, m4u, mxu ];
 
+    case audioxmod:
+    return [ m15, stk, nst, fst ];
+
     case textxobjcsrc:
     return [ m ];
 
@@ -10862,11 +11394,17 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndmslrm:
     return [ lrm ];
 
+    case textxlrc:
+    return [ lrc ];
+
     case applicationzip_dotlottie:
     return [ lottie ];
 
     case applicationlost_xml:
     return [ lostxml ];
+
+    case applicationxsf3log:
+    return [ logsf3 ];
 
     case textxlog:
     return [ log ];
@@ -10990,6 +11528,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationxkeepass2:
     return [ kdbx ];
+
+    case applicationkbl_xml:
+    return [ kbl ];
 
     case applicationxkarbon:
     return [ karbon ];
@@ -11189,6 +11730,12 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndaccpacsimplyimp:
     return [ imp ];
 
+    case imagexsf3:
+    return [ imgsf3 ];
+
+    case imagexphaseoneiiq:
+    return [ iiq ];
+
     case applicationvndshanainformedinterchange:
     return [ iif ];
 
@@ -11236,6 +11783,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationxhwt:
     return [ hwt ];
+
+    case applicationxhwpx:
+    return [ hwpx ];
 
     case applicationxhwp:
     return [ hwp ];
@@ -11304,7 +11854,10 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ hdr, pic, rgbe, xyze ];
 
     case applicationxhdf:
-    return [ hdf, hdf4, h4, hdf5, h5 ];
+    return [ hdf4, h4, hdf5, h5 ];
+
+    case applicationxspectrumhdf:
+    return [ hdf ];
 
     case applicationxvirtualboxhdd:
     return [ hdd ];
@@ -11314,6 +11867,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvndhbci:
     return [ hbci ];
+
+    case applicationhar_json:
+    return [ har ];
 
     case applicationvndhal_xml:
     return [ hal ];
@@ -11383,6 +11939,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationsrgs:
     return [ gram ];
+
+    case textxgradlekts:
+    return [ gradlekts ];
 
     case textxgradle:
     return [ gradle ];
@@ -11481,7 +12040,7 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ geo ];
 
     case applicationxgenesisrom:
-    return [ gen, md, sgd ];
+    return [ gen, _68k, sgd ];
 
     case textvndfamilysearchgedcom:
     return [ ged, gedcom ];
@@ -11531,6 +12090,12 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndgrooveaccount:
     return [ gac ];
 
+    case applicationxcommodoreg71disk:
+    return [ g71 ];
+
+    case applicationxcommodoreg64disk:
+    return [ g64 ];
+
     case applicationvndgeospace:
     return [ g3w ];
 
@@ -11557,9 +12122,6 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvndfluxtimeclip:
     return [ ftc ];
-
-    case imagevndfst:
-    return [ fst ];
 
     case applicationvndfscweblaunch:
     return [ fsc ];
@@ -11636,6 +12198,12 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndfujitsuoasysgp:
     return [ fg5 ];
 
+    case imagexhasselbladfff:
+    return [ fff ];
+
+    case imagexfarbfeld:
+    return [ ff ];
+
     case textxgherkin:
     return [ feature ];
 
@@ -11671,6 +12239,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationxfictionbook_xml:
     return [ fb2 ];
+
+    case imagevndblockfactfacti:
+    return [ facti ];
 
     case textxfortran:
     return [ f, f90, f95, _for, f77 ];
@@ -11732,6 +12303,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxerislink_cbor:
     return [ eris ];
 
+    case imagexepsonerf:
+    return [ erf ];
+
     case applicationepub_zip:
     return [ epub ];
 
@@ -11787,7 +12361,7 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ efif ];
 
     case applicationvndmicrosoftportableexecutable:
-    return [ efi, ocx, sys ];
+    return [ efi, ocx ];
 
     case applicationvndnovadigmedx:
     return [ edx ];
@@ -11852,11 +12426,20 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxdevicetreebinary:
     return [ dtb ];
 
+    case textxmsvisualstudioworkspace:
+    return [ dsw ];
+
     case applicationdssc_der:
     return [ dssc ];
 
+    case audioxdsp:
+    return [ dsm, dsp ];
+
     case textxdsl:
     return [ dsl ];
+
+    case applicationxspectrumdsk:
+    return [ dsk ];
 
     case audioxdsf:
     return [ dsf ];
@@ -11951,13 +12534,13 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxdesktop:
     return [ desktop, kdelnk ];
 
-    case applicationxx509cacert:
-    return [ der, crt, cert, pem ];
+    case applicationpkcs7mime:
+    return [ der, p7c, p7m, p7z, pem ];
 
     case applicationvnddebianbinarypackage:
     return [ deb, udeb ];
 
-    case imagexdds:
+    case imagevndmsdds:
     return [ dds ];
 
     case applicationvndsyncmldmddf_xml:
@@ -12002,6 +12585,27 @@ function getMimeTypeFileExtensions(mimeType) {
     case modelvndcollada_xml:
     return [ dae ];
 
+    case applicationxcommodored90disk:
+    return [ d90 ];
+
+    case applicationxcommodored82disk:
+    return [ d82 ];
+
+    case applicationxcommodored81disk:
+    return [ d81 ];
+
+    case applicationxcommodored80disk:
+    return [ d80 ];
+
+    case applicationxcommodored71disk:
+    return [ d71 ];
+
+    case applicationxcommodored64disk:
+    return [ d64 ];
+
+    case applicationxspectrumd80:
+    return [ d40 ];
+
     case textxdsrc:
     return [ d, di ];
 
@@ -12038,6 +12642,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case textcss:
     return [ css ];
 
+    case applicationpkcs10:
+    return [ csr, p10 ];
+
     case applicationvndcommonspace:
     return [ csp ];
 
@@ -12050,7 +12657,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndcitationstylesstyle_xml:
     return [ csl ];
 
-    case applicationxcsh:
+    case textxcsh:
     return [ csh ];
 
     case textxcsharp:
@@ -12146,13 +12753,16 @@ function getMimeTypeFileExtensions(mimeType) {
     case modelvndcld:
     return [ cld ];
 
+    case textxopenclc__src:
+    return [ clcpp ];
+
     case applicationxjava:
     return [ _class ];
 
     case applicationvndclaymore:
     return [ cla ];
 
-    case textxopenclsrc:
+    case textxopenclcsrc:
     return [ cl ];
 
     case textjavascript:
@@ -12182,6 +12792,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case textxchangelog:
     return [ changelog ];
 
+    case applicationxchip8program:
+    return [ ch8, sc8, xo8 ];
+
     case imagecgm:
     return [ cgm ];
 
@@ -12189,7 +12802,7 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ cfs ];
 
     case applicationpkixcert:
-    return [ cer ];
+    return [ cer, cert, crt ];
 
     case imagexkisscel:
     return [ cel, kcf ];
@@ -12197,8 +12810,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndcinderella:
     return [ cdy ];
 
+    case applicationvndcyclonedx_xml:
+    return [ cdxxml ];
+
     case applicationvndchemdraw_xml:
     return [ cdxml ];
+
+    case applicationvndcyclonedx_json:
+    return [ cdxjson ];
 
     case chemicalxcdx:
     return [ cdx ];
@@ -12269,7 +12888,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndmspkiseccat:
     return [ cat ];
 
-    case applicationvndcurlcar:
+    case applicationvndipldcar:
     return [ car ];
 
     case audioxcaf:
@@ -12287,7 +12906,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndcluetrustcartomobileconfig:
     return [ c11amc ];
 
-    case applicationxbzip3:
+    case applicationvndbzip3:
     return [ bz3 ];
 
     case applicationxbzip2:
@@ -12295,6 +12914,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationxbzip1:
     return [ bz ];
+
+    case applicationxgitbundle:
+    return [ bundle, gitbundle, bdl ];
 
     case imageprsbtif:
     return [ btif, btf ];
@@ -12308,7 +12930,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxbsdiff:
     return [ bsdiff ];
 
-    case applicationvndprocratebrushset:
+    case applicationvndprocreatebrushset:
     return [ brushset ];
 
     case applicationvndprocreatebrush:
@@ -12316,6 +12938,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case chemicalxpdb:
     return [ brk ];
+
+    case applicationxbrotli:
+    return [ br ];
 
     case applicationxbpspatch:
     return [ bps ];
@@ -12369,7 +12994,7 @@ function getMimeTypeFileExtensions(mimeType) {
     return [ bcpio ];
 
     case applicationxbat:
-    return [ bat ];
+    return [ bat, cmd ];
 
     case textxbasic:
     return [ bas ];
@@ -12404,7 +13029,7 @@ function getMimeTypeFileExtensions(mimeType) {
     case audioannodex:
     return [ axa ];
 
-    case applicationxawk:
+    case textxawk:
     return [ awk ];
 
     case audioamrwb:
@@ -12430,6 +13055,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case textxauthors:
     return [ authors ];
+
+    case audioxsf3:
+    return [ ausf3 ];
 
     case audiobasic:
     return [ au, snd ];
@@ -12470,6 +13098,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationvndmsasf:
     return [ asf ];
 
+    case imagexaseprite:
+    return [ ase, aseprite ];
+
     case textxcommonlisp:
     return [ asd, fasl, lisp, ros ];
 
@@ -12481,6 +13112,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case imagexsonyarw:
     return [ arw ];
+
+    case applicationxsf3archive:
+    return [ arsf3, sf3 ];
 
     case applicationxarj:
     return [ arj ];
@@ -12538,6 +13172,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case applicationvndamigaami:
     return [ ami ];
+
+    case applicationxamf:
+    return [ amf ];
 
     case applicationxalz:
     return [ alz ];
@@ -12617,8 +13254,8 @@ function getMimeTypeFileExtensions(mimeType) {
     case audioaac:
     return [ aac, adts ];
 
-    case applicationxauthorwarebin:
-    return [ aab, x32, u32, vox ];
+    case applicationvndandroidappbundle:
+    return [ aab ];
 
     case audioxpnaudibleaudio:
     return [ aa ];
@@ -12632,8 +13269,14 @@ function getMimeTypeFileExtensions(mimeType) {
     case applicationxarchive:
     return [ a, ar, lib ];
 
+    case applicationxchip8octosource:
+    return [ _8o ];
+
     case applicationx7zcompressed:
     return [ _7z, _7z001 ];
+
+    case audiox669:
+    return [ _669, uni ];
 
     case applicationxt602:
     return [ _602 ];
@@ -12647,6 +13290,9 @@ function getMimeTypeFileExtensions(mimeType) {
     case video3gpp2:
     return [ _3g2, _3gp2, _3gpp2 ];
 
+    case imagexhasselblad3fr:
+    return [ _3fr ];
+
     case applicationxnintendo3dsexecutable:
     return [ _3dsx ];
 
@@ -12655,6 +13301,9 @@ function getMimeTypeFileExtensions(mimeType) {
 
     case textvndin3d3dml:
     return [ _3dml ];
+
+    case applicationxlxexecutable:
+    return [ _386, sys, vxd ];
 
     case applicationxgenesis32xrom:
     return [ _32x, mdx ];
@@ -12700,7 +13349,7 @@ function getFileCategory(fileName) {
   if ([ods, numbers, sdc, xls, xlsx, xlsb].includes(extension))
     return FileCategory.Spreadsheet
 
-  if (['alx', application, csv, 'eng', html, log, 'lrc', 'lst', nfo, opml, 'plist', reg, srt, sub, 'tbl', text, txt].includes(extension))
+  if (['alx', application, csv, 'eng', html, log, lrc, 'lst', nfo, opml, 'plist', reg, srt, sub, 'tbl', text, txt].includes(extension))
     return FileCategory.Text
 
   if (['264', _3g2, _3gp, avi, bik, 'dash', 'dat', 'dvr', flv, h264, m2t, m2ts, m4v, mkv, mod, mov, mp4, mpeg, mpg, 'mswmm', mts, ogv, rmvb, swf, 'tod', 'tp', ts, vob, webm, wmv].includes(extension))

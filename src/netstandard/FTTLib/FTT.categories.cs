@@ -240,7 +240,7 @@
                 case "eng":
                 case html:
                 case log:
-                case "lrc":
+                case lrc:
                 case "lst":
                 case nfo:
                 case opml:

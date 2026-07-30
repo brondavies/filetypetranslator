@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fttlib"
-version = "1.1.8"
+version = "1.1.9"
 authors = [
     { name="Bron Davies", email="bron@brontech.com" }
 ]
@@ -23,6 +23,5 @@ keywords = ["file", "type", "mime", "mapping", "path", "inspection", "upload", "
 Homepage = "https://github.com/brondavies/filetypetranslator"
 Issues = "https://github.com/brondavies/filetypetranslator/issues"
 
-[tool.setuptools.packages.find]
-where = ["fttlib", "LICENSE", "README.md"]
-namespaces = true
+[tool.setuptools]
+packages = ["fttlib"]

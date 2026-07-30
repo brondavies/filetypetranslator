@@ -56,7 +56,7 @@ function getFileCategory(fileName) {
   if ([ods, numbers, sdc, xls, xlsx, xlsb].includes(extension))
     return FileCategory.Spreadsheet
 
-  if (['alx', application, csv, 'eng', html, log, 'lrc', 'lst', nfo, opml, 'plist', reg, srt, sub, 'tbl', text, txt].includes(extension))
+  if (['alx', application, csv, 'eng', html, log, lrc, 'lst', nfo, opml, 'plist', reg, srt, sub, 'tbl', text, txt].includes(extension))
     return FileCategory.Text
 
   if (['264', _3g2, _3gp, avi, bik, 'dash', 'dat', 'dvr', flv, h264, m2t, m2ts, m4v, mkv, mod, mov, mp4, mpeg, mpg, 'mswmm', mts, ogv, rmvb, swf, 'tod', 'tp', ts, vob, webm, wmv].includes(extension))

@@ -118,8 +118,18 @@ jobs:
         with:
           user: ${{ secrets.NUGET_USER }}
 
+      # Resolve the package explicitly rather than handing a glob to
+      # 'dotnet nuget push' - it does not expand "artifacts/*.nupkg" here and
+      # fails with "File does not exist".
       - name: Push
-        run: dotnet nuget push "artifacts/*.nupkg" --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate
+        shell: pwsh
+        run: |
+          $packages = @(Get-ChildItem -Path artifacts -Filter *.nupkg)
+          if ($packages.Count -ne 1) {
+            throw "Expected exactly one .nupkg in artifacts/, found $($packages.Count)"
+          }
+          Write-Host "Pushing $($packages[0].Name)"
+          dotnet nuget push $packages[0].FullName --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate
 
   publish-npm:
     name: Publish to npmjs.com
@@ -147,9 +157,17 @@ jobs:
 
       # No NODE_AUTH_TOKEN: npm uses the job's OIDC token. Provenance attestations
       # are generated automatically for trusted publishing, so no --provenance flag.
+      # The version check keeps a re-run of a partially-completed release green
+      # instead of failing on EPUBLISHCONFLICT.
       - name: Publish
         working-directory: src/node
-        run: npm publish --access public
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if npm view "fttlib@$version" version > /dev/null 2>&1; then
+            echo "fttlib@$version is already published - skipping"
+          else
+            npm publish --access public
+          fi
 
   publish-pypi:
     name: Publish to PyPI
@@ -179,3 +197,4 @@ jobs:
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: src/python/dist
+          skip-existing: true   # keeps a re-run of a partial release green

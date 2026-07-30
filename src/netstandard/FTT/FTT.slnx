@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/node/">
+    <File Path="../../node/deploy.cmd" />
+    <File Path="../../node/dist/FTT.js" />
+    <File Path="../../node/package.json" />
+    <File Path="../../node/README.md" />
+  </Folder>
+  <Folder Name="/python/">
+    <File Path="../../python/deploy.cmd" />
+    <File Path="../../python/fttlib/FTT.py" />
+    <File Path="../../python/pyproject.toml" />
+    <File Path="../../python/README.md" />
+  </Folder>
+  <Folder Name="/Solution Files/">
+    <File Path="../../../package.cmd" />
+    <File Path="../../../README.md" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/node/">
+    <File Path="../../node/test/ftt.test.js" />
+    <File Path="../../node/test/package.json" />
+  </Folder>
+  <Folder Name="/tests/python/">
+    <File Path="../../python/test/test_ftt.py" />
+  </Folder>
+  <Project Path="../FTTLib/FTTLib.csproj" />
+  <Project Path="../FTTLibTests/FTTLibTests.csproj" />
+  <Project Path="FTT.csproj" />
+</Solution>

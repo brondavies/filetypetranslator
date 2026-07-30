@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // cwd must be the build output folder: the generator writes the libraries
+      // at paths relative to it (..\..\..\FTTLib\FTT.generated.cs).
+      "name": ".NET: Debug generator (FTT.exe)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "dotnet: build generator",
+      "program": "${workspaceFolder}/src/netstandard/FTT/bin/Debug/FTT.exe",
+      "cwd": "${workspaceFolder}/src/netstandard/FTT/bin/Debug",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      // Pair with the 'dotnet: test (wait for debugger)' task and pick testhost.
+      "name": ".NET: Attach to process",
+      "type": "coreclr",
+      "request": "attach",
+      "processId": "${command:pickProcess}"
+    },
+    {
+      "name": "Node: Debug tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/node/test/index.js",
+      "cwd": "${workspaceFolder}/src/node/test",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "name": "Node: Debug current file",
+      "type": "node",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "console": "integratedTerminal",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      // Requires the Python extension.
+      "name": "Python: Debug tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/python/test/test.py",
+      "cwd": "${workspaceFolder}/src/python",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "Python: Debug current file",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

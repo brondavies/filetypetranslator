@@ -8,7 +8,7 @@
     "ignore": [ "deploy.cmd", "*.tgz", "test/*" ]
   },
   "scripts": {
-    "test": "npm run tests-only"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,249 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    // ---------------------------------------------------------------- .NET
+    {
+      "label": "dotnet: build solution",
+      "detail": "Builds FTT (generator), FTTLib and FTTLibTests",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "src/netstandard/FTT/FTT.slnx"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "dotnet: build generator",
+      "detail": "Builds src/netstandard/FTT (net48 console app that regenerates the libraries)",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "src/netstandard/FTT/FTT.csproj"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "dotnet: build FTTLib (Release)",
+      "detail": "Release build of all target frameworks (net48, netstandard2.0, netcoreapp3.1) - required before packing",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "src/netstandard/FTTLib/FTTLib.csproj",
+        "-c",
+        "Release"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "dotnet: run generator",
+      "detail": "Runs FTT.exe with no debugger: downloads the mime type sources and rewrites the C#, Javascript and Python libraries. Expect changes to FTT.generated.cs, FTT.categories.cs, dist/FTT.js and fttlib/FTT.py.",
+      "type": "process",
+      "command": "${workspaceFolder}/src/netstandard/FTT/bin/Debug/FTT.exe",
+      "options": {
+        "cwd": "${workspaceFolder}/src/netstandard/FTT/bin/Debug"
+      },
+      "dependsOn": [
+        "dotnet: build generator"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "dotnet: test",
+      "detail": "Runs FTTLibTests",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "test",
+        "src/netstandard/FTTLibTests/FTTLibTests.csproj"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "dotnet: test (wait for debugger)",
+      "detail": "Starts the tests paused, then attach with the '.NET: Attach to process' launch config (pick testhost)",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "test",
+        "src/netstandard/FTTLibTests/FTTLibTests.csproj"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "VSTEST_HOST_DEBUG": "1"
+        }
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "dotnet: clean",
+      "type": "shell",
+      "command": "dotnet",
+      "args": [
+        "clean",
+        "src/netstandard/FTT/FTT.slnx"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "nuget: pack FTTLib",
+      "detail": "Produces FTTLib.dll.<version>.nupkg (same as package.cmd)",
+      "type": "shell",
+      "command": "nuget",
+      "args": [
+        "pack",
+        "src/netstandard/FTTLib/FTTLib.dll.nuspec"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": [
+        "dotnet: build FTTLib (Release)"
+      ],
+      "problemMatcher": []
+    },
+
+    // ---------------------------------------------------------------- node
+    {
+      "label": "node: run tests",
+      "detail": "Runs the node:test suite in src/node/test against dist/FTT.js",
+      "type": "shell",
+      "command": "npm",
+      "args": [
+        "test"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src/node"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "npm: pack fttlib",
+      "detail": "Produces the fttlib-<version>.tgz package tarball",
+      "type": "shell",
+      "command": "npm",
+      "args": [
+        "pack"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src/node"
+      },
+      "problemMatcher": []
+    },
+
+    // -------------------------------------------------------------- python
+    {
+      "label": "python: run tests",
+      "detail": "Runs the unittest suite in src/python/test against fttlib/FTT.py",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "test",
+        "-t",
+        "test",
+        "-v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src/python"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "python: install build tooling",
+      "detail": "python -m pip install --upgrade build twine",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "--upgrade",
+        "build",
+        "twine"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src/python"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "python: build",
+      "detail": "Produces the sdist and wheel in src/python/dist",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "-m",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src/python"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+
+    // ------------------------------------------------------------ combined
+    {
+      "label": "test: all",
+      "detail": "Runs the .NET, node and python tests in order",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "dotnet: test",
+        "node: run tests",
+        "python: run tests"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "package: all",
+      "detail": "Builds the nuget, npm and PyPI packages",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "nuget: pack FTTLib",
+        "npm: pack fttlib",
+        "python: build"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

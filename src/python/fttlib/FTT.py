@@ -3283,8 +3283,8 @@ zz = "zz"
 
 
 def __getExt(fileName):
-    if '.' in fileName: return os.path.splitext(fileName)[1].replace('.', '')
-    else: return fileName
+    if '.' in fileName: return os.path.splitext(fileName)[1].replace('.', '').lower()
+    else: return fileName.lower()
 
 """
 Methods for translating between mime-types and file extensions

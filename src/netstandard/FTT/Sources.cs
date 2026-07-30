@@ -1,9 +1,12 @@
 ﻿using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
-using System.Net;
+using System.Net.Http;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Xml;
 using System.Xml.Serialization;
 
 namespace FTT
@@ -13,21 +16,38 @@ namespace FTT
         const string freedesktopUrl = "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/raw/master/data/freedesktop.org.xml.in";
         const string mimedbJsonUrl = "https://cdn.rawgit.com/jshttp/mime-db/master/db.json";
 
-        public static void Parse(params Type[] generators)
+        public static async Task Parse(params Type[] generators)
         {
             MimeInfo info = null;
             MimeDbInfoDict mimedb = null;
-            using (WebClient client = new WebClient())
+            using (HttpClient client = new HttpClient())
             {
                 XmlSerializer serializer = new XmlSerializer(typeof(MimeInfo));
-                info = (MimeInfo)serializer.Deserialize(client.OpenRead(freedesktopUrl));
-                mimedb = JsonConvert.DeserializeObject<MimeDbInfoDict>(client.DownloadString(mimedbJsonUrl));
+                // The freedesktop source declares an internal DTD subset. The .NET
+                // Framework XmlSerializer parsed that by default, .NET prohibits DTDs
+                // unless asked. XmlResolver stays null so no external entity is ever
+                // fetched - only the inline subset is read.
+                XmlReaderSettings settings = new XmlReaderSettings
+                {
+                    DtdProcessing = DtdProcessing.Parse,
+                    XmlResolver = null,
+                };
+                using (Stream stream = await client.GetStreamAsync(freedesktopUrl))
+                using (XmlReader reader = XmlReader.Create(stream, settings))
+                {
+                    info = (MimeInfo)serializer.Deserialize(reader);
+                }
+                mimedb = JsonConvert.DeserializeObject<MimeDbInfoDict>(await client.GetStringAsync(mimedbJsonUrl));
             }
 
             List<MimeType> mimetypes = new List<MimeType>();
             ParseMimeInfo(info, mimetypes);
             ParseMimeDbInfo(mimedb, mimetypes);
-            mimetypes = mimetypes.OrderBy(m => m.extensions.First()).ToList();
+            // Ordinal, not the default culture-sensitive comparer: .NET 5+ sorts with
+            // ICU where .NET Framework used Windows NLS, and the two disagree on
+            // extensions containing punctuation (e.g. "n-gage"). Ordinal keeps the
+            // generated output byte-identical across runtimes, cultures and ICU versions.
+            mimetypes = mimetypes.OrderBy(m => m.extensions.First(), StringComparer.Ordinal).ToList();
 
             foreach(var type in generators)
             {

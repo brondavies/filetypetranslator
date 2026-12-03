@@ -12,7 +12,7 @@ namespace FTTLib
         /// Returns the mime type for the given file name
         /// </summary>
         /// <param name="fileName">A file name, file extension or file path specification</param>
-        /// <returns></returns>
+        /// <returns>The mime type, or an empty string if the extension is unknown</returns>
         [DebuggerStepThrough]
         public static string GetMimeType(string fileName)
         {
@@ -25,7 +25,7 @@ namespace FTTLib
         /// Returns a list of possible file extensions for the given mime type
         /// </summary>
         /// <param name="mimeType">A mime type</param>
-        /// <returns></returns>
+        /// <returns>The extensions without a leading dot, most common first; empty if the mime type is unknown</returns>
         [DebuggerStepThrough]
         public static string[] GetMimeTypeFileExtensions(string mimeType)
         {
@@ -36,7 +36,7 @@ namespace FTTLib
         /// Returns a file category for the given file name
         /// </summary>
         /// <param name="fileName">A file name, file extension or file path specification</param>
-        /// <returns></returns>
+        /// <returns>The file category, or <see cref="FileCategory.Binary"/> if the extension is unknown</returns>
         [DebuggerStepThrough]
         public static FileCategory GetFileCategory(string fileName)
         {

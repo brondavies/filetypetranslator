@@ -60,9 +60,6 @@ namespace FTT.generators
                 value = value.AppendLine(GenerateCase(extension));
             }
             value = value.AppendLine(GenerateReturn(GetConstantFor(mimeType.type)));
-
-            //value = value.AppendLine(GenerateCase(mimeType.extensions))
-            //    .AppendLine(GenerateReturn(GetConstantFor(mimeType.type)));
             format = format.InsertAfter("//getMimeType body", value);
         }
 

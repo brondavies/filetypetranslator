@@ -22,7 +22,7 @@
     },
     {
       "label": "dotnet: build generator",
-      "detail": "Builds src/netstandard/FTT (net48 console app that regenerates the libraries)",
+      "detail": "Builds src/netstandard/FTT (net10.0 console app that regenerates the libraries)",
       "type": "shell",
       "command": "dotnet",
       "args": [

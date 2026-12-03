@@ -10,7 +10,7 @@ authors = [
 ]
 description = "A library of helper methods for your Python project to get mime types and general file category"
 readme = "README.md"
-requires-python = ">=3.1"
+requires-python = ">=3.6"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",

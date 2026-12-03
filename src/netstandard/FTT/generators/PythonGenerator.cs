@@ -102,7 +102,7 @@ namespace FTT.generators
 
         public void Finish()
         {
-            string generatedFile = Path.GetFullPath(@"..\..\..\..\python\FTTLib\FTT.py");
+            string generatedFile = Path.GetFullPath(@"..\..\..\..\python\fttlib\FTT.py");
             File.WriteAllText(generatedFile, format.ToString());
         }
 

@@ -14,7 +14,7 @@ namespace FTT
     class Sources
     {
         const string freedesktopUrl = "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/raw/master/data/freedesktop.org.xml.in";
-        const string mimedbJsonUrl = "https://cdn.rawgit.com/jshttp/mime-db/master/db.json";
+        const string mimedbJsonUrl = "https://raw.githubusercontent.com/jshttp/mime-db/master/db.json";
 
         public static async Task Parse(params Type[] generators)
         {

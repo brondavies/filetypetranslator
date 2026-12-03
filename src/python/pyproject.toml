@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fttlib"
-version = "1.1.9"
+version = "1.2.0"
 authors = [
     { name="Bron Davies", email="bron@brontech.com" }
 ]

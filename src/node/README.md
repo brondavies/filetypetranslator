@@ -4,6 +4,7 @@ A library of helper methods for your Javascript project to get [mime types](http
 
 # Releases
 Available as an [npm package](https://npmjs.org/package/fttlib)
+#### 1.2.0 - Updated sources: 52 new file extensions, and 31 extensions now return a newer upstream mime type (e.g. `md` is `text/markdown`, `mts` is `video/mp2t`, `tsx` is `text/tsx`, `ipynb` is `application/vnd.jupyter`, and the StarOffice formats use `application/vnd.stardivision.*`).  File categories now cover 713 extensions, up from 197: many modern formats were added (e.g. `svg`, `heic`, `avif`, `md`, `yaml`, `odp`, `xlsm`, `xz`), and an extension with no explicit category now falls back to Image, Audio or Video when its mime type is `image/*`, `audio/*` or `video/*`.  `ts` and `html` are now Code, `sdd` is Presentation, `asf` is Video and `gpx` is Binary.  File names now resolve by their last extension (`archive.tar.gz` is `application/gzip`) and dots in folder names are ignored, matching the .Net and Python builds
 #### 1.1.9 - Updated sources, adds many modern file types and updates/eliminates some legacy mime types
 #### 1.1.8 - Updated sources, adds many modern file types and updates/eliminates some legacy mime types
 #### 1.1.7 - Updated sources, optimized generated code to be smaller and to be easier to diff future versions

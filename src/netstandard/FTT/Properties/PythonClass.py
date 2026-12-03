@@ -36,10 +36,10 @@ def getFileCategory(fileName):
     if extension in (_7z, "7zip", ace, air, apk, appxbundle, arc, arj, "asec", "bar", bz2, "bzip", cab, cso, deb, "dlc", dmg, gz, "gzip", hqx, "inv", "ipa", iso, "isz", jar, msu, "nbh", pak, rar, rpm, sis, sisx, sit, "sitd", sitx, tar, targz, tgz, "webarchive", xap, z, zip):
         return FileCategory.Archive
 
-    if extension in (_3ga, aac, aiff, amr, ape, "arf", asf, asx, "cda", "dvf", flac, "gp4", "gp5", gpx, "logic", m4a, m4b, m4p, midi, mp3, ogg, "pcm", "rec", snd, "sng", "uax", wav, wma, wpl, "zab"):
+    if extension in (_3ga, aac, aiff, amr, ape, "arf", asf, asx, cda, "dvf", flac, "gp4", "gp5", gpx, "logic", m4a, m4b, m4p, midi, mp3, ogg, "pcm", "rec", snd, "sng", "uax", wav, wma, wpl, "zab"):
         return FileCategory.Audio
 
-    if extension in (_as, asm, asp, "aspx", bat, c, "cp", cpp, cs, css, gradle, htm, "inc", jad, java, js, json, "jsp", lib, m, "matlab", ml, o, perl, php, pl, ps1, py, rb, "rc", rss, "scpt", sh, sql, src, "swift", vb, vbs, ws, xaml, "xcodeproj", xml, xsd, xsl, xslt, yml):
+    if extension in (_as, asm, asp, "aspx", bat, c, "cp", cpp, cs, css, gradle, htm, "inc", jad, java, js, json, "jsp", lib, m, "matlab", ml, o, perl, php, pl, ps1, py, rb, "rc", rss, "scpt", sh, sql, src, swift, vb, vbs, ws, xaml, "xcodeproj", xml, xsd, xsl, xslt, yml):
         return FileCategory.Code
 
     if extension in (abw, "aww", azw, azw3, "azw4", cbr, cbz, chm, "cnt", "dbx", djvu, doc, docm, docx, dot, dotm, dotx, epub, fb2, "iba", "ibooks", "ind", "indd", "lit", mht, mobi, mpp, odf, odt, ott, pages, pmd, "prn", "prproj", ps, pub, "pwi", rep, rtf, sdd, sdw, "shs", "snp", sxw, tpl, vsd, "wlmp", wpd, wps, wri):

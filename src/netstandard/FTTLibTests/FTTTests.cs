@@ -14,6 +14,14 @@ public class FTTTests
     }
 
     [TestMethod]
+    public void GetMimeType_PrefersPrimaryTypeOverFallbacksAndOverrides()
+    {
+        Assert.AreEqual("application/x-cpio", FTT.GetMimeType("example.cpio"));
+        Assert.AreEqual("text/markdown", FTT.GetMimeType("example.md"));
+        Assert.AreEqual("application/typescript", FTT.GetMimeType("example.ts"));
+    }
+
+    [TestMethod]
     public void GetMimeType_MultipleDots_UsesLastExtension()
     {
         Assert.AreEqual("application/gzip", FTT.GetMimeType("archive.tar.gz"));

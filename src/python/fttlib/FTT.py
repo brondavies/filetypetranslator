@@ -34,6 +34,7 @@ _in = "in"
 _not = "not"
 a = "a"
 a26 = "a26"
+a52 = "a52"
 a78 = "a78"
 aa = "aa"
 aab = "aab"
@@ -133,6 +134,7 @@ applicationfdt_xml = "application/fdt+xml"
 applicationfits = "application/fits"
 applicationfonttdpfr = "application/font-tdpfr"
 applicationgeo_json = "application/geo+json"
+applicationgeopackage_sqlite3 = "application/geopackage+sqlite3"
 applicationgml_xml = "application/gml+xml"
 applicationgnunetdirectory = "application/gnunet-directory"
 applicationgpx_xml = "application/gpx+xml"
@@ -231,11 +233,13 @@ applicationrpkiroa = "application/rpki-roa"
 applicationrsd_xml = "application/rsd+xml"
 applicationrss_xml = "application/rss+xml"
 applicationrtf = "application/rtf"
+applicationsarif_json = "application/sarif+json"
 applicationsbml_xml = "application/sbml+xml"
 applicationscvpcvrequest = "application/scvp-cv-request"
 applicationscvpcvresponse = "application/scvp-cv-response"
 applicationscvpvprequest = "application/scvp-vp-request"
 applicationscvpvpresponse = "application/scvp-vp-response"
+applicationsdp = "application/sdp"
 applicationsenml_xml = "application/senml+xml"
 applicationsensml_xml = "application/sensml+xml"
 applicationsetpaymentinitiation = "application/set-payment-initiation"
@@ -294,6 +298,8 @@ applicationvndandroidpackagearchive = "application/vnd.android.package-archive"
 applicationvndanserwebcertificateissueinitiation = "application/vnd.anser-web-certificate-issue-initiation"
 applicationvndanserwebfundstransferinitiation = "application/vnd.anser-web-funds-transfer-initiation"
 applicationvndantixgamecomponent = "application/vnd.antix.game-component"
+applicationvndapachearrowfile = "application/vnd.apache.arrow.file"
+applicationvndapachearrowstream = "application/vnd.apache.arrow.stream"
 applicationvndapacheparquet = "application/vnd.apache.parquet"
 applicationvndappleinstaller_xml = "application/vnd.apple.installer+xml"
 applicationvndapplenumbers = "application/vnd.apple.numbers"
@@ -311,7 +317,6 @@ applicationvndbusinessobjects = "application/vnd.businessobjects"
 applicationvndbzip3 = "application/vnd.bzip3"
 applicationvndchemdraw_xml = "application/vnd.chemdraw+xml"
 applicationvndchesspgn = "application/vnd.chess-pgn"
-applicationvndchipnutskaraokemmd = "application/vnd.chipnuts.karaoke-mmd"
 applicationvndcinderella = "application/vnd.cinderella"
 applicationvndcitationstylesstyle_xml = "application/vnd.citationstyles.style+xml"
 applicationvndclaymore = "application/vnd.claymore"
@@ -350,6 +355,7 @@ applicationvnddenovofcselayoutlink = "application/vnd.denovo.fcselayout-link"
 applicationvnddna = "application/vnd.dna"
 applicationvnddolbymlp = "application/vnd.dolby.mlp"
 applicationvnddpgraph = "application/vnd.dpgraph"
+applicationvnddrawobledrawing_zip = "application/vnd.drawoble.drawing+zip"
 applicationvnddreamfactory = "application/vnd.dreamfactory"
 applicationvnddskeypoint = "application/vnd.ds-keypoint"
 applicationvnddvbait = "application/vnd.dvb.ait"
@@ -369,6 +375,10 @@ applicationvndezpixalbum = "application/vnd.ezpix-album"
 applicationvndezpixpackage = "application/vnd.ezpix-package"
 applicationvndfdsnmseed = "application/vnd.fdsn.mseed"
 applicationvndfdsnseed = "application/vnd.fdsn.seed"
+applicationvndfgb = "application/vnd.fgb"
+applicationvndfiduswriter_zip = "application/vnd.fiduswriter+zip"
+applicationvndfiduswriterbook_zip = "application/vnd.fiduswriter.book+zip"
+applicationvndfiduswritertemplate_zip = "application/vnd.fiduswriter.template+zip"
 applicationvndflatpak = "application/vnd.flatpak"
 applicationvndflatpakref = "application/vnd.flatpak.ref"
 applicationvndflatpakrepo = "application/vnd.flatpak.repo"
@@ -447,6 +457,7 @@ applicationvndisxpr = "application/vnd.is-xpr"
 applicationvndjam = "application/vnd.jam"
 applicationvndjisp = "application/vnd.jisp"
 applicationvndjoostjodaarchive = "application/vnd.joost.joda-archive"
+applicationvndjupyter = "application/vnd.jupyter"
 applicationvndkahootz = "application/vnd.kahootz"
 applicationvndkenameaapp = "application/vnd.kenameaapp"
 applicationvndkidspiration = "application/vnd.kidspiration"
@@ -466,6 +477,7 @@ applicationvndmapboxvectortile = "application/vnd.mapbox-vector-tile"
 applicationvndmcd = "application/vnd.mcd"
 applicationvndmedcalcdata = "application/vnd.medcalcdata"
 applicationvndmediastationcdkey = "application/vnd.mediastation.cdkey"
+applicationvndmermaid = "application/vnd.mermaid"
 applicationvndmfer = "application/vnd.mfer"
 applicationvndmfmp = "application/vnd.mfmp"
 applicationvndmicrografxflo = "application/vnd.micrografx.flo"
@@ -579,6 +591,7 @@ applicationvndpgformat = "application/vnd.pg.format"
 applicationvndpgosasli = "application/vnd.pg.osasli"
 applicationvndpicsel = "application/vnd.picsel"
 applicationvndpmiwidget = "application/vnd.pmi.widget"
+applicationvndpmtiles = "application/vnd.pmtiles"
 applicationvndpocketlearn = "application/vnd.pocketlearn"
 applicationvndpowerbuilder6 = "application/vnd.powerbuilder6"
 applicationvndppsystemverify_xml = "application/vnd.pp.systemverify+xml"
@@ -608,6 +621,8 @@ applicationvndshanainformedformdata = "application/vnd.shana.informed.formdata"
 applicationvndshanainformedformtemplate = "application/vnd.shana.informed.formtemplate"
 applicationvndshanainformedinterchange = "application/vnd.shana.informed.interchange"
 applicationvndshanainformedpackage = "application/vnd.shana.informed.package"
+applicationvndshp = "application/vnd.shp"
+applicationvndshx = "application/vnd.shx"
 applicationvndsimtechmindmapper = "application/vnd.simtech-mindmapper"
 applicationvndsmaf = "application/vnd.smaf"
 applicationvndsmartteacher = "application/vnd.smart.teacher"
@@ -616,8 +631,14 @@ applicationvndsolentsdkm_xml = "application/vnd.solent.sdkm+xml"
 applicationvndspotfiredxp = "application/vnd.spotfire.dxp"
 applicationvndsqlite3 = "application/vnd.sqlite3"
 applicationvndsquashfs = "application/vnd.squashfs"
-applicationvndstardivisionimpresspacked = "application/vnd.stardivision.impress-packed"
+applicationvndstardivisioncalc = "application/vnd.stardivision.calc"
+applicationvndstardivisionchart = "application/vnd.stardivision.chart"
+applicationvndstardivisiondraw = "application/vnd.stardivision.draw"
+applicationvndstardivisionimpress = "application/vnd.stardivision.impress"
 applicationvndstardivisionmail = "application/vnd.stardivision.mail"
+applicationvndstardivisionmath = "application/vnd.stardivision.math"
+applicationvndstardivisionwriter = "application/vnd.stardivision.writer"
+applicationvndstardivisionwriterglobal = "application/vnd.stardivision.writer-global"
 applicationvndstepmaniapackage = "application/vnd.stepmania.package"
 applicationvndstepmaniastepchart = "application/vnd.stepmania.stepchart"
 applicationvndsunwadl_xml = "application/vnd.sun.wadl+xml"
@@ -688,7 +709,6 @@ applicationxamipro = "application/x-amipro"
 applicationxaml_xml = "application/xaml+xml"
 applicationxaportisdoc = "application/x-aportisdoc"
 applicationxapplediskimage = "application/x-apple-diskimage"
-applicationxapplesystemprofiler_xml = "application/x-apple-systemprofiler+xml"
 applicationxappleworksdocument = "application/x-appleworks-document"
 applicationxapplixspreadsheet = "application/x-applix-spreadsheet"
 applicationxapplixword = "application/x-applix-word"
@@ -697,6 +717,7 @@ applicationxarj = "application/x-arj"
 applicationxasar = "application/x-asar"
 applicationxasp = "application/x-asp"
 applicationxatari2600rom = "application/x-atari-2600-rom"
+applicationxatari5200rom = "application/x-atari-5200-rom"
 applicationxatari7800rom = "application/x-atari-7800-rom"
 applicationxatarilynxrom = "application/x-atari-lynx-rom"
 applicationxauthorwarebin = "application/x-authorware-bin"
@@ -728,6 +749,7 @@ applicationxcb7 = "application/x-cb7"
 applicationxcbr = "application/x-cbr"
 applicationxcbt = "application/x-cbt"
 applicationxccmx = "application/x-ccmx"
+applicationxcdf = "application/x-cdf"
 applicationxcdlink = "application/x-cdlink"
 applicationxcdrdaotoc = "application/x-cdrdao-toc"
 applicationxcfscompressed = "application/x-cfs-compressed"
@@ -764,6 +786,7 @@ applicationxdirector = "application/x-director"
 applicationxdiscjugglercdimage = "application/x-discjuggler-cd-image"
 applicationxdtbncx_xml = "application/x-dtbncx+xml"
 applicationxdvi = "application/x-dvi"
+applicationxefilinuxkernel = "application/x-efi-linux-kernel"
 applicationxegon = "application/x-egon"
 applicationxenc_xml = "application/xenc+xml"
 applicationxenvoy = "application/x-envoy"
@@ -795,6 +818,7 @@ applicationxgdromcue = "application/x-gd-rom-cue"
 applicationxgdscript = "application/x-gdscript"
 applicationxgenesis32xrom = "application/x-genesis-32x-rom"
 applicationxgenesisrom = "application/x-genesis-rom"
+applicationxgenesisromsmd = "application/x-genesis-rom-smd"
 applicationxgerberjob = "application/x-gerber-job"
 applicationxgettexttranslation = "application/x-gettext-translation"
 applicationxgitbundle = "application/x-git-bundle"
@@ -822,7 +846,6 @@ applicationxhwpx = "application/x-hwpx"
 applicationxhwt = "application/x-hwt"
 applicationxica = "application/x-ica"
 applicationxipspatch = "application/x-ips-patch"
-applicationxipynb_json = "application/x-ipynb+json"
 applicationxiso9660appimage = "application/x-iso9660-appimage"
 applicationxit87 = "application/x-it87"
 applicationxjava = "application/x-java"
@@ -834,6 +857,7 @@ applicationxjavapack200 = "application/x-java-pack200"
 applicationxjbuilderproject = "application/x-jbuilder-project"
 applicationxkarbon = "application/x-karbon"
 applicationxkchart = "application/x-kchart"
+applicationxkeepass = "application/x-keepass"
 applicationxkeepass2 = "application/x-keepass2"
 applicationxkexiconnectiondata = "application/x-kexi-connectiondata"
 applicationxkexiprojectshortcut = "application/x-kexiproject-shortcut"
@@ -846,11 +870,13 @@ applicationxkpovmodeler = "application/x-kpovmodeler"
 applicationxkpresenter = "application/x-kpresenter"
 applicationxkrita = "application/x-krita"
 applicationxkspread = "application/x-kspread"
+applicationxkudesigner = "application/x-kudesigner"
 applicationxkugar = "application/x-kugar"
 applicationxkword = "application/x-kword"
 applicationxlha = "application/x-lha"
 applicationxlhz = "application/x-lhz"
 applicationxliff_xml = "application/xliff+xml"
+applicationxlinuxkernel = "application/x-linux-kernel"
 applicationxlmdb = "application/x-lmdb"
 applicationxlowresnxprogram = "application/x-lowresnx-program"
 applicationxlrzip = "application/x-lrzip"
@@ -871,6 +897,7 @@ applicationxmagicpoint = "application/x-magicpoint"
 applicationxmakeself = "application/x-makeself"
 applicationxmamechd = "application/x-mame-chd"
 applicationxmarkaby = "application/x-markaby"
+applicationxmbtiles = "application/x-mbtiles"
 applicationxmie = "application/x-mie"
 applicationxmif = "application/x-mif"
 applicationxmimearchive = "application/x-mimearchive"
@@ -880,6 +907,7 @@ applicationxmlexternalparsedentity = "application/xml-external-parsed-entity"
 applicationxmobipocketebook = "application/x-mobipocket-ebook"
 applicationxmodrinthmodpack_zip = "application/x-modrinth-modpack+zip"
 applicationxmsapplication = "application/x-ms-application"
+applicationxmsasx = "application/x-ms-asx"
 applicationxmsbinder = "application/x-msbinder"
 applicationxmscardfile = "application/x-mscardfile"
 applicationxmsclip = "application/x-msclip"
@@ -935,6 +963,8 @@ applicationxpowershell = "application/x-powershell"
 applicationxproc_xml = "application/xproc+xml"
 applicationxprofile = "application/x-profile"
 applicationxpw = "application/x-pw"
+applicationxpwsafe3 = "application/x-pwsafe3"
+applicationxpwsafe4 = "application/x-pwsafe4"
 applicationxpyspreadbzspreadsheet = "application/x-pyspread-bz-spreadsheet"
 applicationxpyspreadspreadsheet = "application/x-pyspread-spreadsheet"
 applicationxpythonbytecode = "application/x-python-bytecode"
@@ -955,7 +985,6 @@ applicationxrzip = "application/x-rzip"
 applicationxrzipcompressedtar = "application/x-rzip-compressed-tar"
 applicationxsami = "application/x-sami"
 applicationxsea = "application/x-sea"
-applicationxsegapicorom = "application/x-sega-pico-rom"
 applicationxsf3archive = "application/x.sf3-archive"
 applicationxsf3log = "application/x.sf3-log"
 applicationxsf3table = "application/x.sf3-table"
@@ -986,14 +1015,6 @@ applicationxspf_xml = "application/xspf+xml"
 applicationxspsspor = "application/x-spss-por"
 applicationxspsssav = "application/x-spss-sav"
 applicationxsqlite2 = "application/x-sqlite2"
-applicationxstarcalc = "application/x-starcalc"
-applicationxstarchart = "application/x-starchart"
-applicationxstardraw = "application/x-stardraw"
-applicationxstarimpress = "application/x-starimpress"
-applicationxstarmail = "application/x-starmail"
-applicationxstarmath = "application/x-starmath"
-applicationxstarwriter = "application/x-starwriter"
-applicationxstarwriterglobal = "application/x-starwriter-global"
 applicationxstuffit = "application/x-stuffit"
 applicationxstuffitx = "application/x-stuffitx"
 applicationxsubrip = "application/x-subrip"
@@ -1014,7 +1035,6 @@ applicationxthomsoncassette = "application/x-thomson-cassette"
 applicationxthomsonsapimage = "application/x-thomson-sap-image"
 applicationxtic80item = "application/x-tic80-item"
 applicationxtiledtmx = "application/x-tiled-tmx"
-applicationxtiledtsx = "application/x-tiled-tsx"
 applicationxtrash = "application/x-trash"
 applicationxtroffman = "application/x-troff-man"
 applicationxtzo = "application/x-tzo"
@@ -1040,6 +1060,7 @@ applicationxwpg = "application/x-wpg"
 applicationxwwf = "application/x-wwf"
 applicationxxar = "application/x-xar"
 applicationxxbel = "application/x-xbel"
+applicationxxdxf_xml = "application/x-xdxf+xml"
 applicationxxpinstall = "application/x-xpinstall"
 applicationxxz = "application/x-xz"
 applicationxxzcompressedtar = "application/x-xz-compressed-tar"
@@ -1062,6 +1083,8 @@ apr = "apr"
 ar = "ar"
 arc = "arc"
 arj = "arj"
+arrow = "arrow"
+arrows = "arrows"
 arsf3 = "arsf3"
 arw = "arw"
 asar = "asar"
@@ -1100,6 +1123,7 @@ audiompeg = "audio/mpeg"
 audioogg = "audio/ogg"
 audioprssid = "audio/prs.sid"
 audiosilk = "audio/silk"
+audiosoundfont = "audio/soundfont"
 audiousac = "audio/usac"
 audiovndaudibleaax = "audio/vnd.audible.aax"
 audiovndaudibleaaxc = "audio/vnd.audible.aaxc"
@@ -1136,7 +1160,7 @@ audioxminipsf = "audio/x-minipsf"
 audioxmo3 = "audio/x-mo3"
 audioxmod = "audio/x-mod"
 audioxmpegurl = "audio/x-mpegurl"
-audioxmsasx = "audio/x-ms-asx"
+audioxmswax = "audio/x-ms-wax"
 audioxmswma = "audio/x-ms-wma"
 audioxmtm = "audio/x-mtm"
 audioxmusepack = "audio/x-musepack"
@@ -1145,7 +1169,10 @@ audioxpnrealaudioplugin = "audio/x-pn-realaudio-plugin"
 audioxpsflib = "audio/x-psflib"
 audioxs3m = "audio/x-s3m"
 audioxscpls = "audio/x-scpls"
+audioxsf1 = "audio/x-sf1"
 audioxsf3 = "audio/x.sf3"
+audioxsf3_2 = "audio/x-sf3"
+audioxspeex_ogg = "audio/x-speex+ogg"
 audioxstm = "audio/x-stm"
 audioxtak = "audio/x-tak"
 audioxtta = "audio/x-tta"
@@ -1207,6 +1234,7 @@ boz = "boz"
 bpk = "bpk"
 bps = "bps"
 br = "br"
+brep = "brep"
 brk = "brk"
 brush = "brush"
 brushset = "brushset"
@@ -1220,6 +1248,7 @@ bundle = "bundle"
 bz = "bz"
 bz2 = "bz2"
 bz3 = "bz3"
+bzimage = "bzimage"
 c = "c"
 c11amc = "c11amc"
 c11amz = "c11amz"
@@ -1243,10 +1272,12 @@ cbt = "cbt"
 cbz = "cbz"
 cc = "cc"
 cci = "cci"
+ccm = "ccm"
 ccmx = "ccmx"
 cco = "cco"
 cct = "cct"
 ccxml = "ccxml"
+cda = "cda"
 cdbcmsg = "cdbcmsg"
 cdf = "cdf"
 cdfx = "cdfx"
@@ -1298,12 +1329,14 @@ clkx = "clkx"
 clp = "clp"
 clpi = "clpi"
 cls = "cls"
+cm = "cm"
 cmake = "cmake"
 cmakeliststxt = "cmakeliststxt"
 cmc = "cmc"
 cmd = "cmd"
 cmdf = "cmdf"
 cml = "cml"
+cmml = "cmml"
 cmp = "cmp"
 cmx = "cmx"
 cob = "cob"
@@ -1318,6 +1351,7 @@ cpio = "cpio"
 cpiogz = "cpiogz"
 cpl = "cpl"
 cpp = "cpp"
+cppm = "cppm"
 cpt = "cpt"
 cr = "cr"
 cr2 = "cr2"
@@ -1351,6 +1385,7 @@ cwl = "cwl"
 cww = "cww"
 cxt = "cxt"
 cxx = "cxx"
+cxxm = "cxxm"
 d = "d"
 d40 = "d40"
 d64 = "d64"
@@ -1416,6 +1451,7 @@ dp = "dp"
 dpg = "dpg"
 dpx = "dpx"
 dra = "dra"
+drawo = "drawo"
 drl = "drl"
 drle = "drle"
 drm = "drm"
@@ -1447,11 +1483,13 @@ dxf = "dxf"
 dxp = "dxp"
 dxr = "dxr"
 e = "e"
+e57 = "e57"
 ear = "ear"
 ecelp4800 = "ecelp4800"
 ecelp7470 = "ecelp7470"
 ecelp9600 = "ecelp9600"
 ecma = "ecma"
+editorconfig = "editorconfig"
 edm = "edm"
 edx = "edx"
 efi = "efi"
@@ -1529,12 +1567,16 @@ feature = "feature"
 ff = "ff"
 fff = "fff"
 fg5 = "fg5"
+fgb = "fgb"
 fgd = "fgd"
 fh = "fh"
 fh4 = "fh4"
 fh5 = "fh5"
 fh7 = "fh7"
 fhc = "fhc"
+fidus = "fidus"
+fidusbook = "fidusbook"
+fidustemplate = "fidustemplate"
 fig = "fig"
 fish = "fish"
 fit = "fit"
@@ -1603,6 +1645,8 @@ geo = "geo"
 geojson = "geojson"
 gex = "gex"
 gf = "gf"
+gff = "gff"
+gff3 = "gff3"
 gform = "gform"
 gg = "gg"
 ggb = "ggb"
@@ -1616,6 +1660,7 @@ gitbundle = "gitbundle"
 gjam = "gjam"
 glade = "glade"
 glb = "glb"
+gleam = "gleam"
 gltf = "gltf"
 gmap = "gmap"
 gml = "gml"
@@ -1629,9 +1674,11 @@ gnumakefile = "gnumakefile"
 gnumeric = "gnumeric"
 gnuplot = "gnuplot"
 go = "go"
+gomod = "gomod"
 gp = "gp"
 gpg = "gpg"
 gph = "gph"
+gpkg = "gpkg"
 gplt = "gplt"
 gpx = "gpx"
 gqf = "gqf"
@@ -1670,6 +1717,7 @@ h263 = "h263"
 h264 = "h264"
 h4 = "h4"
 h5 = "h5"
+ha = "ha"
 hal = "hal"
 har = "har"
 hbci = "hbci"
@@ -1751,6 +1799,7 @@ imageheif = "image/heif"
 imageheifsequence = "image/heif-sequence"
 imagehej2k = "image/hej2k"
 imageief = "image/ief"
+imagej2c = "image/j2c"
 imagejaii = "image/jaii"
 imagejais = "image/jais"
 imagejls = "image/jls"
@@ -1830,7 +1879,6 @@ imagexhasselbladfff = "image/x-hasselblad-fff"
 imagexicns = "image/x-icns"
 imagexilbm = "image/x-ilbm"
 imagexjng = "image/x-jng"
-imagexjp2codestream = "image/x-jp2-codestream"
 imagexkisscel = "image/x-kiss-cel"
 imagexkodakdcr = "image/x-kodak-dcr"
 imagexkodakk25 = "image/x-kodak-k25"
@@ -1909,6 +1957,7 @@ itp = "itp"
 its = "its"
 ivp = "ivp"
 ivu = "ivu"
+ixx = "ixx"
 j2c = "j2c"
 j2k = "j2k"
 jad = "jad"
@@ -1968,9 +2017,11 @@ kar = "kar"
 karbon = "karbon"
 kbl = "kbl"
 kcf = "kcf"
+kdb = "kdb"
 kdbx = "kdbx"
 kdc = "kdc"
 kdelnk = "kdelnk"
+kdf = "kdf"
 kexi = "kexi"
 kexic = "kexic"
 kexis = "kexis"
@@ -1995,11 +2046,13 @@ ks = "ks"
 ksp = "ksp"
 ksy = "ksy"
 kt = "kt"
+ktf = "ktf"
 ktr = "ktr"
 ktx = "ktx"
 ktx2 = "ktx2"
 ktz = "ktz"
 kud = "kud"
+kut = "kut"
 kwd = "kwd"
 kwt = "kwt"
 la = "la"
@@ -2091,6 +2144,7 @@ mathml = "mathml"
 mb = "mb"
 mbk = "mbk"
 mbox = "mbox"
+mbtiles = "mbtiles"
 mc1 = "mc1"
 mc2 = "mc2"
 mcd = "mcd"
@@ -2104,6 +2158,7 @@ mdx = "mdx"
 me = "me"
 med = "med"
 mef = "mef"
+mermaid = "mermaid"
 mesh = "mesh"
 mesonbuild = "mesonbuild"
 mesonoptions = "mesonoptions"
@@ -2159,6 +2214,7 @@ mobi = "mobi"
 moc = "moc"
 mod = "mod"
 model3mf = "model/3mf"
+modele57 = "model/e57"
 modelgltf_json = "model/gltf+json"
 modelgltfbinary = "model/gltf-binary"
 modeliges = "model/iges"
@@ -2190,6 +2246,7 @@ modelvrml = "model/vrml"
 modelx3d_binary = "model/x3d+binary"
 modelx3d_vrml = "model/x3d+vrml"
 modelx3d_xml = "model/x3d+xml"
+modelxbrep = "model/x-brep"
 modelxsf3 = "model/x.sf3"
 modelxsf3physics = "model/x.sf3-physics"
 mods = "mods"
@@ -2266,6 +2323,7 @@ mxmf = "mxmf"
 mxml = "mxml"
 mxs = "mxs"
 mxu = "mxu"
+mxx = "mxx"
 n3 = "n3"
 n64 = "n64"
 nb = "nb"
@@ -2354,7 +2412,9 @@ orf = "orf"
 org = "org"
 osf = "osf"
 osfpvg = "osfpvg"
+osh = "osh"
 osm = "osm"
+osmxml = "osmxml"
 otc = "otc"
 otf = "otf"
 otg = "otg"
@@ -2462,6 +2522,7 @@ pm = "pm"
 pm6 = "pm6"
 pmd = "pmd"
 pml = "pml"
+pmtiles = "pmtiles"
 png = "png"
 pnm = "pnm"
 pntg = "pntg"
@@ -2491,6 +2552,8 @@ projectgodot = "projectgodot"
 provx = "provx"
 ps = "ps"
 ps1 = "ps1"
+psafe3 = "psafe3"
+psafe4 = "psafe4"
 psb = "psb"
 psbz2 = "psbz2"
 psd = "psd"
@@ -2554,6 +2617,7 @@ qxd = "qxd"
 qxl = "qxl"
 qxp = "qxp"
 qxt = "qxt"
+r = "r"
 ra = "ra"
 raf = "raf"
 ram = "ram"
@@ -2631,8 +2695,11 @@ sage = "sage"
 sam = "sam"
 sami = "sami"
 sap = "sap"
+sarif = "sarif"
+sarifjson = "sarifjson"
 sass = "sass"
 sav = "sav"
+sbk = "sbk"
 sbml = "sbml"
 sc = "sc"
 sc8 = "sc8"
@@ -2673,6 +2740,7 @@ service = "service"
 setpay = "setpay"
 setreg = "setreg"
 settingsxml = "settingsxml"
+sf2 = "sf2"
 sf3 = "sf3"
 sfc = "sfc"
 sfdhdstx = "sfd-hdstx"
@@ -2692,7 +2760,9 @@ shar = "shar"
 shex = "shex"
 shf = "shf"
 shn = "shn"
+shp = "shp"
 shtml = "shtml"
+shx = "shx"
 siag = "siag"
 sid = "sid"
 sieve = "sieve"
@@ -2810,6 +2880,7 @@ swap = "swap"
 swf = "swf"
 swi = "swi"
 swidtag = "swidtag"
+swift = "swift"
 swm = "swm"
 sxc = "sxc"
 sxd = "sxd"
@@ -2865,10 +2936,12 @@ texinfo = "texinfo"
 text = "text"
 textcachemanifest = "text/cache-manifest"
 textcalendar = "text/calendar"
+textcmml = "text/cmml"
 textcoffeescript = "text/coffeescript"
 textcss = "text/css"
 textcsv = "text/csv"
 textcsvschema = "text/csv-schema"
+textgff3 = "text/gff3"
 texthtml = "text/html"
 textjade = "text/jade"
 textjavascript = "text/javascript"
@@ -2880,6 +2953,7 @@ textmarkdown = "text/markdown"
 textn3 = "text/n3"
 textorg = "text/org"
 textplain = "text/plain"
+textprsfallensteinrst = "text/prs.fallenstein.rst"
 textprslinestag = "text/prs.lines.tag"
 textrichtext = "text/richtext"
 textrust = "text/rust"
@@ -2893,6 +2967,7 @@ textstylus = "text/stylus"
 texttabseparatedvalues = "text/tab-separated-values"
 texttcl = "text/tcl"
 texttroff = "text/troff"
+texttsx = "text/tsx"
 textturtle = "text/turtle"
 texturilist = "text/uri-list"
 textvbscript = "text/vbscript"
@@ -2945,6 +3020,7 @@ textxdevicetreesource = "text/x-devicetree-source"
 textxdockerfile = "text/x-dockerfile"
 textxdsl = "text/x-dsl"
 textxdsrc = "text/x-dsrc"
+textxeditorconfig = "text/x-editorconfig"
 textxeiffel = "text/x-eiffel"
 textxelixir = "text/x-elixir"
 textxemacslisp = "text/x-emacs-lisp"
@@ -2955,12 +3031,15 @@ textxgcodegx = "text/x-gcode-gx"
 textxgenie = "text/x-genie"
 textxgettexttranslation = "text/x-gettext-translation"
 textxgherkin = "text/x-gherkin"
+textxgleam = "text/x-gleam"
 textxgo = "text/x-go"
+textxgomod = "text/x-go-mod"
 textxgooglevideopointer = "text/x-google-video-pointer"
 textxgradle = "text/x-gradle"
 textxgradlekts = "text/x-gradle-kts"
 textxgroovy = "text/x-groovy"
 textxhandlebarstemplate = "text/x-handlebars-template"
+textxhare = "text/x-hare"
 textxhaskell = "text/x-haskell"
 textxidl = "text/x-idl"
 textximelody = "text/x-imelody"
@@ -2984,6 +3063,7 @@ textxmof = "text/x-mof"
 textxmpl2 = "text/x-mpl2"
 textxmrml = "text/x-mrml"
 textxmsregedit = "text/x-ms-regedit"
+textxmsvisualstudioproject = "text/x-ms-visualstudio.project"
 textxmsvisualstudioworkspace = "text/x-ms-visualstudio.workspace"
 textxmup = "text/x-mup"
 textxnfo = "text/x-nfo"
@@ -3006,10 +3086,10 @@ textxpython = "text/x-python"
 textxpython2 = "text/x-python2"
 textxpython3 = "text/x-python3"
 textxqml = "text/x-qml"
+textxr = "text/x-r"
 textxreadme = "text/x-readme"
 textxreject = "text/x-reject"
 textxrpmspec = "text/x-rpm-spec"
-textxrst = "text/x-rst"
 textxsagemath = "text/x-sagemath"
 textxsass = "text/x-sass"
 textxscala = "text/x-scala"
@@ -3024,6 +3104,7 @@ textxssa = "text/x-ssa"
 textxsuseymp = "text/x-suse-ymp"
 textxsvhdr = "text/x-svhdr"
 textxsvsrc = "text/x-svsrc"
+textxswift = "text/x-swift"
 textxsystemdunit = "text/x-systemd-unit"
 textxtex = "text/x-tex"
 textxtodotxt = "text/x-todo-txt"
@@ -3038,6 +3119,7 @@ textxverilog = "text/x-verilog"
 textxvhdl = "text/x-vhdl"
 textxxmi = "text/x-xmi"
 textxxslfo = "text/x-xslfo"
+textxzig = "text/x-zig"
 tfi = "tfi"
 tfm = "tfm"
 tfx = "tfx"
@@ -3225,6 +3307,7 @@ videoxmjpeg = "video/x-mjpeg"
 videoxmng = "video/x-mng"
 videoxmswm = "video/x-ms-wm"
 videoxmswmv = "video/x-ms-wmv"
+videoxmswvx = "video/x-ms-wvx"
 videoxnsv = "video/x-nsv"
 videoxogm_ogg = "video/x-ogm+ogg"
 videoxsgimovie = "video/x-sgi-movie"
@@ -3234,6 +3317,10 @@ viv = "viv"
 vivo = "vivo"
 vlc = "vlc"
 vmdk = "vmdk"
+vmlinux = "vmlinux"
+vmlinuxefi = "vmlinuxefi"
+vmlinuz = "vmlinuz"
+vmlinuzefi = "vmlinuzefi"
 vob = "vob"
 voc = "voc"
 vor = "vor"
@@ -3362,6 +3449,7 @@ xdm = "xdm"
 xdp = "xdp"
 xdssc = "xdssc"
 xdw = "xdw"
+xdxf = "xdxf"
 xel = "xel"
 xenc = "xenc"
 xepocxsisxapp = "x-epoc/x-sisx-app"
@@ -3440,7 +3528,9 @@ z8 = "z8"
 z80 = "z80"
 zabw = "zabw"
 zaz = "zaz"
+zig = "zig"
 zim = "zim"
+zimage = "zimage"
 zip = "zip"
 zipx = "zipx"
 zir = "zir"
@@ -3494,6 +3584,9 @@ def getMimeType(fileName):
 
     if extension == zim:
         return applicationxopenzim
+
+    if extension == zig:
+        return textxzig
 
     # iana
     if extension == zaz:
@@ -3656,6 +3749,9 @@ def getMimeType(fileName):
     if extension == xel:
         return applicationxcapel_xml
 
+    if extension == xdxf:
+        return applicationxxdxf_xml
+
     # iana
     if extension == xdw:
         return applicationvndfujixeroxdocuworks
@@ -3758,6 +3854,9 @@ def getMimeType(fileName):
 
     if extension == wwf:
         return applicationxwwf
+
+    if extension == wvx:
+        return videoxmswvx
 
     if extension == wvc:
         return audioxwavpackcorrection
@@ -3865,7 +3964,6 @@ def getMimeType(fileName):
     if extension == webp:
         return imagewebp
 
-    # iana
     if extension == webmanifest:
         return applicationmanifest_json
 
@@ -3895,6 +3993,9 @@ def getMimeType(fileName):
 
     if extension in (wb1, wb2, wb3, qpw):
         return applicationxquattropro
+
+    if extension == wax:
+        return audioxmswax
 
     if extension == wav:
         return audiovndwave
@@ -3957,6 +4058,9 @@ def getMimeType(fileName):
 
     if extension == voc:
         return audioxvoc
+
+    if extension in (vmlinuxefi, vmlinuzefi):
+        return applicationxefilinuxkernel
 
     if extension == vmdk:
         return applicationxvmdkdisk
@@ -4167,7 +4271,7 @@ def getMimeType(fileName):
     if extension == txtsf3:
         return applicationxsf3text
 
-    if extension in (txt, text, conf, _def, list, _in, ini):
+    if extension in (txt, asc, text, conf, _def, list, _in, ini):
         return textplain
 
     # iana
@@ -4205,7 +4309,7 @@ def getMimeType(fileName):
         return audioxtta
 
     if extension == tsx:
-        return applicationxtiledtsx
+        return texttsx
 
     if extension == tsv:
         return texttabseparatedvalues
@@ -4417,6 +4521,9 @@ def getMimeType(fileName):
     if extension == sxc:
         return applicationvndsunxmlcalc
 
+    if extension == swift:
+        return textxswift
+
     # iana
     if extension == swidtag:
         return applicationswid_xml
@@ -4566,7 +4673,7 @@ def getMimeType(fileName):
         return applicationsql
 
     if extension == spx:
-        return applicationxapplesystemprofiler_xml
+        return audioxspeex_ogg
 
     # iana
     if extension == spq:
@@ -4627,10 +4734,10 @@ def getMimeType(fileName):
         return applicationsmil_xml
 
     if extension == smf:
-        return applicationxstarmath
+        return applicationvndstardivisionmath
 
     if extension == smd:
-        return applicationxstarmail
+        return applicationxgenesisromsmd
 
     # iana
     if extension == sm:
@@ -4693,9 +4800,15 @@ def getMimeType(fileName):
     if extension == siag:
         return applicationxsiag
 
+    if extension == shx:
+        return applicationvndshx
+
     # iana
     if extension == shtml:
         return texthtml
+
+    if extension == shp:
+        return applicationvndshp
 
     if extension == shn:
         return applicationxshorten
@@ -4721,7 +4834,7 @@ def getMimeType(fileName):
         return textsgml
 
     if extension == sgl:
-        return applicationxstarwriterglobal
+        return applicationvndstardivisionwriterglobal
 
     if extension == sgi:
         return imagexsgi
@@ -4745,6 +4858,12 @@ def getMimeType(fileName):
 
     if extension in (sfc, smc):
         return applicationvndnintendosnesrom
+
+    if extension == sf3:
+        return audioxsf3_2
+
+    if extension == sf2:
+        return audiosoundfont
 
     # iana
     if extension == setreg:
@@ -4797,13 +4916,13 @@ def getMimeType(fileName):
         return applicationxsea
 
     if extension in (sdw, vor):
-        return applicationxstarwriter
+        return applicationvndstardivisionwriter
 
     if extension == sds:
-        return applicationxstarchart
+        return applicationvndstardivisionchart
 
     if extension == sdp:
-        return applicationvndstardivisionimpresspacked
+        return applicationsdp
 
     if extension == sdm:
         return applicationvndstardivisionmail
@@ -4813,13 +4932,13 @@ def getMimeType(fileName):
         return applicationvndsolentsdkm_xml
 
     if extension == sdd:
-        return applicationxstarimpress
+        return applicationvndstardivisionimpress
 
     if extension == sdc:
-        return applicationxstarcalc
+        return applicationvndstardivisioncalc
 
     if extension == sda:
-        return applicationxstardraw
+        return applicationvndstardivisiondraw
 
     # apache
     if extension == scurl:
@@ -4859,11 +4978,17 @@ def getMimeType(fileName):
     if extension == sbml:
         return applicationsbml_xml
 
+    if extension == sbk:
+        return audioxsf1
+
     if extension in (sav, zsav):
         return applicationxspsssav
 
     if extension == sass:
         return textxsass
+
+    if extension in (sarif, sarifjson):
+        return applicationsarif_json
 
     if extension == sap:
         return applicationxthomsonsapimage
@@ -4917,7 +5042,7 @@ def getMimeType(fileName):
         return textvndrnrealtext
 
     if extension == rst:
-        return textxrst
+        return textprsfallensteinrst
 
     if extension == rss:
         return applicationrss_xml
@@ -4936,6 +5061,9 @@ def getMimeType(fileName):
 
     if extension == rs:
         return textrust
+
+    if extension in (rq, qs):
+        return applicationsparqlquery
 
     # iana
     if extension == rpst:
@@ -5070,6 +5198,9 @@ def getMimeType(fileName):
     if extension in (ra, rax):
         return audiovndrnrealaudio
 
+    if extension == r:
+        return textxr
+
     if extension in (qwd, qwt, qxb, qxd, qxl, qxp, qxt):
         return applicationvndquarkquarkxpress
 
@@ -5084,9 +5215,6 @@ def getMimeType(fileName):
 
     if extension in (qt, mov, moov, qtvr):
         return videoquicktime
-
-    if extension in (qs, rq):
-        return applicationsparqlquery
 
     # iana
     if extension == qps:
@@ -5215,6 +5343,12 @@ def getMimeType(fileName):
     if extension == psb:
         return applicationvnd3gpppicbwsmall
 
+    if extension == psafe4:
+        return applicationxpwsafe4
+
+    if extension == psafe3:
+        return applicationxpwsafe3
+
     if extension == ps1:
         return applicationxpowershell
 
@@ -5291,6 +5425,9 @@ def getMimeType(fileName):
     if extension == png:
         return imagepng
 
+    if extension == pmtiles:
+        return applicationvndpmtiles
+
     # iana
     if extension == pml:
         return applicationvndctcposml
@@ -5344,7 +5481,7 @@ def getMimeType(fileName):
     if extension == phm:
         return imagexphm
 
-    if extension in (pgp, gpg, asc):
+    if extension in (pgp, gpg):
         return applicationpgpencrypted
 
     if extension == pgn:
@@ -5386,8 +5523,11 @@ def getMimeType(fileName):
     if extension == pde:
         return textxprocessing
 
-    if extension in (pdb, pdc):
+    if extension == pdc:
         return applicationxaportisdoc
+
+    if extension in (pdb, brk):
+        return chemicalxpdb
 
     if extension == pcx:
         return imagevndzbrushpcx
@@ -5530,8 +5670,7 @@ def getMimeType(fileName):
     if extension == otc:
         return applicationvndoasisopendocumentcharttemplate
 
-    # iana
-    if extension == osm:
+    if extension in (osm, osmxml, osh):
         return applicationvndopenstreetmapdata_xml
 
     # iana
@@ -5624,6 +5763,9 @@ def getMimeType(fileName):
     if extension == ocl:
         return textxocl
 
+    if extension == obj:
+        return applicationxcoff
+
     # iana
     if extension == obgx:
         return applicationvndopenbloxgame_xml
@@ -5644,8 +5786,8 @@ def getMimeType(fileName):
     if extension == oa2:
         return applicationvndfujitsuoasys2
 
-    if extension in (o, obj):
-        return applicationxcoff
+    if extension == o:
+        return applicationxobject
 
     if extension == nzb:
         return applicationxnzb
@@ -5788,7 +5930,6 @@ def getMimeType(fileName):
     if extension == mwf:
         return applicationvndmfer
 
-    # iana
     if extension == mvt:
         return applicationvndmapboxvectortile
 
@@ -5959,8 +6100,8 @@ def getMimeType(fileName):
     if extension == mods:
         return applicationmods_xml
 
-    if extension == mod:
-        return applicationxobject
+    if extension in (mod, m15, stk, nst, fst):
+        return audioxmod
 
     if extension == moc:
         return textxmoc
@@ -5988,9 +6129,8 @@ def getMimeType(fileName):
     if extension in (mmf, smaf):
         return applicationvndsmaf
 
-    # iana
-    if extension == mmd:
-        return applicationvndchipnutskaraokemmd
+    if extension in (mmd, mermaid):
+        return applicationvndmermaid
 
     if extension == mm:
         return textxobjc__src
@@ -6008,9 +6148,6 @@ def getMimeType(fileName):
     # apache
     if extension == mks:
         return videoxmatroska
-
-    if extension in (mkd, markdown):
-        return textmarkdown
 
     if extension == mka:
         return audiomatroska
@@ -6095,8 +6232,8 @@ def getMimeType(fileName):
     if extension in (mdb, lmdb):
         return applicationxlmdb
 
-    if extension == md:
-        return applicationxsegapicorom
+    if extension in (md, mkd, markdown):
+        return textmarkdown
 
     # apache
     if extension == mcurl:
@@ -6112,6 +6249,9 @@ def getMimeType(fileName):
     # iana
     if extension == mc1:
         return applicationvndmedcalcdata
+
+    if extension == mbtiles:
+        return applicationxmbtiles
 
     if extension == mbox:
         return applicationmbox
@@ -6166,7 +6306,7 @@ def getMimeType(fileName):
     if extension in (m3u, m3u8, vlc):
         return audioxmpegurl
 
-    if extension in (m2t, m2ts, cpi, clpi, mpls, bdm, bdmv):
+    if extension in (m2t, m2ts, mts, cpi, clpi, mpls, bdm, bdmv):
         return videomp2t
 
     # iana
@@ -6175,9 +6315,6 @@ def getMimeType(fileName):
 
     if extension in (m1u, m4u, mxu):
         return videovndmpegurl
-
-    if extension in (m15, stk, nst, fst):
-        return audioxmod
 
     if extension == m:
         return textxobjcsrc
@@ -6303,7 +6440,10 @@ def getMimeType(fileName):
     if extension in (kwd, kwt):
         return applicationxkword
 
-    if extension == kud:
+    if extension in (kut, ktf):
+        return applicationxkudesigner
+
+    if extension in (kud, kdf):
         return applicationxkugar
 
     # iana
@@ -6375,6 +6515,9 @@ def getMimeType(fileName):
 
     if extension == kdbx:
         return applicationxkeepass2
+
+    if extension == kdb:
+        return applicationxkeepass
 
     # iana
     if extension == kbl:
@@ -6535,7 +6678,7 @@ def getMimeType(fileName):
         return textvndsunj2meappdescriptor
 
     if extension in (j2c, j2k, jpc):
-        return imagexjp2codestream
+        return imagej2c
 
     # iana
     if extension == ivu:
@@ -6570,7 +6713,7 @@ def getMimeType(fileName):
         return applicationvndibmrightsmanagement
 
     if extension == ipynb:
-        return applicationxipynb_json
+        return applicationvndjupyter
 
     if extension == iptables:
         return textxiptables
@@ -6770,6 +6913,9 @@ def getMimeType(fileName):
     if extension == hal:
         return applicationvndhal_xml
 
+    if extension == ha:
+        return textxhare
+
     # iana
     if extension == h264:
         return videoh264
@@ -6863,12 +7009,18 @@ def getMimeType(fileName):
     if extension == gpx:
         return applicationgpx_xml
 
+    if extension == gpkg:
+        return applicationgeopackage_sqlite3
+
     # iana
     if extension == gph:
         return applicationvndflographit
 
     if extension in (gp, gplt, gnuplot):
         return applicationxgnuplot
+
+    if extension == gomod:
+        return textxgomod
 
     if extension == go:
         return textxgo
@@ -6900,6 +7052,9 @@ def getMimeType(fileName):
 
     if extension == gltf:
         return modelgltf_json
+
+    if extension == gleam:
+        return textxgleam
 
     if extension == glb:
         return modelgltfbinary
@@ -6941,6 +7096,9 @@ def getMimeType(fileName):
 
     if extension == gform:
         return applicationvndgoogleappsform
+
+    if extension in (gff, gff3):
+        return textgff3
 
     if extension == gf:
         return applicationxtexgf
@@ -7125,9 +7283,21 @@ def getMimeType(fileName):
     if extension == fig:
         return imagexxfig
 
+    if extension == fidustemplate:
+        return applicationvndfiduswritertemplate_zip
+
+    if extension == fidusbook:
+        return applicationvndfiduswriterbook_zip
+
+    if extension == fidus:
+        return applicationvndfiduswriter_zip
+
     # apache
     if extension in (fh, fhc, fh4, fh5, fh7):
         return imagexfreehand
+
+    if extension == fgb:
+        return applicationvndfgb
 
     # iana
     if extension == fg5:
@@ -7319,7 +7489,7 @@ def getMimeType(fileName):
     if extension == efif:
         return applicationvndpicsel
 
-    if extension in (efi, ocx):
+    if extension in (efi, ocx, sys):
         return applicationvndmicrosoftportableexecutable
 
     # iana
@@ -7329,6 +7499,9 @@ def getMimeType(fileName):
     # iana
     if extension == edm:
         return applicationvndnovadigmedm
+
+    if extension == editorconfig:
+        return textxeditorconfig
 
     # iana
     if extension == ecelp9600:
@@ -7341,6 +7514,9 @@ def getMimeType(fileName):
     # iana
     if extension == ecelp4800:
         return audiovndnueraecelp4800
+
+    if extension == e57:
+        return modele57
 
     if extension in (e, eif):
         return textxeiffel
@@ -7401,7 +7577,10 @@ def getMimeType(fileName):
     if extension == dssc:
         return applicationdssc_der
 
-    if extension in (dsm, dsp):
+    if extension == dsp:
+        return textxmsvisualstudioproject
+
+    if extension == dsm:
         return audioxdsp
 
     if extension == dsl:
@@ -7426,6 +7605,9 @@ def getMimeType(fileName):
 
     if extension == drl:
         return applicationxexcellon
+
+    if extension == drawo:
+        return applicationvnddrawobledrawing_zip
 
     # iana
     if extension == dra:
@@ -7624,7 +7806,7 @@ def getMimeType(fileName):
     if extension == cu:
         return applicationcuseeme
 
-    if extension in (cts, mts, ts):
+    if extension in (cts, ts):
         return applicationtypescript
 
     if extension == csvs:
@@ -7693,7 +7875,7 @@ def getMimeType(fileName):
     if extension == cpt:
         return applicationmaccompactpro
 
-    if extension in (cpp, cxx, cc, c):
+    if extension in (cpp, cxx, cc, c, cppm, ccm, cxxm, cm, ixx, mxx):
         return textxc__src
 
     if extension == cpiogz:
@@ -7722,6 +7904,9 @@ def getMimeType(fileName):
     # iana
     if extension == cmp:
         return applicationvndyellowrivercustommenu
+
+    if extension == cmml:
+        return textcmml
 
     # apache
     if extension == cml:
@@ -7885,6 +8070,9 @@ def getMimeType(fileName):
     if extension == cdbcmsg:
         return applicationvndcontactcmsg
 
+    if extension == cda:
+        return applicationxcdf
+
     # iana
     if extension == ccxml:
         return applicationccxml_xml
@@ -7943,6 +8131,9 @@ def getMimeType(fileName):
     if extension == c11amc:
         return applicationvndcluetrustcartomobileconfig
 
+    if extension in (bzimage, zimage, vmlinux, vmlinuz):
+        return applicationxlinuxkernel
+
     if extension == bz3:
         return applicationvndbzip3
 
@@ -7975,8 +8166,8 @@ def getMimeType(fileName):
     if extension == brush:
         return applicationvndprocreatebrush
 
-    if extension == brk:
-        return chemicalxpdb
+    if extension == brep:
+        return modelxbrep
 
     if extension == br:
         return applicationxbrotli
@@ -8139,8 +8330,8 @@ def getMimeType(fileName):
     if extension in (atc, acutc):
         return applicationvndacucorp
 
-    if extension in (asx, wax, wvx, wmx):
-        return audioxmsasx
+    if extension in (asx, wmx):
+        return applicationxmsasx
 
     if extension == astc:
         return imageastc
@@ -8173,8 +8364,14 @@ def getMimeType(fileName):
     if extension == arw:
         return imagexsonyarw
 
-    if extension in (arsf3, sf3):
+    if extension == arsf3:
         return applicationxsf3archive
+
+    if extension == arrows:
+        return applicationvndapachearrowstream
+
+    if extension == arrow:
+        return applicationvndapachearrowfile
 
     if extension == arj:
         return applicationxarj
@@ -8341,6 +8538,9 @@ def getMimeType(fileName):
     if extension == a78:
         return applicationxatari7800rom
 
+    if extension == a52:
+        return applicationxatari5200rom
+
     if extension == a26:
         return applicationxatari2600rom
 
@@ -8381,7 +8581,7 @@ def getMimeType(fileName):
     if extension == _3dml:
         return textvndin3d3dml
 
-    if extension in (_386, sys, vxd):
+    if extension in (_386, vxd):
         return applicationxlxexecutable
 
     if extension in (_32x, mdx):
@@ -8424,6 +8624,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationxopenzim:
         return [ "zim" ]
+
+    if mimeType == textxzig:
+        return [ "zig" ]
 
     if mimeType == applicationvndzzazzdeck_xml:
         return [ "zaz" ]
@@ -8566,6 +8769,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxcapel_xml:
         return [ "xel" ]
 
+    if mimeType == applicationxxdxf_xml:
+        return [ "xdxf" ]
+
     if mimeType == applicationvndfujixeroxdocuworks:
         return [ "xdw" ]
 
@@ -8649,6 +8855,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationxwwf:
         return [ "wwf" ]
+
+    if mimeType == videoxmswvx:
+        return [ "wvx" ]
 
     if mimeType == audioxwavpackcorrection:
         return [ "wvc" ]
@@ -8770,6 +8979,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxquattropro:
         return [ "wb1", "wb2", "wb3", "qpw" ]
 
+    if mimeType == audioxmswax:
+        return [ "wax" ]
+
     if mimeType == audiovndwave:
         return [ "wav" ]
 
@@ -8826,6 +9038,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == audioxvoc:
         return [ "voc" ]
+
+    if mimeType == applicationxefilinuxkernel:
+        return [ "vmlinuxefi", "vmlinuzefi" ]
 
     if mimeType == applicationxvmdkdisk:
         return [ "vmdk" ]
@@ -9005,7 +9220,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "txtsf3" ]
 
     if mimeType == textplain:
-        return [ "txt", "text", "conf", "def", "list", "in", "ini" ]
+        return [ "txt", "asc", "text", "conf", "def", "list", "in", "ini" ]
 
     if mimeType == applicationvndmobiustxf:
         return [ "txf" ]
@@ -9037,7 +9252,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == audioxtta:
         return [ "tta" ]
 
-    if mimeType == applicationxtiledtsx:
+    if mimeType == texttsx:
         return [ "tsx" ]
 
     if mimeType == texttabseparatedvalues:
@@ -9232,6 +9447,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndsunxmlcalc:
         return [ "sxc" ]
 
+    if mimeType == textxswift:
+        return [ "swift" ]
+
     if mimeType == applicationswid_xml:
         return [ "swidtag" ]
 
@@ -9364,7 +9582,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationsql:
         return [ "sql" ]
 
-    if mimeType == applicationxapplesystemprofiler_xml:
+    if mimeType == audioxspeex_ogg:
         return [ "spx" ]
 
     if mimeType == applicationscvpvprequest:
@@ -9418,10 +9636,10 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationsmil_xml:
         return [ "smil", "smi", "sml", "kino" ]
 
-    if mimeType == applicationxstarmath:
+    if mimeType == applicationvndstardivisionmath:
         return [ "smf" ]
 
-    if mimeType == applicationxstarmail:
+    if mimeType == applicationxgenesisromsmd:
         return [ "smd" ]
 
     if mimeType == applicationvndstepmaniastepchart:
@@ -9481,8 +9699,14 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxsiag:
         return [ "siag" ]
 
+    if mimeType == applicationvndshx:
+        return [ "shx" ]
+
     if mimeType == texthtml:
         return [ "shtml" ]
+
+    if mimeType == applicationvndshp:
+        return [ "shp" ]
 
     if mimeType == applicationxshorten:
         return [ "shn" ]
@@ -9505,7 +9729,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == textsgml:
         return [ "sgml", "sgm" ]
 
-    if mimeType == applicationxstarwriterglobal:
+    if mimeType == applicationvndstardivisionwriterglobal:
         return [ "sgl" ]
 
     if mimeType == imagexsgi:
@@ -9528,6 +9752,12 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationvndnintendosnesrom:
         return [ "sfc", "smc" ]
+
+    if mimeType == audioxsf3_2:
+        return [ "sf3" ]
+
+    if mimeType == audiosoundfont:
+        return [ "sf2" ]
 
     if mimeType == applicationsetregistrationinitiation:
         return [ "setreg" ]
@@ -9568,13 +9798,13 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxsea:
         return [ "sea" ]
 
-    if mimeType == applicationxstarwriter:
+    if mimeType == applicationvndstardivisionwriter:
         return [ "sdw", "vor" ]
 
-    if mimeType == applicationxstarchart:
+    if mimeType == applicationvndstardivisionchart:
         return [ "sds" ]
 
-    if mimeType == applicationvndstardivisionimpresspacked:
+    if mimeType == applicationsdp:
         return [ "sdp" ]
 
     if mimeType == applicationvndstardivisionmail:
@@ -9583,13 +9813,13 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndsolentsdkm_xml:
         return [ "sdkm", "sdkd" ]
 
-    if mimeType == applicationxstarimpress:
+    if mimeType == applicationvndstardivisionimpress:
         return [ "sdd" ]
 
-    if mimeType == applicationxstarcalc:
+    if mimeType == applicationvndstardivisioncalc:
         return [ "sdc" ]
 
-    if mimeType == applicationxstardraw:
+    if mimeType == applicationvndstardivisiondraw:
         return [ "sda" ]
 
     if mimeType == textvndcurlscurl:
@@ -9625,11 +9855,17 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationsbml_xml:
         return [ "sbml" ]
 
+    if mimeType == audioxsf1:
+        return [ "sbk" ]
+
     if mimeType == applicationxspsssav:
         return [ "sav", "zsav" ]
 
     if mimeType == textxsass:
         return [ "sass" ]
+
+    if mimeType == applicationsarif_json:
+        return [ "sarif", "sarifjson" ]
 
     if mimeType == applicationxthomsonsapimage:
         return [ "sap" ]
@@ -9679,7 +9915,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == textvndrnrealtext:
         return [ "rt" ]
 
-    if mimeType == textxrst:
+    if mimeType == textprsfallensteinrst:
         return [ "rst" ]
 
     if mimeType == applicationrss_xml:
@@ -9696,6 +9932,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == textrust:
         return [ "rs" ]
+
+    if mimeType == applicationsparqlquery:
+        return [ "rq", "qs" ]
 
     if mimeType == applicationvndnokiaradiopreset:
         return [ "rpst" ]
@@ -9814,6 +10053,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == audiovndrnrealaudio:
         return [ "ra", "rax" ]
 
+    if mimeType == textxr:
+        return [ "r" ]
+
     if mimeType == applicationvndquarkquarkxpress:
         return [ "qwd", "qwt", "qxb", "qxd", "qxl", "qxp", "qxt" ]
 
@@ -9828,9 +10070,6 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == videoquicktime:
         return [ "qt", "mov", "moov", "qtvr" ]
-
-    if mimeType == applicationsparqlquery:
-        return [ "qs", "rq" ]
 
     if mimeType == applicationvndpublisharedeltatree:
         return [ "qps" ]
@@ -9946,6 +10185,12 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvnd3gpppicbwsmall:
         return [ "psb" ]
 
+    if mimeType == applicationxpwsafe4:
+        return [ "psafe4" ]
+
+    if mimeType == applicationxpwsafe3:
+        return [ "psafe3" ]
+
     if mimeType == applicationxpowershell:
         return [ "ps1" ]
 
@@ -10018,6 +10263,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == imagepng:
         return [ "png" ]
 
+    if mimeType == applicationvndpmtiles:
+        return [ "pmtiles" ]
+
     if mimeType == applicationvndctcposml:
         return [ "pml" ]
 
@@ -10067,7 +10315,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "phm" ]
 
     if mimeType == applicationpgpencrypted:
-        return [ "pgp", "gpg", "asc" ]
+        return [ "pgp", "gpg" ]
 
     if mimeType == applicationvndchesspgn:
         return [ "pgn" ]
@@ -10109,7 +10357,10 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "pde" ]
 
     if mimeType == applicationxaportisdoc:
-        return [ "pdb", "pdc" ]
+        return [ "pdc" ]
+
+    if mimeType == chemicalxpdb:
+        return [ "pdb", "brk" ]
 
     if mimeType == imagevndzbrushpcx:
         return [ "pcx" ]
@@ -10247,7 +10498,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "otc" ]
 
     if mimeType == applicationvndopenstreetmapdata_xml:
-        return [ "osm" ]
+        return [ "osm", "osmxml", "osh" ]
 
     if mimeType == applicationvndyamahaopenscoreformatosfpvg_xml:
         return [ "osfpvg" ]
@@ -10333,6 +10584,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == textxocl:
         return [ "ocl" ]
 
+    if mimeType == applicationxcoff:
+        return [ "obj" ]
+
     if mimeType == applicationvndopenbloxgame_xml:
         return [ "obgx" ]
 
@@ -10348,8 +10602,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndfujitsuoasys2:
         return [ "oa2" ]
 
-    if mimeType == applicationxcoff:
-        return [ "o", "obj" ]
+    if mimeType == applicationxobject:
+        return [ "o" ]
 
     if mimeType == applicationxnzb:
         return [ "nzb" ]
@@ -10621,8 +10875,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationmods_xml:
         return [ "mods" ]
 
-    if mimeType == applicationxobject:
-        return [ "mod" ]
+    if mimeType == audioxmod:
+        return [ "mod", "m15", "stk", "nst", "fst" ]
 
     if mimeType == textxmoc:
         return [ "moc" ]
@@ -10648,8 +10902,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndsmaf:
         return [ "mmf", "smaf" ]
 
-    if mimeType == applicationvndchipnutskaraokemmd:
-        return [ "mmd" ]
+    if mimeType == applicationvndmermaid:
+        return [ "mmd", "mermaid" ]
 
     if mimeType == textxobjc__src:
         return [ "mm" ]
@@ -10665,9 +10919,6 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == videoxmatroska:
         return [ "mks" ]
-
-    if mimeType == textmarkdown:
-        return [ "mkd", "markdown" ]
 
     if mimeType == audiomatroska:
         return [ "mka" ]
@@ -10747,8 +10998,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxlmdb:
         return [ "mdb", "lmdb" ]
 
-    if mimeType == applicationxsegapicorom:
-        return [ "md" ]
+    if mimeType == textmarkdown:
+        return [ "md", "mkd", "markdown" ]
 
     if mimeType == textvndcurlmcurl:
         return [ "mcurl" ]
@@ -10761,6 +11012,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationvndmedcalcdata:
         return [ "mc1" ]
+
+    if mimeType == applicationxmbtiles:
+        return [ "mbtiles" ]
 
     if mimeType == applicationmbox:
         return [ "mbox" ]
@@ -10811,16 +11065,13 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "m3u", "m3u8", "vlc" ]
 
     if mimeType == videomp2t:
-        return [ "m2t", "m2ts", "cpi", "clpi", "mpls", "bdm", "bdmv" ]
+        return [ "m2t", "m2ts", "mts", "cpi", "clpi", "mpls", "bdm", "bdmv" ]
 
     if mimeType == applicationmp21:
         return [ "m21", "mp21" ]
 
     if mimeType == videovndmpegurl:
         return [ "m1u", "m4u", "mxu" ]
-
-    if mimeType == audioxmod:
-        return [ "m15", "stk", "nst", "fst" ]
 
     if mimeType == textxobjcsrc:
         return [ "m" ]
@@ -10936,8 +11187,11 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxkword:
         return [ "kwd", "kwt" ]
 
+    if mimeType == applicationxkudesigner:
+        return [ "kut", "ktf" ]
+
     if mimeType == applicationxkugar:
-        return [ "kud" ]
+        return [ "kud", "kdf" ]
 
     if mimeType == applicationvndkahootz:
         return [ "ktz", "ktr" ]
@@ -11004,6 +11258,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationxkeepass2:
         return [ "kdbx" ]
+
+    if mimeType == applicationxkeepass:
+        return [ "kdb" ]
 
     if mimeType == applicationkbl_xml:
         return [ "kbl" ]
@@ -11143,7 +11400,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == textvndsunj2meappdescriptor:
         return [ "jad" ]
 
-    if mimeType == imagexjp2codestream:
+    if mimeType == imagej2c:
         return [ "j2c", "j2k", "jpc" ]
 
     if mimeType == applicationvndimmervisionivu:
@@ -11173,7 +11430,7 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndibmrightsmanagement:
         return [ "irm" ]
 
-    if mimeType == applicationxipynb_json:
+    if mimeType == applicationvndjupyter:
         return [ "ipynb" ]
 
     if mimeType == textxiptables:
@@ -11350,6 +11607,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndhal_xml:
         return [ "hal" ]
 
+    if mimeType == textxhare:
+        return [ "ha" ]
+
     if mimeType == videoh264:
         return [ "h264" ]
 
@@ -11431,11 +11691,17 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationgpx_xml:
         return [ "gpx" ]
 
+    if mimeType == applicationgeopackage_sqlite3:
+        return [ "gpkg" ]
+
     if mimeType == applicationvndflographit:
         return [ "gph" ]
 
     if mimeType == applicationxgnuplot:
         return [ "gp", "gplt", "gnuplot" ]
+
+    if mimeType == textxgomod:
+        return [ "gomod" ]
 
     if mimeType == textxgo:
         return [ "go" ]
@@ -11466,6 +11732,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == modelgltf_json:
         return [ "gltf" ]
+
+    if mimeType == textxgleam:
+        return [ "gleam" ]
 
     if mimeType == modelgltfbinary:
         return [ "glb" ]
@@ -11502,6 +11771,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationvndgoogleappsform:
         return [ "gform" ]
+
+    if mimeType == textgff3:
+        return [ "gff", "gff3" ]
 
     if mimeType == applicationxtexgf:
         return [ "gf" ]
@@ -11668,8 +11940,20 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == imagexxfig:
         return [ "fig" ]
 
+    if mimeType == applicationvndfiduswritertemplate_zip:
+        return [ "fidustemplate" ]
+
+    if mimeType == applicationvndfiduswriterbook_zip:
+        return [ "fidusbook" ]
+
+    if mimeType == applicationvndfiduswriter_zip:
+        return [ "fidus" ]
+
     if mimeType == imagexfreehand:
         return [ "fh", "fhc", "fh4", "fh5", "fh7" ]
+
+    if mimeType == applicationvndfgb:
+        return [ "fgb" ]
 
     if mimeType == applicationvndfujitsuoasysgp:
         return [ "fg5" ]
@@ -11837,13 +12121,16 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "efif" ]
 
     if mimeType == applicationvndmicrosoftportableexecutable:
-        return [ "efi", "ocx" ]
+        return [ "efi", "ocx", "sys" ]
 
     if mimeType == applicationvndnovadigmedx:
         return [ "edx" ]
 
     if mimeType == applicationvndnovadigmedm:
         return [ "edm" ]
+
+    if mimeType == textxeditorconfig:
+        return [ "editorconfig" ]
 
     if mimeType == audiovndnueraecelp9600:
         return [ "ecelp9600" ]
@@ -11853,6 +12140,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == audiovndnueraecelp4800:
         return [ "ecelp4800" ]
+
+    if mimeType == modele57:
+        return [ "e57" ]
 
     if mimeType == textxeiffel:
         return [ "e", "eif" ]
@@ -11908,8 +12198,11 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationdssc_der:
         return [ "dssc" ]
 
+    if mimeType == textxmsvisualstudioproject:
+        return [ "dsp" ]
+
     if mimeType == audioxdsp:
-        return [ "dsm", "dsp" ]
+        return [ "dsm" ]
 
     if mimeType == textxdsl:
         return [ "dsl" ]
@@ -11931,6 +12224,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationxexcellon:
         return [ "drl" ]
+
+    if mimeType == applicationvnddrawobledrawing_zip:
+        return [ "drawo" ]
 
     if mimeType == audiovnddra:
         return [ "dra" ]
@@ -12107,7 +12403,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "cu" ]
 
     if mimeType == applicationtypescript:
-        return [ "cts", "mts", "ts" ]
+        return [ "cts", "ts" ]
 
     if mimeType == textcsvschema:
         return [ "csvs" ]
@@ -12170,7 +12466,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "cpt" ]
 
     if mimeType == textxc__src:
-        return [ "cpp", "cxx", "cc", "c" ]
+        return [ "cpp", "cxx", "cc", "c", "cppm", "ccm", "cxxm", "cm", "ixx", "mxx" ]
 
     if mimeType == applicationxcpiocompressed:
         return [ "cpiogz" ]
@@ -12195,6 +12491,9 @@ def getMimeTypeFileExtensions(mimeType):
 
     if mimeType == applicationvndyellowrivercustommenu:
         return [ "cmp" ]
+
+    if mimeType == textcmml:
+        return [ "cmml" ]
 
     if mimeType == chemicalxcml:
         return [ "cml" ]
@@ -12331,6 +12630,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndcontactcmsg:
         return [ "cdbcmsg" ]
 
+    if mimeType == applicationxcdf:
+        return [ "cda" ]
+
     if mimeType == applicationccxml_xml:
         return [ "ccxml" ]
 
@@ -12382,6 +12684,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndcluetrustcartomobileconfig:
         return [ "c11amc" ]
 
+    if mimeType == applicationxlinuxkernel:
+        return [ "bzimage", "zimage", "vmlinux", "vmlinuz" ]
+
     if mimeType == applicationvndbzip3:
         return [ "bz3" ]
 
@@ -12412,8 +12717,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndprocreatebrush:
         return [ "brush" ]
 
-    if mimeType == chemicalxpdb:
-        return [ "brk" ]
+    if mimeType == modelxbrep:
+        return [ "brep" ]
 
     if mimeType == applicationxbrotli:
         return [ "br" ]
@@ -12556,8 +12861,8 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationvndacucorp:
         return [ "atc", "acutc" ]
 
-    if mimeType == audioxmsasx:
-        return [ "asx", "wax", "wvx", "wmx" ]
+    if mimeType == applicationxmsasx:
+        return [ "asx", "wmx" ]
 
     if mimeType == imageastc:
         return [ "astc" ]
@@ -12590,7 +12895,13 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "arw" ]
 
     if mimeType == applicationxsf3archive:
-        return [ "arsf3", "sf3" ]
+        return [ "arsf3" ]
+
+    if mimeType == applicationvndapachearrowstream:
+        return [ "arrows" ]
+
+    if mimeType == applicationvndapachearrowfile:
+        return [ "arrow" ]
 
     if mimeType == applicationxarj:
         return [ "arj" ]
@@ -12739,6 +13050,9 @@ def getMimeTypeFileExtensions(mimeType):
     if mimeType == applicationxatari7800rom:
         return [ "a78" ]
 
+    if mimeType == applicationxatari5200rom:
+        return [ "a52" ]
+
     if mimeType == applicationxatari2600rom:
         return [ "a26" ]
 
@@ -12779,7 +13093,7 @@ def getMimeTypeFileExtensions(mimeType):
         return [ "3dml" ]
 
     if mimeType == applicationxlxexecutable:
-        return [ "386", "sys", "vxd" ]
+        return [ "386", "vxd" ]
 
     if mimeType == applicationxgenesis32xrom:
         return [ "32x", "mdx" ]
@@ -12801,10 +13115,10 @@ def getFileCategory(fileName):
     if extension in (_7z, "7zip", ace, air, apk, appxbundle, arc, arj, "asec", "bar", bz2, "bzip", cab, cso, deb, "dlc", dmg, gz, "gzip", hqx, "inv", "ipa", iso, "isz", jar, msu, "nbh", pak, rar, rpm, sis, sisx, sit, "sitd", sitx, tar, targz, tgz, "webarchive", xap, z, zip):
         return FileCategory.Archive
 
-    if extension in (_3ga, aac, aiff, amr, ape, "arf", asf, asx, "cda", "dvf", flac, "gp4", "gp5", gpx, "logic", m4a, m4b, m4p, midi, mp3, ogg, "pcm", "rec", snd, "sng", "uax", wav, wma, wpl, "zab"):
+    if extension in (_3ga, aac, aiff, amr, ape, "arf", asf, asx, cda, "dvf", flac, "gp4", "gp5", gpx, "logic", m4a, m4b, m4p, midi, mp3, ogg, "pcm", "rec", snd, "sng", "uax", wav, wma, wpl, "zab"):
         return FileCategory.Audio
 
-    if extension in (_as, asm, asp, "aspx", bat, c, "cp", cpp, cs, css, gradle, htm, "inc", jad, java, js, json, "jsp", lib, m, "matlab", ml, o, perl, php, pl, ps1, py, rb, "rc", rss, "scpt", sh, sql, src, "swift", vb, vbs, ws, xaml, "xcodeproj", xml, xsd, xsl, xslt, yml):
+    if extension in (_as, asm, asp, "aspx", bat, c, "cp", cpp, cs, css, gradle, htm, "inc", jad, java, js, json, "jsp", lib, m, "matlab", ml, o, perl, php, pl, ps1, py, rb, "rc", rss, "scpt", sh, sql, src, swift, vb, vbs, ws, xaml, "xcodeproj", xml, xsd, xsl, xslt, yml):
         return FileCategory.Code
 
     if extension in (abw, "aww", azw, azw3, "azw4", cbr, cbz, chm, "cnt", "dbx", djvu, doc, docm, docx, dot, dotm, dotx, epub, fb2, "iba", "ibooks", "ind", "indd", "lit", mht, mobi, mpp, odf, odt, ott, pages, pmd, "prn", "prproj", ps, pub, "pwi", rep, rtf, sdd, sdw, "shs", "snp", sxw, tpl, vsd, "wlmp", wpd, wps, wri):

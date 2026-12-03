@@ -32,6 +32,11 @@ class GetMimeTypeTests(unittest.TestCase):
     def test_full_path(self):
         self.assertEqual(FTT.getMimeType("Path/To/My/File.doc"), "application/msword")
 
+    def test_prefers_primary_type_over_fallbacks_and_overrides(self):
+        self.assertEqual(FTT.getMimeType("example.cpio"), "application/x-cpio")
+        self.assertEqual(FTT.getMimeType("example.md"), "text/markdown")
+        self.assertEqual(FTT.getMimeType("example.ts"), "application/typescript")
+
     def test_uses_last_extension(self):
         self.assertEqual(FTT.getMimeType("archive.tar.gz"), "application/gzip")
         self.assertEqual(FTT.getMimeType("My.Folder/notes.txt"), "text/plain")

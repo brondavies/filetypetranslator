@@ -58,7 +58,7 @@
                 case "arf":
                 case asf:
                 case asx:
-                case "cda":
+                case cda:
                 case "dvf":
                 case flac:
                 case "gp4":
@@ -117,7 +117,7 @@
                 case sh:
                 case sql:
                 case src:
-                case "swift":
+                case swift:
                 case vb:
                 case vbs:
                 case ws:

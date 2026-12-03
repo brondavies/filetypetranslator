@@ -19,6 +19,12 @@ describe('getMimeType', () => {
     assert.equal(FTT.getMimeType('Path/To/My/File.doc'), 'application/msword')
   })
 
+  it('prefers the primary type over upstream fallbacks and overrides', () => {
+    assert.equal(FTT.getMimeType('example.cpio'), 'application/x-cpio')
+    assert.equal(FTT.getMimeType('example.md'), 'text/markdown')
+    assert.equal(FTT.getMimeType('example.ts'), 'application/typescript')
+  })
+
   it('uses the last extension of the file name', () => {
     assert.equal(FTT.getMimeType('archive.tar.gz'), 'application/gzip')
     assert.equal(FTT.getMimeType('My.Folder/notes.txt'), 'text/plain')

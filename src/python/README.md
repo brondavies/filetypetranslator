@@ -3,7 +3,7 @@
 A library of helper methods for your Python project to get [mime types](https://en.wikipedia.org/wiki/Media_type) and general file category
 
 # Releases
-Available as a [pypi package](https://pypi.org/packages/fttlib)
+Available as a [pypi package](https://pypi.org/project/fttlib/)
 #### 1.1.9 - Updated sources, adds many modern file types and updates/eliminates some legacy mime types.  File extensions are now treated case-insensitively, matching the .Net and Javascript builds
 #### 1.1.8 - Updated sources, adds many modern file types and updates/eliminates some legacy mime types
 #### 1.1.7 - Updated sources, optimized generated code to be smaller and to be easier to diff future versions
@@ -22,7 +22,7 @@ pip install fttlib
 #### Import the library
 
 ```python
-from FTTLib import FTT
+from fttlib import FTT
 ```
 
 ####  When you need to know the mime type of a file based on its extension.
@@ -101,5 +101,5 @@ While it is unrealistic to expect this library to provide a comprehensive list w
 
 1. http://www.iana.org/assignments/media-types/media-types.xhtml
 1. https://gitlab.freedesktop.org/xdg/shared-mime-info
-1. https://cdn.rawgit.com/jshttp/mime-db/master/db.json
+1. https://github.com/jshttp/mime-db
 1. http://www.file-extensions.org/

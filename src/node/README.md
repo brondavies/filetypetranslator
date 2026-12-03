@@ -99,5 +99,5 @@ While it is unrealistic to expect this library to provide a comprehensive list w
 
 1. http://www.iana.org/assignments/media-types/media-types.xhtml
 1. https://gitlab.freedesktop.org/xdg/shared-mime-info
-1. https://cdn.rawgit.com/jshttp/mime-db/master/db.json
+1. https://github.com/jshttp/mime-db
 1. http://www.file-extensions.org/

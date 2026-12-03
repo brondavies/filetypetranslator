@@ -82,7 +82,7 @@ namespace FTT.generators
         public void GenerateFunctionBody2(MimeType mimeType)
         {
             string value = "";
-            value = value.AppendLine(GenerateCase(GetConstantFor(mimeType.type)));
+            value = value.AppendLine(GenerateCase(mimeType.type));
             string extensions = "[ ";
             string strings = string.Join(", ", mimeType.extensions.Select(e => GetConstantFor(e)));
             extensions += strings;

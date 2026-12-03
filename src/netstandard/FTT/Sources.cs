@@ -77,6 +77,25 @@ namespace FTT
 
         private static void ParseMimeInfo(MimeInfo info, List<MimeType> mimetypes)
         {
+            // A glob weighted below the default 50 is a fallback: *.cpio is
+            // application/x-cpio at 50 but also application/x-bcpio at 40. It only
+            // claims an extension no default-weight glob does. Weights above 50 are
+            // capped, so those types keep first-in-file order. extensionOverrides
+            // wins over both.
+            var bestWeight = new Dictionary<string, int>();
+            foreach (mimeinfoMimetype item in info.Items.OfType<mimeinfoMimetype>().Where(i =>i.glob != null && !string.IsNullOrEmpty(i.type)))
+            {
+                foreach (var glob in item.glob)
+                {
+                    string extension = CleanExtension(glob.pattern);
+                    int weight = GlobWeight(glob);
+                    if (!bestWeight.TryGetValue(extension, out int best) || weight > best)
+                    {
+                        bestWeight[extension] = weight;
+                    }
+                }
+            }
+
             foreach (mimeinfoMimetype item in info.Items)
             {
                 if (item.glob != null && !string.IsNullOrEmpty(item.type))
@@ -87,7 +106,10 @@ namespace FTT
                     foreach (var glob in item.glob)
                     {
                         string extension = CleanExtension(glob.pattern);
-                        if (!string.IsNullOrEmpty(extension) && !mimetypes.Exists(m => m.extensions.Contains(extension)) && !mimeType.extensions.Contains(extension))
+                        bool claims = extensionOverrides.TryGetValue(extension, out string forced)
+                            ? forced == item.type
+                            : GlobWeight(glob) == bestWeight[extension];
+                        if (!string.IsNullOrEmpty(extension) && claims && !mimetypes.Exists(m => m.extensions.Contains(extension)) && !mimeType.extensions.Contains(extension))
                         {
                             added = mimeType.type == null;
                             mimeType.extensions.Add(extension);
@@ -130,6 +152,22 @@ namespace FTT
                     }
                 }
             }
+        }
+
+        // Freedesktop weights reflect content sniffing, not the most likely meaning of
+        // an extension: it weights TypeScript as a fallback on *.ts because sniffing
+        // cannot detect it. Pin the extensions where that gives the wrong answer.
+        // Each type must declare the glob in freedesktop.org.xml.in.
+        static readonly Dictionary<string, string> extensionOverrides = new Dictionary<string, string>
+        {
+            ["sct"] = "text/scriptlet",
+            ["ts"] = "application/typescript",
+            ["wsc"] = "text/scriptlet",
+        };
+
+        private static int GlobWeight(mimeinfoMimetypeGlob glob)
+        {
+            return int.TryParse(glob.weight, out int weight) ? Math.Min(weight, 50) : 50;
         }
 
         static readonly Regex cleanregex = new Regex("[^a-z0-9]");

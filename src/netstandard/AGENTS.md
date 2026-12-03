@@ -13,6 +13,8 @@
 - Run from `FTT/bin/Debug` as cwd (VS Code task **dotnet: run generator**). Output paths are relative to cwd, which is why `FTT.csproj` sets `AppendTargetFrameworkToOutputPath=false`.
 - Output ordering is ordinal, so a run with unchanged sources must produce no diff. Review the diff of every regenerated file before committing.
 - Code templates: `FTT/Properties/JavascriptClass.js` and `PythonClass.py`, embedded via `Resources.resx`.
+- When freedesktop's glob weights pick the wrong type for an extension, pin it in `extensionOverrides` (`FTT/Sources.cs`) rather than editing output.
+- Compare old vs new `getMimeType` results for every extension before committing a refresh; upstream remaps existing extensions.
 
 ## File categories
 

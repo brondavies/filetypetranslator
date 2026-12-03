@@ -121,7 +121,7 @@
     },
     {
       "label": "nuget: pack FTTLib",
-      "detail": "Produces FTTLib.dll.<version>.nupkg (same as package.cmd)",
+      "detail": "Produces FTTLib.dll.<version>.nupkg",
       "type": "shell",
       "command": "nuget",
       "args": [

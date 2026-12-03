@@ -1,18 +1,15 @@
 <Solution>
   <Folder Name="/node/">
-    <File Path="../../node/deploy.cmd" />
     <File Path="../../node/dist/FTT.js" />
     <File Path="../../node/package.json" />
     <File Path="../../node/README.md" />
   </Folder>
   <Folder Name="/python/">
-    <File Path="../../python/deploy.cmd" />
     <File Path="../../python/fttlib/FTT.py" />
     <File Path="../../python/pyproject.toml" />
     <File Path="../../python/README.md" />
   </Folder>
   <Folder Name="/Solution Files/">
-    <File Path="../../../package.cmd" />
     <File Path="../../../README.md" />
   </Folder>
   <Folder Name="/tests/" />

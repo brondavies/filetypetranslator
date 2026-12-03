@@ -27,6 +27,6 @@ Add an extension as a quoted literal. The generator rewrites literals that match
 ## Pitfalls
 
 - `FTT/gen/*` is xsd designer output; leave it alone (hence the `NoWarn` in `FTT.csproj`).
-- `FTTLib.csproj` sets `EnableDefaultCompileItems=false`: new source files must be listed explicitly. `Properties/AssemblyInfo.cs` is not compiled; assembly metadata lives in the csproj.
+- `FTTLib.csproj` sets `EnableDefaultCompileItems=false`: new source files must be listed explicitly. Assembly metadata lives in the csproj.
 - Adding or removing a target framework also means updating the `<files>` and `<dependencies>` in `FTTLib.dll.nuspec`. CI packs from that nuspec, not from the csproj.
 - The root `README.md` is packed as the nuget readme.

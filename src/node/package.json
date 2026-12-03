@@ -5,7 +5,7 @@
   "main": "dist/FTT.js",
   "files": [ "dist/FTT.js" ],
   "publishConfig": {
-    "ignore": [ "deploy.cmd", "*.tgz", "test/*" ]
+    "ignore": [ "*.tgz", "test/*" ]
   },
   "scripts": {
     "test": "node --test"

@@ -18,5 +18,6 @@ CI (`.github/workflows/ci.yml`) runs all three on Windows. VS Code tasks in `.vs
 - **All three builds must behave the same.** A lookup change lands in C#, JS and Python together, with a test in each suite.
 - **Versions move in lockstep** across `FTTLib.csproj`, `FTTLib.dll.nuspec`, `src/node/package.json` and `src/python/pyproject.toml`. CI fails if they differ.
 - **Release notes** live in the `# Releases` section of each README: root (all packages, and the nuget readme), `src/node/README.md`, `src/python/README.md`. Add a line to each affected one when bumping.
+- **Versioning:** a major version only for API contract changes (return types or shapes, the set of categories). Data refreshes and behaviour fixes within the contract are minor releases, even when results change.
 - **Releasing** = push a `v<version>` tag. CI publishes to nuget, npm and PyPI via trusted publishing (`release` environment).
 - Commit messages: one short imperative line.

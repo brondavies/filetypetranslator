@@ -14,6 +14,14 @@ public class FTTTests
     }
 
     [TestMethod]
+    public void GetMimeType_MultipleDots_UsesLastExtension()
+    {
+        Assert.AreEqual("application/gzip", FTT.GetMimeType("archive.tar.gz"));
+        Assert.AreEqual("text/plain", FTT.GetMimeType("My.Folder/notes.txt"));
+        Assert.AreEqual(FileCategory.Archive, FTT.GetFileCategory("archive.tar.gz"));
+    }
+
+    [TestMethod]
     public void GetMimeType_InvalidFileName_ReturnsNoMimeType()
     {
         string fileName = "example.unknown";

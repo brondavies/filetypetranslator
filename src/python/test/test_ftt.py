@@ -32,6 +32,11 @@ class GetMimeTypeTests(unittest.TestCase):
     def test_full_path(self):
         self.assertEqual(FTT.getMimeType("Path/To/My/File.doc"), "application/msword")
 
+    def test_uses_last_extension(self):
+        self.assertEqual(FTT.getMimeType("archive.tar.gz"), "application/gzip")
+        self.assertEqual(FTT.getMimeType("My.Folder/notes.txt"), "text/plain")
+        self.assertEqual(FTT.getFileCategory("archive.tar.gz"), FileCategory.Archive)
+
     def test_bare_extension(self):
         self.assertEqual(FTT.getMimeType("txt"), "text/plain")
 

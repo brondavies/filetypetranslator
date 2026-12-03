@@ -3452,8 +3452,10 @@ const zz = 'zz';
 
 
 function __getExt(fileName) {
-  if (fileName.indexOf('.') >= 0) return fileName.split('.')[1].toLowerCase();
-  else return fileName.toLowerCase();
+  if (fileName.indexOf('.') < 0) return fileName.toLowerCase();
+  const name = fileName.substring(Math.max(fileName.lastIndexOf('/'), fileName.lastIndexOf('\\')) + 1);
+  const dot = name.lastIndexOf('.');
+  return dot >= 0 ? name.substring(dot + 1).toLowerCase() : '';
 }
 
 //Methods for translating between mime-types and file extensions

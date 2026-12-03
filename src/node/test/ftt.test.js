@@ -19,6 +19,13 @@ describe('getMimeType', () => {
     assert.equal(FTT.getMimeType('Path/To/My/File.doc'), 'application/msword')
   })
 
+  it('uses the last extension of the file name', () => {
+    assert.equal(FTT.getMimeType('archive.tar.gz'), 'application/gzip')
+    assert.equal(FTT.getMimeType('My.Folder/notes.txt'), 'text/plain')
+    assert.equal(FTT.getMimeType('My.Folder\\notes.txt'), 'text/plain')
+    assert.equal(FTT.getFileCategory('archive.tar.gz'), FileCategory.Archive)
+  })
+
   it('accepts a bare extension with no file name', () => {
     assert.equal(FTT.getMimeType('txt'), 'text/plain')
   })

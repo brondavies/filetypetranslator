@@ -76,6 +76,26 @@ describe('getFileCategory', () => {
   it('falls back to Binary for an unknown extension', () => {
     assert.equal(FTT.getFileCategory('example.unknown'), FileCategory.Binary)
   })
+
+  it('categorises modern and less common formats', () => {
+    const cases = {
+      svg: 'Image', heic: 'Image', avif: 'Image', cr2: 'Image',
+      opus: 'Audio', mid: 'Audio', qt: 'Video', asf: 'Video',
+      xz: 'Archive', zst: 'Archive', md: 'Text', vtt: 'Text',
+      h: 'Code', ts: 'Code', html: 'Code', yaml: 'Code',
+      eml: 'Document', odp: 'Presentation', sdd: 'Presentation', xlsm: 'Spreadsheet',
+      gpx: 'Binary',
+    }
+    for (const [ext, category] of Object.entries(cases)) {
+      assert.equal(FTT.getFileCategory(`example.${ext}`), FileCategory[category], ext)
+    }
+  })
+
+  it('falls back to the mime type family for unlisted extensions', () => {
+    assert.equal(FTT.getFileCategory('example.cgm'), FileCategory.Image)
+    assert.equal(FTT.getFileCategory('example.adts'), FileCategory.Audio)
+    assert.equal(FTT.getFileCategory('example.h261'), FileCategory.Video)
+  })
 })
 
 describe('FileCategory', () => {

@@ -68,4 +68,40 @@ public class FTTTests
         FileCategory category = FTT.GetFileCategory(fileName);
         Assert.AreEqual(FileCategory.Binary, category);
     }
+
+    [TestMethod]
+    [DataRow("svg", FileCategory.Image)]
+    [DataRow("heic", FileCategory.Image)]
+    [DataRow("avif", FileCategory.Image)]
+    [DataRow("cr2", FileCategory.Image)]
+    [DataRow("opus", FileCategory.Audio)]
+    [DataRow("mid", FileCategory.Audio)]
+    [DataRow("qt", FileCategory.Video)]
+    [DataRow("asf", FileCategory.Video)]
+    [DataRow("xz", FileCategory.Archive)]
+    [DataRow("zst", FileCategory.Archive)]
+    [DataRow("md", FileCategory.Text)]
+    [DataRow("vtt", FileCategory.Text)]
+    [DataRow("h", FileCategory.Code)]
+    [DataRow("ts", FileCategory.Code)]
+    [DataRow("html", FileCategory.Code)]
+    [DataRow("yaml", FileCategory.Code)]
+    [DataRow("eml", FileCategory.Document)]
+    [DataRow("odp", FileCategory.Presentation)]
+    [DataRow("sdd", FileCategory.Presentation)]
+    [DataRow("xlsm", FileCategory.Spreadsheet)]
+    [DataRow("gpx", FileCategory.Binary)]
+    public void GetFileCategory_ModernAndLessCommonFormats(string extension, FileCategory expected)
+    {
+        Assert.AreEqual(expected, FTT.GetFileCategory("example." + extension));
+    }
+
+    [TestMethod]
+    [DataRow("cgm", FileCategory.Image)]
+    [DataRow("adts", FileCategory.Audio)]
+    [DataRow("h261", FileCategory.Video)]
+    public void GetFileCategory_UnlistedExtension_FallsBackToMimeTypeFamily(string extension, FileCategory expected)
+    {
+        Assert.AreEqual(expected, FTT.GetFileCategory("example." + extension));
+    }
 }

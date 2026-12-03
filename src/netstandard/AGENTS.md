@@ -24,7 +24,7 @@ Categories are hand-maintained in three places that must stay in sync:
 - `FTT/Properties/JavascriptClass.js` (`getFileCategory`)
 - `FTT/Properties/PythonClass.py` (`getFileCategory`)
 
-Add an extension as a quoted literal. The generator rewrites literals that match a known extension into constants, in place.
+Add an extension as a quoted literal. The generator rewrites literals that match a known extension into constants, in place. Unlisted extensions fall back to Image/Audio/Video by mime type family; listing one pins its category even if upstream changes its mime type.
 
 ## Pitfalls
 

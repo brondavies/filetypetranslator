@@ -10,19 +10,28 @@
                 case "7zip":
                 case ace:
                 case air:
+                case alz:
                 case apk:
+                case appx:
                 case appxbundle:
                 case arc:
                 case arj:
                 case "asec":
                 case "bar":
+                case br:
                 case bz2:
+                case bz3:
                 case "bzip":
                 case cab:
+                case cpio:
+                case crx:
                 case cso:
                 case deb:
                 case "dlc":
                 case dmg:
+                case ear:
+                case "egg":
+                case flatpak:
                 case gz:
                 case "gzip":
                 case hqx:
@@ -31,8 +40,17 @@
                 case iso:
                 case "isz":
                 case jar:
+                case lha:
+                case lz:
+                case lz4:
+                case lzh:
+                case lzma:
+                case msix:
+                case msixbundle:
                 case msu:
                 case "nbh":
+                case "nupkg":
+                case ova:
                 case pak:
                 case rar:
                 case rpm:
@@ -41,44 +59,94 @@
                 case sit:
                 case "sitd":
                 case sitx:
+                case snap:
+                case sqfs:
+                case squashfs:
+                case srcrpm:
+                case swm:
                 case tar:
                 case targz:
+                case taz:
+                case tbz:
+                case tbz2:
                 case tgz:
+                case tlz:
+                case txz:
+                case tzst:
+                case udeb:
+                case "vsix":
+                case war:
                 case "webarchive":
+                case "whl":
+                case wim:
                 case xap:
+                case xpi:
+                case xz:
                 case z:
                 case zip:
+                case zipx:
+                case zoo:
+                case zst:
+                case "zstd":
                     return FileCategory.Archive;
 
                 case _3ga:
                 case aac:
+                case ac3:
+                case aif:
+                case aifc:
                 case aiff:
                 case amr:
                 case ape:
                 case "arf":
-                case asf:
                 case asx:
+                case au:
+                case caf:
                 case cda:
+                case dff:
+                case dsf:
+                case dts:
                 case "dvf":
                 case flac:
                 case "gp4":
                 case "gp5":
-                case gpx:
+                case gsm:
+                case it:
+                case kar:
                 case "logic":
+                case m3u:
+                case m3u8:
                 case m4a:
                 case m4b:
                 case m4p:
+                case m4r:
+                case mid:
                 case midi:
+                case mka:
+                case mp2:
                 case mp3:
+                case mpc:
+                case mpga:
+                case oga:
                 case ogg:
+                case opus:
                 case "pcm":
+                case pls:
+                case ra:
                 case "rec":
+                case s3m:
                 case snd:
                 case "sng":
+                case spx:
+                case tak:
+                case tta:
                 case "uax":
                 case wav:
+                case weba:
                 case wma:
                 case wpl:
+                case wv:
+                case xm:
                 case "zab":
                     return FileCategory.Audio;
 
@@ -86,48 +154,165 @@
                 case asm:
                 case asp:
                 case "aspx":
+                case "astro":
+                case awk:
+                case "bash":
                 case bat:
+                case bib:
                 case c:
+                case cbl:
+                case cc:
+                case "cfg":
+                case cjs:
+                case "clj":
+                case "cljs":
+                case cls:
+                case cmake:
+                case cob:
+                case coffee:
+                case conf:
                 case "cp":
                 case cpp:
+                case cppm:
                 case cs:
+                case csh:
                 case css:
+                case cts:
+                case cxx:
+                case dart:
+                case diff:
+                case dockerfile:
+                case dtd:
+                case "edn":
+                case el:
+                case "env":
+                case erl:
+                case ex:
+                case exs:
+                case f:
+                case f90:
+                case f95:
+                case fish:
+                case _for:
+                case "fs":
+                case "fsi":
+                case "fsx":
+                case go:
+                case "gql":
                 case gradle:
+                case gradlekts:
+                case "graphql":
+                case groovy:
+                case gvy:
+                case h:
+                case "hcl":
+                case hh:
+                case hjson:
+                case hpp:
+                case "hrl":
+                case hs:
                 case htm:
+                case html:
+                case hxx:
                 case "inc":
+                case ini:
+                case ipynb:
+                case ixx:
                 case jad:
                 case java:
+                case jl:
                 case js:
                 case json:
+                case json5:
+                case "jsonc":
+                case jsonld:
                 case "jsp":
+                case jsx:
+                case kt:
+                case "kts":
+                case latex:
+                case less:
+                case lhs:
                 case lib:
+                case lisp:
+                case ltx:
+                case lua:
                 case m:
+                case mak:
                 case "matlab":
+                case mjs:
+                case mk:
                 case ml:
+                case mli:
+                case nim:
+                case nix:
                 case o:
+                case pas:
+                case patch:
                 case perl:
                 case php:
+                case php3:
+                case php4:
+                case php5:
+                case "phtml":
                 case pl:
+                case "properties":
+                case "proto":
                 case ps1:
+                case "psd1":
+                case "psm1":
+                case pxd:
                 case py:
+                case pyi:
+                case pyx:
+                case r:
                 case rb:
                 case "rc":
+                case rs:
                 case rss:
+                case sass:
+                case sc:
+                case scala:
+                case scm:
                 case "scpt":
+                case scss:
+                case sed:
                 case sh:
+                case shtml:
+                case "sol":
                 case sql:
                 case src:
+                case sty:
+                case styl:
+                case sv:
+                case "svelte":
+                case svh:
                 case swift:
+                case tcl:
+                case tex:
+                case "tf":
+                case toml:
+                case ts:
+                case tsx:
                 case vb:
                 case vbs:
+                case vhd:
+                case vhdl:
+                case "vue":
                 case ws:
+                case wsdl:
                 case xaml:
                 case "xcodeproj":
+                case xht:
+                case xhtml:
                 case xml:
                 case xsd:
                 case xsl:
                 case xslt:
+                case yaml:
                 case yml:
+                case zig:
+                case "zsh":
                     return FileCategory.Code;
 
                 case abw:
@@ -135,30 +320,44 @@
                 case azw:
                 case azw3:
                 case "azw4":
+                case cb7:
+                case cba:
                 case cbr:
+                case cbt:
                 case cbz:
                 case chm:
                 case "cnt":
                 case "dbx":
+                case djv:
                 case djvu:
                 case doc:
+                case docbook:
                 case docm:
                 case docx:
                 case dot:
                 case dotm:
                 case dotx:
+                case eml:
                 case epub:
                 case fb2:
+                case fodt:
+                case hwp:
+                case hwpx:
                 case "iba":
                 case "ibooks":
                 case "ind":
                 case "indd":
+                case kwd:
                 case "lit":
+                case lwp:
                 case mht:
+                case mhtml:
                 case mobi:
                 case mpp:
+                case msg:
                 case odf:
                 case odt:
+                case one:
                 case ott:
                 case pages:
                 case pmd:
@@ -169,7 +368,6 @@
                 case "pwi":
                 case rep:
                 case rtf:
-                case sdd:
                 case sdw:
                 case "shs":
                 case "snp":
@@ -180,27 +378,86 @@
                 case wpd:
                 case wps:
                 case wri:
+                case zabw:
                     return FileCategory.Document;
 
+                case _3fr:
+                case ai:
+                case apng:
+                case arw:
+                case avif:
+                case avifs:
                 case bmp:
                 case cpt:
+                case cr2:
+                case cr3:
+                case crw:
+                case cur:
                 case dds:
                 case dib:
                 case dng:
+                case dpx:
                 case "dt2":
                 case emf:
+                case eps:
+                case erf:
+                case exr:
                 case gif:
+                case hdr:
+                case heic:
+                case heics:
+                case heif:
+                case heifs:
+                case icns:
                 case ico:
                 case "icon":
-                case icns:
+                case iiq:
+                case j2k:
+                case jfif:
+                case jng:
+                case jp2:
+                case jpe:
                 case jpeg:
+                case jpf:
                 case jpg:
+                case jpm:
+                case jxl:
+                case kdc:
+                case kra:
+                case ktx:
+                case ktx2:
+                case mng:
+                case mrw:
+                case nef:
+                case nrw:
+                case ora:
+                case orf:
+                case pam:
+                case pbm:
+                case pct:
                 case pcx:
+                case pef:
+                case pgm:
                 case pic:
+                case pict:
                 case png:
+                case pnm:
+                case ppm:
+                case psb:
                 case psd:
                 case "psdx":
+                case qoi:
+                case raf:
+                case ras:
                 case raw:
+                case rgb:
+                case rw2:
+                case sgi:
+                case sr2:
+                case srf:
+                case srw:
+                case svg:
+                case svgz:
                 case tga:
                 case "thm":
                 case tif:
@@ -208,6 +465,11 @@
                 case wbmp:
                 case wdp:
                 case webp:
+                case wmf:
+                case x3f:
+                case xbm:
+                case xcf:
+                case xpm:
                     return FileCategory.Image;
 
                 case oxps:
@@ -215,79 +477,160 @@
                 case xps:
                     return FileCategory.PDF;
 
+                case fodp:
                 case key:
                 case "keynote":
+                case kpr:
+                case odp:
+                case otp:
                 case pot:
+                case potm:
                 case potx:
+                case ppam:
                 case pps:
+                case ppsm:
                 case ppsx:
                 case ppt:
                 case pptm:
                 case pptx:
+                case sdd:
+                case "shw":
+                case sldm:
+                case sldx:
+                case sti:
+                case sxi:
                     return FileCategory.Presentation;
 
-                case ods:
+                case _123:
+                case "et":
+                case fods:
+                case gnumeric:
                 case numbers:
+                case ods:
+                case ots:
+                case qpw:
                 case sdc:
+                case stc:
+                case sxc:
+                case wk1:
+                case wk3:
+                case wk4:
+                case wks:
+                case xlam:
                 case xls:
-                case xlsx:
                 case xlsb:
+                case xlsm:
+                case xlsx:
+                case xlt:
+                case xltm:
+                case xltx:
+                case xlw:
                     return FileCategory.Spreadsheet;
 
+                case "adoc":
                 case "alx":
                 case application:
+                case "asciidoc":
+                case ass:
                 case csv:
+                case "diz":
                 case "eng":
-                case html:
+                case ics:
+                case ifb:
                 case log:
                 case lrc:
                 case "lst":
+                case markdown:
+                case md:
+                case mkd:
                 case nfo:
                 case opml:
+                case org:
                 case "plist":
                 case reg:
+                case rst:
                 case srt:
+                case ssa:
                 case sub:
                 case "tbl":
                 case text:
+                case "textile":
+                case tsv:
                 case txt:
+                case vcard:
+                case vcf:
+                case vtt:
                     return FileCategory.Text;
 
                 case "264":
                 case _3g2:
                 case _3gp:
+                case _3gp2:
+                case _3gpp:
+                case _3gpp2:
+                case asf:
                 case avi:
                 case bik:
                 case "dash":
                 case "dat":
+                case divx:
+                case dv:
                 case "dvr":
+                case f4v:
+                case flc:
+                case fli:
                 case flv:
+                case h263:
                 case h264:
+                case "h265":
+                case "hevc":
+                case "ivf":
+                case m1v:
                 case m2t:
                 case m2ts:
+                case m2v:
                 case m4v:
+                case mjpeg:
+                case mjpg:
+                case mk3d:
                 case mkv:
                 case mod:
                 case mov:
                 case mp4:
+                case mp4v:
+                case mpe:
                 case mpeg:
                 case mpg:
                 case "mswmm":
                 case mts:
+                case mxf:
+                case ogm:
                 case ogv:
+                case qt:
+                case rm:
                 case rmvb:
                 case swf:
                 case "tod":
                 case "tp":
-                case ts:
                 case vob:
                 case webm:
+                case wm:
                 case wmv:
+                case "y4m":
                     return FileCategory.Video;
 
                 default:
-                    return FileCategory.Binary;
+                    return GetFileCategoryFromMimeType(GetMimeTypeInternal(extension));
             }
+        }
+
+        // Fallback for extensions not listed above: their mime type's family decides.
+        private static FileCategory GetFileCategoryFromMimeType(string mimeType)
+        {
+            if (mimeType.StartsWith("image/", System.StringComparison.Ordinal)) return FileCategory.Image;
+            if (mimeType.StartsWith("audio/", System.StringComparison.Ordinal)) return FileCategory.Audio;
+            if (mimeType.StartsWith("video/", System.StringComparison.Ordinal)) return FileCategory.Video;
+            return FileCategory.Binary;
         }
     }
 }

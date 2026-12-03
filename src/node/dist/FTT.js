@@ -13655,36 +13655,41 @@ function getMimeTypeFileExtensions(mimeType) {
  */
 function getFileCategory(fileName) {
   let extension = __getExt(fileName)
-  if ([_7z, '7zip', ace, air, apk, appxbundle, arc, arj, 'asec', 'bar', bz2, 'bzip', cab, cso, deb, 'dlc', dmg, gz, 'gzip', hqx, 'inv', 'ipa', iso, 'isz', jar, msu, 'nbh', pak, rar, rpm, sis, sisx, sit, 'sitd', sitx, tar, targz, tgz, 'webarchive', xap, z, zip].includes(extension))
+  if ([_7z, '7zip', ace, air, alz, apk, appx, appxbundle, arc, arj, 'asec', 'bar', br, bz2, bz3, 'bzip', cab, cpio, crx, cso, deb, 'dlc', dmg, ear, 'egg', flatpak, gz, 'gzip', hqx, 'inv', 'ipa', iso, 'isz', jar, lha, lz, lz4, lzh, lzma, msix, msixbundle, msu, 'nbh', 'nupkg', ova, pak, rar, rpm, sis, sisx, sit, 'sitd', sitx, snap, sqfs, squashfs, srcrpm, swm, tar, targz, taz, tbz, tbz2, tgz, tlz, txz, tzst, udeb, 'vsix', war, 'webarchive', 'whl', wim, xap, xpi, xz, z, zip, zipx, zoo, zst, 'zstd'].includes(extension))
     return FileCategory.Archive
 
-  if ([_3ga, aac, aiff, amr, ape, 'arf', asf, asx, cda, 'dvf', flac, 'gp4', 'gp5', gpx, 'logic', m4a, m4b, m4p, midi, mp3, ogg, 'pcm', 'rec', snd, 'sng', 'uax', wav, wma, wpl, 'zab'].includes(extension))
+  if ([_3ga, aac, ac3, aif, aifc, aiff, amr, ape, 'arf', asx, au, caf, cda, dff, dsf, dts, 'dvf', flac, 'gp4', 'gp5', gsm, it, kar, 'logic', m3u, m3u8, m4a, m4b, m4p, m4r, mid, midi, mka, mp2, mp3, mpc, mpga, oga, ogg, opus, 'pcm', pls, ra, 'rec', s3m, snd, 'sng', spx, tak, tta, 'uax', wav, weba, wma, wpl, wv, xm, 'zab'].includes(extension))
     return FileCategory.Audio
 
-  if ([_as, asm, asp, 'aspx', bat, c, 'cp', cpp, cs, css, gradle, htm, 'inc', jad, java, js, json, 'jsp', lib, m, 'matlab', ml, o, perl, php, pl, ps1, py, rb, 'rc', rss, 'scpt', sh, sql, src, swift, vb, vbs, ws, xaml, 'xcodeproj', xml, xsd, xsl, xslt, yml].includes(extension))
+  if ([_as, asm, asp, 'aspx', 'astro', awk, 'bash', bat, bib, c, cbl, cc, 'cfg', cjs, 'clj', 'cljs', cls, cmake, cob, coffee, conf, 'cp', cpp, cppm, cs, csh, css, cts, cxx, dart, diff, dockerfile, dtd, 'edn', el, 'env', erl, ex, exs, f, f90, f95, fish, _for, 'fs', 'fsi', 'fsx', go, 'gql', gradle, gradlekts, 'graphql', groovy, gvy, h, 'hcl', hh, hjson, hpp, 'hrl', hs, htm, html, hxx, 'inc', ini, ipynb, ixx, jad, java, jl, js, json, json5, 'jsonc', jsonld, 'jsp', jsx, kt, 'kts', latex, less, lhs, lib, lisp, ltx, lua, m, mak, 'matlab', mjs, mk, ml, mli, nim, nix, o, pas, patch, perl, php, php3, php4, php5, 'phtml', pl, 'properties', 'proto', ps1, 'psd1', 'psm1', pxd, py, pyi, pyx, r, rb, 'rc', rs, rss, sass, sc, scala, scm, 'scpt', scss, sed, sh, shtml, 'sol', sql, src, sty, styl, sv, 'svelte', svh, swift, tcl, tex, 'tf', toml, ts, tsx, vb, vbs, vhd, vhdl, 'vue', ws, wsdl, xaml, 'xcodeproj', xht, xhtml, xml, xsd, xsl, xslt, yaml, yml, zig, 'zsh'].includes(extension))
     return FileCategory.Code
 
-  if ([abw, 'aww', azw, azw3, 'azw4', cbr, cbz, chm, 'cnt', 'dbx', djvu, doc, docm, docx, dot, dotm, dotx, epub, fb2, 'iba', 'ibooks', 'ind', 'indd', 'lit', mht, mobi, mpp, odf, odt, ott, pages, pmd, 'prn', 'prproj', ps, pub, 'pwi', rep, rtf, sdd, sdw, 'shs', 'snp', sxw, tpl, vsd, 'wlmp', wpd, wps, wri].includes(extension))
+  if ([abw, 'aww', azw, azw3, 'azw4', cb7, cba, cbr, cbt, cbz, chm, 'cnt', 'dbx', djv, djvu, doc, docbook, docm, docx, dot, dotm, dotx, eml, epub, fb2, fodt, hwp, hwpx, 'iba', 'ibooks', 'ind', 'indd', kwd, 'lit', lwp, mht, mhtml, mobi, mpp, msg, odf, odt, one, ott, pages, pmd, 'prn', 'prproj', ps, pub, 'pwi', rep, rtf, sdw, 'shs', 'snp', sxw, tpl, vsd, 'wlmp', wpd, wps, wri, zabw].includes(extension))
     return FileCategory.Document
 
-  if ([bmp, cpt, dds, dib, dng, 'dt2', emf, gif, ico, 'icon', icns, jpeg, jpg, pcx, pic, png, psd, 'psdx', raw, tga, 'thm', tif, tiff, wbmp, wdp, webp].includes(extension))
+  if ([_3fr, ai, apng, arw, avif, avifs, bmp, cpt, cr2, cr3, crw, cur, dds, dib, dng, dpx, 'dt2', emf, eps, erf, exr, gif, hdr, heic, heics, heif, heifs, icns, ico, 'icon', iiq, j2k, jfif, jng, jp2, jpe, jpeg, jpf, jpg, jpm, jxl, kdc, kra, ktx, ktx2, mng, mrw, nef, nrw, ora, orf, pam, pbm, pct, pcx, pef, pgm, pic, pict, png, pnm, ppm, psb, psd, 'psdx', qoi, raf, ras, raw, rgb, rw2, sgi, sr2, srf, srw, svg, svgz, tga, 'thm', tif, tiff, wbmp, wdp, webp, wmf, x3f, xbm, xcf, xpm].includes(extension))
     return FileCategory.Image
 
   if ([oxps, pdf, xps].includes(extension))
     return FileCategory.PDF
 
-  if ([key, 'keynote', pot, potx, pps, ppsx, ppt, pptm, pptx].includes(extension))
+  if ([fodp, key, 'keynote', kpr, odp, otp, pot, potm, potx, ppam, pps, ppsm, ppsx, ppt, pptm, pptx, sdd, 'shw', sldm, sldx, sti, sxi].includes(extension))
     return FileCategory.Presentation
 
-  if ([ods, numbers, sdc, xls, xlsx, xlsb].includes(extension))
+  if ([_123, 'et', fods, gnumeric, numbers, ods, ots, qpw, sdc, stc, sxc, wk1, wk3, wk4, wks, xlam, xls, xlsb, xlsm, xlsx, xlt, xltm, xltx, xlw].includes(extension))
     return FileCategory.Spreadsheet
 
-  if (['alx', application, csv, 'eng', html, log, lrc, 'lst', nfo, opml, 'plist', reg, srt, sub, 'tbl', text, txt].includes(extension))
+  if (['adoc', 'alx', application, 'asciidoc', ass, csv, 'diz', 'eng', ics, ifb, log, lrc, 'lst', markdown, md, mkd, nfo, opml, org, 'plist', reg, rst, srt, ssa, sub, 'tbl', text, 'textile', tsv, txt, vcard, vcf, vtt].includes(extension))
     return FileCategory.Text
 
-  if (['264', _3g2, _3gp, avi, bik, 'dash', 'dat', 'dvr', flv, h264, m2t, m2ts, m4v, mkv, mod, mov, mp4, mpeg, mpg, 'mswmm', mts, ogv, rmvb, swf, 'tod', 'tp', ts, vob, webm, wmv].includes(extension))
+  if (['264', _3g2, _3gp, _3gp2, _3gpp, _3gpp2, asf, avi, bik, 'dash', 'dat', divx, dv, 'dvr', f4v, flc, fli, flv, h263, h264, 'h265', 'hevc', 'ivf', m1v, m2t, m2ts, m2v, m4v, mjpeg, mjpg, mk3d, mkv, mod, mov, mp4, mp4v, mpe, mpeg, mpg, 'mswmm', mts, mxf, ogm, ogv, qt, rm, rmvb, swf, 'tod', 'tp', vob, webm, wm, wmv, 'y4m'].includes(extension))
     return FileCategory.Video
 
+  // Fallback for extensions not listed above: their mime type's family decides.
+  const mimeType = getMimeType(extension) || ''
+  if (mimeType.startsWith('image/')) return FileCategory.Image
+  if (mimeType.startsWith('audio/')) return FileCategory.Audio
+  if (mimeType.startsWith('video/')) return FileCategory.Video
   return FileCategory.Binary
 }
 

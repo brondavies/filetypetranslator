@@ -89,6 +89,24 @@ class GetFileCategoryTests(unittest.TestCase):
     def test_is_case_insensitive(self):
         self.assertEqual(FTT.getFileCategory("EXAMPLE.JPG"), FileCategory.Image)
 
+    def test_modern_and_less_common_formats(self):
+        cases = {
+            "svg": "Image", "heic": "Image", "avif": "Image", "cr2": "Image",
+            "opus": "Audio", "mid": "Audio", "qt": "Video", "asf": "Video",
+            "xz": "Archive", "zst": "Archive", "md": "Text", "vtt": "Text",
+            "h": "Code", "ts": "Code", "html": "Code", "yaml": "Code",
+            "eml": "Document", "odp": "Presentation", "sdd": "Presentation", "xlsm": "Spreadsheet",
+            "gpx": "Binary",
+        }
+        for ext, category in cases.items():
+            with self.subTest(ext=ext):
+                self.assertEqual(FTT.getFileCategory("example." + ext), FileCategory[category])
+
+    def test_falls_back_to_mime_type_family(self):
+        self.assertEqual(FTT.getFileCategory("example.cgm"), FileCategory.Image)
+        self.assertEqual(FTT.getFileCategory("example.adts"), FileCategory.Audio)
+        self.assertEqual(FTT.getFileCategory("example.h261"), FileCategory.Video)
+
 
 class FileCategoryTests(unittest.TestCase):
     def test_exposes_every_documented_category(self):
